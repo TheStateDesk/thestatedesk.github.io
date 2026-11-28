@@ -1,43 +1,6 @@
 {
-  "updatedAt": "2026-11-28T08:56:01.696626+00:00",
+  "updatedAt": "2026-11-28T20:56:39.265187+00:00",
   "events": [
-    {
-      "at": "2026-10-28T23:15:17.718664+00:00",
-      "county": "Alger",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://www.algercounty.gov/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-28T23:15:17.718664+00:00",
-      "county": "Lake",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://lakecountymi.gov/clerk/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-28T23:15:17.718664+00:00",
-      "county": "Oceana",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://oceana.mi.us/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-28T23:15:17.718664+00:00",
-      "county": "Ogemaw",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "November 3, 2026 Election Results",
-          "url": "https://drive.google.com/drive/folders/1r_JWFQ2XntQCXIrVlHDgBi53Pg0Ehm97?usp=drive_link"
-        }
-      ],
-      "sourceUrl": "https://www.ocmi.us/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-10-29T07:09:20.434016+00:00",
       "county": "Livingston",
@@ -1408,6 +1371,43 @@
       "kind": "page_modified",
       "newLinks": [],
       "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-28T20:56:39.265187+00:00",
+      "county": "Alger",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://www.algercounty.gov/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-28T20:56:39.265187+00:00",
+      "county": "Lake",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://lakecountymi.gov/clerk/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-28T20:56:39.265187+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-28T20:56:39.265187+00:00",
+      "county": "Oceana",
+      "kind": "new_result_links",
+      "newLinks": [
+        {
+          "title": "Official Statement of Votes Cast \u2013 November 3, 2026",
+          "url": "https://oceana.mi.us/wp-content/uploads/2026/11/OFFICIAL-Statement-of-Votes-Cast-Nov-3-2026-Oceana-County.pdf"
+        }
+      ],
+      "sourceUrl": "https://oceana.mi.us/",
       "notice": "Source change is not an election return"
     }
   ]
