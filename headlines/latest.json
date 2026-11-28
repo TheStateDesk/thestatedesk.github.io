@@ -1,31 +1,145 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T14:02:59.900015Z",
+  "generated_at": "2026-11-28T21:39:32.270310Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "PBS NEWSHOUR",
-    "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "BBC NEWS: no recent politics items"
+    "PBS NEWSHOUR: no recent politics items",
+    "BBC NEWS: no recent politics items",
+    "AP VIA FLIPBOARD (UNOFFICIAL): no recent politics items"
   ],
   "priority": [],
   "headlines": [
+    {
+      "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory",
+      "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T21:38:59Z"
+    },
+    {
+      "title": "FCC confirms NBC will pull ad criticizing US aid to Israel after backlash",
+      "url": "https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T20:03:49Z"
+    },
+    {
+      "title": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T19:33:26Z"
+    },
+    {
+      "title": "Live results: Spain 2026 General Election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T19:33:00Z"
+    },
+    {
+      "title": "Trump administration’s calls for $50 billion for air traffic control won’t fix the system",
+      "url": "https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T19:00:00Z"
+    },
+    {
+      "title": "Canada new border entry laws, modeled after CBP, to go into effect in December",
+      "url": "https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T18:14:35Z"
+    },
+    {
+      "title": "Chaotic anti-government protests mark Albania's Independence Day - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rTnRwajcwai1SWDFFM2tPbGU5N01Ud3l6NzhmUlVRU0w3N2I0ZHo3ZXg3MzNGNnZVTU40MzIya3QyZGpFdTdJZ2xrZkZSN1F4QkZ5bFNRTGNwUEJZQURMYXpyQjFPRG8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T17:57:00Z"
+    },
+    {
+      "title": "Live updates: Postponed Macy’s parade ends; Democrats prepare for Congress takeover",
+      "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T17:07:53Z"
+    },
+    {
+      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T17:03:43Z"
+    },
+    {
+      "title": "5 people who could run for president as independents",
+      "url": "https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T17:00:00Z"
+    },
+    {
+      "title": "Student-led protest against government turns violent in Albania - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T16:48:01Z"
+    },
+    {
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T16:46:13Z"
+    },
+    {
+      "title": "Huckabee: Ending US-Israel partnership would ‘put a lot of Americans out of work’",
+      "url": "https://thehill.com/homenews/administration/6246047-huckabee-defends-us-israel-aid/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T16:19:13Z"
+    },
+    {
+      "title": "Ex-NFL player Chris Kluwe took on California Maga leaders in handcuffs – then beat one at the ballot box",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/chris-kluwe-california-huntington-beach-election",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-11-28T15:27:44Z"
+    },
+    {
+      "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T15:12:34Z"
+    },
+    {
+      "title": "EU summit fails to reach budget agreement after 15 hours of negotiations",
+      "url": "https://thehill.com/policy/international/6245999-eu-budget-talks-fail/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T14:54:26Z"
+    },
+    {
+      "title": "AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRW1yeEdsRXVKWUNJQ2VtZ09wRXRvVFNfcVRObGw3bEN2RXhaTTNVcjJhcXVGMVBzSm1NYUY0cUp0Q0pKQ1M5WDRobk84MnIwMXI4aWpYbklyelh5TEd6S1NtbXQtODEzOWFIaDF0WF9oZm83cVlKU08yUFdkU3hGekRBWDVVTUtVRVE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T14:45:00Z"
+    },
+    {
+      "title": "'Housing is a right': key concern for Madrid renter ahead of election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmNzdRRWZMcllBVVVPNF9nSnp0Q2JYalEyT1pBUzB0V0w0TlFhQ250T1hzeVVnVTJURVFtZTlKaXJjdTVMVF9waHdkeXR0dy1mQjl3UzZVU19KTEZuel9HTVZ3Nnk4Yl92S3BCeE40ZE1mOHVicUJPSkNB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T14:41:52Z"
+    },
+    {
+      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T14:34:26Z"
+    },
+    {
+      "title": "Black girls and women showed for the election. When will America show up for us?",
+      "url": "https://thehill.com/opinion/campaign/6242970-black-girls-voting-needs/",
+      "source": "THE HILL",
+      "published_at": "2026-11-28T14:00:00Z"
+    },
     {
       "title": "ACLU sues Trump administration over investigations into online ICE critics",
       "url": "https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/",
       "source": "THE HILL",
       "published_at": "2026-11-28T13:38:00Z"
-    },
-    {
-      "title": "Live updates: Macy’s parade kicks off after historic postponement; Democrats prepare for Congress takeover",
-      "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/",
-      "source": "THE HILL",
-      "published_at": "2026-11-28T13:23:18Z"
     },
     {
       "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
@@ -34,106 +148,16 @@
       "published_at": "2026-11-28T12:39:24Z"
     },
     {
+      "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYmRRZW52dkgyQ0k2dlltXzJ3S0FPWHFzYVJfWXFENmpfRlFHYnBBQ3dZbkRqbk1LQVktMjM4SENvdjVNWXVPWG02aXRpOG0zYnlTNHU4U1FuS0VlQmZpYU5INUNLSWVfeURJRzVWOUUzTGc3ZVM4WjBPTTJUY3c5MV9EaE1UWlNDSWpMQXl6MGFQSExDUFJXUGJFQnJlMDFjekFwaHVzTjJlTVNoOE95aXZZbmFucVRRLTFZbGp4dDNUOGFzYnV1NzRXOW9ZRm8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-28T12:31:09Z"
+    },
+    {
       "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
       "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
       "source": "THE GUARDIAN",
       "published_at": "2026-11-28T12:00:39Z"
-    },
-    {
-      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T11:07:44Z"
-    },
-    {
-      "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T09:38:10Z"
-    },
-    {
-      "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T07:14:00Z"
-    },
-    {
-      "title": "US military repelled drones at UK airbase this month, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLVBLa19DdUlDcGg5RVY2bjFfYS1QYXJRQmE0Z1ZfNm02WmI5RnBhcEhKSGdRR01XdUJhandJSzQ0SEF5bWRlZlBUbUJPbVJLbjROSUozYnJseGhLekl6bEhTTU5tbEVQMWtCU3Z1YzJiTTZNcnBrdVNYQ3ZudHpLVFREbWhkcUNWSVQ0bHdCVUF5RU0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T05:18:00Z"
-    },
-    {
-      "title": "Taiwan awaits local election results as China watches",
-      "url": "https://apnews.com/article/taiwan-local-elections-a7e3622548f69a41da3e1ec6ce9c9f19?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-11-28T03:14:47Z"
-    },
-    {
-      "title": "China's premium puffer jacket push meets consumer resistance - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlExbWltNnJEdUNzdzVrMGN1M29qbkc5d3l4MnVFd01fOXBiZFAwS2dVRHB1NmdHb3FLLWVwOV9BUEpwWndDc2lwdGt5T05HdDYwVC1pRllMMk93cGRyM3ZMSUxHM2owcUFRRjZmVzhVdWp3NEJmbFNoQndxNWhJQmdVYk03SkwtN29vT2dMekY5SjBVNlZibWFtVkkyUHBqdXBNd09WQnJiQnRBQTVLQWNRR1FNUUNvdUd4UQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T01:05:00Z"
-    },
-    {
-      "title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-28T00:01:00Z"
-    },
-    {
-      "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
-      "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-11-27T23:40:22Z"
-    },
-    {
-      "title": "Rachel Maddow discusses how the Justice Department has strayed from its mission",
-      "url": "https://www.pbs.org/newshour/show/rachel-maddow-discusses-how-the-justice-department-has-strayed-from-its-mission",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-11-27T23:30:40Z"
-    },
-    {
-      "title": "US government bars bandwidth provider RETN from American networks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTJDdGNxNk9lQ25td3hEVlhGVDJLZktoSmRQMWxkZ1FCbG5oLVZBd2RhTUcwSGVQRnczNXplSnNjUFNfekRwdDJtWEV0bEVNQWdYZUdHUXBreXhhUmlFeXREYkpNTF9PaW80Z0ZNdEJGLWpDS1JVYnloeXBwZmhDRy12T3VrTk84TUxIRVBTUlNpajN1Wk13b3hZeXktRU9XczYtSG1NWWxvc3pYV0VZSlE5S3NqNzZnc0Zn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-27T23:11:16Z"
-    },
-    {
-      "title": "S&P cuts France outlook to negative on budget, politics - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-27T22:46:09Z"
-    },
-    {
-      "title": "Explainer: Why EU leaders are struggling to Le Pen-proof the bloc’s €1.6 trillion budget - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXNCT24ycjVGZVlCV1Q4bnFlalVUNXhHc0xLVzlFdkJtNGhZM2NXSmpyWnZXU2Q2ZWRPcXRza2tZM1ZPMGVMWjM2V2U5NHBBYWdSSFZLb29odWtqZW1SVXZNZDAxUVdLUVl6X2FiYTMzZzFqTHhaLW51X0s0TnJPVk45Rmd0Um5UdnVfdXRkWGR1UGNtY3h6a2JsNFhfZTd5N25VVWRGdE5iVUpkXzhQWkZPRkc5UDFjSzhvRmxNc1M?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-27T22:43:41Z"
-    },
-    {
-      "title": "‘SNL’ caregiving sketch gives new momentum to bipartisan push in Congress",
-      "url": "https://thehill.com/homenews/6243704-snl-skit-boosts-caregiver-legislation/",
-      "source": "THE HILL",
-      "published_at": "2026-11-27T22:00:00Z"
-    },
-    {
-      "title": "US military says it has disabled another ship trying to breach its blockade, and other Mideast news",
-      "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-11-27T21:26:28Z"
-    },
-    {
-      "title": "US strikes a merchant ship trying to breach its blockade of Iranian ports, military says",
-      "url": "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-11-27T20:43:05Z"
-    },
-    {
-      "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-27T20:06:57Z"
     }
   ]
 }
