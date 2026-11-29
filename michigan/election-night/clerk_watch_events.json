@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-11-29T08:49:30.695097+00:00",
+  "updatedAt": "2026-11-29T21:19:19.362333+00:00",
   "events": [
-    {
-      "at": "2026-10-29T23:19:12.717121+00:00",
-      "county": "Alger",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://www.algercounty.gov/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-29T23:19:12.717121+00:00",
-      "county": "Lake",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://lakecountymi.gov/clerk/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-10-29T23:19:12.717121+00:00",
       "county": "Livingston",
@@ -1404,6 +1388,22 @@
     },
     {
       "at": "2026-11-29T08:49:30.695097+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-29T21:19:19.362333+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-11-29T21:19:19.362333+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
