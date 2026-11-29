@@ -1,13 +1,13 @@
 {
   "version": 1,
   "election": "2026-11-03",
-  "checkedAt": "2026-11-29T07:39:25.797535+00:00",
+  "checkedAt": "2026-11-29T16:58:52.578939+00:00",
   "scope": "All 50 locally bundled county-equivalent geographies, with independently sourced county election office URLs where available. No actual 2026 results asserted.",
   "summary": {
     "states": 50,
     "countyEquivalents": 3143,
     "countySourcesIndependentlyLinked": 104,
-    "countySourcePagesResponding": 78,
+    "countySourcePagesResponding": 87,
     "countiesWithoutDirectVerifiedSource": 3039,
     "machineReadableCountyFeedsConfirmed": 0,
     "verified2026CountyReturnsBeforePollClose": 0
@@ -41,7 +41,7 @@
       "notIndependentlyLinked": 15,
       "stateAuthority": "https://azsos.gov/press",
       "authorityRole": "county-export-announcement",
-      "authorityConnectivity": "indeterminate",
+      "authorityConnectivity": "reachable",
       "countySources": {},
       "verifiedResultFeeds": 0,
       "note": "Source link and HTTP connectivity do not mean this county has a validated 2026 vote feed."
@@ -107,7 +107,7 @@
       "notIndependentlyLinked": 67,
       "stateAuthority": "https://floridaelectionwatch.gov/Downloads",
       "authorityRole": "county-extract",
-      "authorityConnectivity": "indeterminate",
+      "authorityConnectivity": "reachable",
       "countySources": {},
       "verifiedResultFeeds": 0,
       "note": "Source link and HTTP connectivity do not mean this county has a validated 2026 vote feed."
@@ -264,8 +264,8 @@
         "26003": {
           "county": "Alger",
           "sourceUrl": "https://www.algercounty.gov",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -426,8 +426,8 @@
         "26039": {
           "county": "Crawford",
           "sourceUrl": "https://www.crawfordco.org",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -435,8 +435,8 @@
         "26041": {
           "county": "Delta",
           "sourceUrl": "https://deltacountymi.gov",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -633,8 +633,8 @@
         "26085": {
           "county": "Lake",
           "sourceUrl": "https://lakecountymi.gov/clerk/",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -687,8 +687,8 @@
         "26097": {
           "county": "Mackinac",
           "sourceUrl": "https://www.mackinaccounty.net",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -750,8 +750,8 @@
         "26111": {
           "county": "Midland",
           "sourceUrl": "https://midlandcountymi.gov",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -822,8 +822,8 @@
         "26127": {
           "county": "Oceana",
           "sourceUrl": "https://oceana.mi.us",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -912,8 +912,8 @@
         "26151": {
           "county": "Sanilac",
           "sourceUrl": "https://www.sanilaccounty.gov",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -993,8 +993,8 @@
         "26165": {
           "county": "Wexford",
           "sourceUrl": "https://wexfordcounty.org",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1109,8 +1109,8 @@
         "34005": {
           "county": "Burlington",
           "sourceUrl": "https://www.burlingtoncountynj.gov/598/Election-Results",
-          "connectivity": "reachable",
-          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
+          "connectivity": "indeterminate",
+          "note": "Connection timeout or automated access blocked",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1127,8 +1127,8 @@
         "34009": {
           "county": "Cape May",
           "sourceUrl": "https://www.capemaycountyvotes.com/election-information/2026-election-results/",
-          "connectivity": "unavailable",
-          "note": "HTTP 405 to robot",
+          "connectivity": "indeterminate",
+          "note": "HTTP 202",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1217,8 +1217,8 @@
         "34029": {
           "county": "Ocean",
           "sourceUrl": "https://oceancountyclerk.com/frmElectionServices?page=results",
-          "connectivity": "indeterminate",
-          "note": "Connection timeout or automated access blocked",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1287,7 +1287,7 @@
       "notIndependentlyLinked": 33,
       "stateAuthority": "https://electionresults.sos.nm.gov/",
       "authorityRole": "county-results",
-      "authorityConnectivity": "indeterminate",
+      "authorityConnectivity": "reachable",
       "countySources": {},
       "verifiedResultFeeds": 0,
       "note": "Source link and HTTP connectivity do not mean this county has a validated 2026 vote feed."
@@ -1331,7 +1331,7 @@
       "notIndependentlyLinked": 88,
       "stateAuthority": "https://liveresults.ohiosos.gov/",
       "authorityRole": "state-and-county-results",
-      "authorityConnectivity": "indeterminate",
+      "authorityConnectivity": "reachable",
       "countySources": {},
       "verifiedResultFeeds": 0,
       "note": "Source link and HTTP connectivity do not mean this county has a validated 2026 vote feed."
