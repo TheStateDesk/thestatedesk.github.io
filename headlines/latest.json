@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T20:23:00.761440Z",
+  "generated_at": "2026-11-30T02:09:41.385991Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
+    "PBS NEWSHOUR",
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "PBS NEWSHOUR: no recent politics items",
     "BBC NEWS: no recent politics items",
     "AP VIA FLIPBOARD (UNOFFICIAL): no recent politics items"
   ],
@@ -31,6 +31,114 @@
     }
   ],
   "headlines": [
+    {
+      "title": "China's factory activity remains in contraction in November - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-30T01:38:00Z"
+    },
+    {
+      "title": "North Korea's Kim Jong Un to visit China at Xi's invitation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-30T01:22:00Z"
+    },
+    {
+      "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-30T01:03:00Z"
+    },
+    {
+      "title": "Israeli cabinet backs international force’s initial Gaza deployment",
+      "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T00:17:02Z"
+    },
+    {
+      "title": "Reaction to Spain's People's Party winning the election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmJjc3BzZE0tSkVMUDZ1VUp0UDgxMXdpV0p0cXVPZk4tajF4ZDJteC1kTWFLeUxPSTFpX3VmRmxvUWQtSGgteG5lMkdGR0UwdUpOTW90Q29GSFY0WFg1VGRSa3pMcUY1ajkxc0NGZmxNSFczaC1KVVJoN0FlTWE3TVR2dW5sZmZWOElxRFgySFB5MDhKcVRuR2RqZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T23:39:51Z"
+    },
+    {
+      "title": "What happens now after Spain's general election? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T23:20:48Z"
+    },
+    {
+      "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T22:58:05Z"
+    },
+    {
+      "title": "GOP rep calls for global AI guardrails",
+      "url": "https://thehill.com/homenews/house/6247415-gop-rep-calls-for-global-ai-guardrails/",
+      "source": "THE HILL",
+      "published_at": "2026-11-29T22:27:28Z"
+    },
+    {
+      "title": "This Colorado Republican sees himself as 'low drama' and hard-working. It might have saved his job",
+      "url": "https://www.pbs.org/newshour/politics/this-colorado-republican-sees-himself-as-low-drama-and-hard-working-it-might-have-saved-his-job",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-11-29T22:17:29Z"
+    },
+    {
+      "title": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T21:59:43Z"
+    },
+    {
+      "title": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T21:56:14Z"
+    },
+    {
+      "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+      "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-11-29T21:40:21Z"
+    },
+    {
+      "title": "GOP rep calls Huang scandal ‘counterintelligence embarrassment’",
+      "url": "https://thehill.com/homenews/house/6247302-gop-rep-calls-huang-scandal-counterintelligence-embarrassment/",
+      "source": "THE HILL",
+      "published_at": "2026-11-29T21:37:48Z"
+    },
+    {
+      "title": "Kremlin says Europe hindering Ukraine peace prospects - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T21:07:48Z"
+    },
+    {
+      "title": "College class finds that Khanna trades more stocks than anyone in Congress",
+      "url": "https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-11-29T21:06:28Z"
+    },
+    {
+      "title": "Thames Water creditors offer UK government 'golden share' in rescue bid, the Guardian reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHlPaTR5NWlST2Z2UUJXNjY3S05SQ1d2LXNobEtJT3U5OHoxblQ5VFZqYVNKOEV4akl5TXRGU3hHd0JjM1N1WENEaDEtLXc3ejk3bUg3eFZodHlYa3Rjb3ZFSkJrWTZSdExyMGVQX0FRZG9pd1dTRmZIZzR0UVRZLWJKSVNlVW0zWW5jVlN3cnRQUURqMnRYQlJIU2NhSE9KWHFvQ2E5eVJ3WGU3X2hPaUs4eEczaDRsc3BrUnZnYlBwZ29ZQ1I4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T21:01:43Z"
+    },
+    {
+      "title": "SpaceX labels report of Iran using Starlink to attack US ‘patently false’",
+      "url": "https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false/",
+      "source": "THE HILL",
+      "published_at": "2026-11-29T20:28:46Z"
+    },
+    {
+      "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-11-29T20:24:00Z"
+    },
     {
       "title": "Nikki Haley says GOP does not ‘want to go back to the days before Trump’",
       "url": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
@@ -66,114 +174,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXdheGFsRlAwR1htU3RiZXlJTkdtN2E4dmh6NGI0ZFhVV1kyTWlPMWt5cnZqTGY5aXlodGNyUTJ0cnRIRHV3aFhtTDdjYWo0UFBteV8wa1JZUHFhSHBtVnRiZXhoMmd2RmZ2cktmYWQyX2otQmt6T3lYcVZPZXk5RUhibFNvTUVqZkkyNjJ1UlN5Z2thSXA4SHhfQWRWc0p1eU9tcUpwcmRGZEQ1SDAyNXUxaGRUNUtQSUxkSQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-11-29T18:12:13Z"
-    },
-    {
-      "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T17:26:59Z"
-    },
-    {
-      "title": "Bream doubles down on saying ‘AI’ over ‘SI’ after Trump callout",
-      "url": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T17:17:23Z"
-    },
-    {
-      "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T17:13:43Z"
-    },
-    {
-      "title": "Supreme Court gears up for massive fight over assault weapons bans",
-      "url": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T17:00:00Z"
-    },
-    {
-      "title": "Affordability is a reproductive rights issue — Congress should act like it",
-      "url": "https://thehill.com/opinion/healthcare/6243401-congress-affordability-reproductive-rights/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T17:00:00Z"
-    },
-    {
-      "title": "GOP senators should stop digging and stand up to Trump’s lawless attack on the GAO",
-      "url": "https://thehill.com/opinion/white-house/6245736-gop-trample-gao-law/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T17:00:00Z"
-    },
-    {
-      "title": "Violence erupts in Albania on second day of anti-government protests - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T16:37:44Z"
-    },
-    {
-      "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T16:25:43Z"
-    },
-    {
-      "title": "Himes questions whether Trump’s Nvidia holdings played a role in Huang’s return",
-      "url": "https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T16:19:28Z"
-    },
-    {
-      "title": "Swiss vote to ban noisy fireworks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUGNpRnVyMW5nbVgyVlNLdzRVa1p4QmlqY3JTaFZVQXQyZ1FtcksxYmp1YW1Nb3BFVWtqNHpKQnpmRFhiT0lJZXcwTVBkNE92TUhIYjRiSHVKYXhjcHJVejBfSWhtbUdvSjVXM2huZldJVURvTGtNTW10c04?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T15:49:43Z"
-    },
-    {
-      "title": "It's election day in Spain. The far right may be in sight of power. - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjNuZWFaN0YwVUxnZWxpS0JKbWpFY3VxUE9oTnZxZjBPMnpuV0R4THl6WFVYbV8zTktEd2Rfd0lUWFY1UERTblpKX19PZjd2TEdiODZ4WjFVb3NNdlNiaUlGRXFtRjZSelhTaGYxWFhHc3QzUUM5WEVVTEFtMmRxbnJQRUt0anA0WFloRXpVbllqVUxUNjZ3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T15:30:42Z"
-    },
-    {
-      "title": "Democratic governor says he set up Trump Accounts for his children",
-      "url": "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T15:08:51Z"
-    },
-    {
-      "title": "China is shooting for Jupiter’s moon with a mission to Callisto",
-      "url": "https://thehill.com/opinion/technology/6243190-china-tianwen-4-callisto-mission/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T15:00:00Z"
-    },
-    {
-      "title": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T14:35:44Z"
-    },
-    {
-      "title": "Zelensky rejects US-mediated peace deal with Russia that ‘makes Ukraine pay’",
-      "url": "https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T14:01:04Z"
-    },
-    {
-      "title": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T13:15:39Z"
-    },
-    {
-      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-      "source": "NPR",
-      "published_at": "2026-11-29T13:06:18Z"
-    },
-    {
-      "title": "Netanyahu, Eisenkot meet to discuss unity government",
-      "url": "https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer/",
-      "source": "THE HILL",
-      "published_at": "2026-11-29T13:02:28Z"
     }
   ]
 }
