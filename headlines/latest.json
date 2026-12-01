@@ -1,29 +1,57 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T12:10:25.077971Z",
+  "generated_at": "2026-12-01T03:02:00.669592Z",
   "sources_checked": 8,
   "sources_reporting": [
+    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
-    "REUTERS VIA GOOGLE NEWS"
+    "BBC NEWS",
+    "AP VIA FLIPBOARD (UNOFFICIAL)"
   ],
-  "source_warnings": [
-    "NPR: no recent politics items",
-    "BBC NEWS: no recent politics items",
-    "AP VIA FLIPBOARD (UNOFFICIAL): no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
     {
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-11-30T09:13:58Z",
+      "title": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
+      "url": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T20:51:26Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/supreme-court-title-ix-machelle-joseph-4ba511c608a591496ba42e54ecb22638?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 13,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump administration issues new warning to U.S. companies about risks in China",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-11-30T21:07:46Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-huang-nvidia-china-guns-5d49d292fa11694f31e006229b9d51c9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Watch: Melania Trump unveils White House Christmas decorations",
+      "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-11-30T16:39:28Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6248176-watch-live-melania-trump-foster-children-white-house-holiday-event/"
         }
       ],
       "priority_score": 5,
@@ -32,148 +60,148 @@
   ],
   "headlines": [
     {
-      "title": "Spain's Sanchez quits as Socialist Party leader after election loss - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUR5UG82TVFNeDBBejQ5b19FMnFVWFhkcF9jbnpjTC1teGxVMk9wX01LdUU2TVpjTkkzTGtuVHZfc19LcTRPZHRyTEo1cjNWQ0RHOVozYWM4LTUzNmk1Z3ZUanlJOU5reHNsa1dRYWJwWHB1MXc3X2RMQWZHV2oyT2xHbkRzWWx1NUhSaFBCUi1hc1Q3Y2tYMzB2SzVKbGlZMlJidjEzQmFXbnFHSWp4U2hkNDREaHVyVkdMSW9uSS1jZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T11:45:44Z"
-    },
-    {
-      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
       "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-11-30T11:43:18Z"
+      "published_at": "2026-12-01T02:47:55Z"
     },
     {
-      "title": "Sweden's Kristersson to form centre-right minority coalition government - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWE0tX1cycFFZV195SXBqeVd3WGVCVlc0R0Z2MjlCWVN3ZmZDM3AxcXRmZlc2YjlmMlpTMlVxOFk2ZENBeU04eW4wRC1hNTdsRE9DNURsbGI3U1VJXzU5dzdOYkJ2MFV5OUo1OTNmNUQ3MmpEZERBX0tpTzcwZjI2QU81QlU4LTVFbElFcGxkcGFxS0dlT1BpYVRWdXVlMnE5b1VyMXBLcXg2MXIxb01iNWdkSmVaWUE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T11:41:45Z"
+      "title": "Trump administration names self-described ‘MAHA Mom’ as acting FDA chief",
+      "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T02:26:53Z"
     },
     {
-      "title": "US Supreme Court case tests limits of Title IX protections for workers - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNEhneFZLazdTSE1ZLUMzSmR0eWtqaElWdlVPN1RtWm9aMnhBQUw3U1h1bmpFUGR1cFJGZUdwQjFmVVJ5SnEtdVZzWEdYXzZIQThSbDJvSzROa0FQeUNjV0VLVDB1YkNuTlY5WVRlVElwUG96ZW84aHBKODczNjZiWVZaaEZpVmFXTEt1SjNIX0NPa3FZck9qdjN6TUktNjUtcEtKQWNqSjdNRndvZGlaamZRYk96dGs?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T11:30:09Z"
+      "title": "US military blows up another alleged drug trafficking boat, raising death toll to 250",
+      "url": "https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T00:59:09Z"
     },
     {
-      "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T10:45:26Z"
+      "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
+      "url": "https://apnews.com/article/fda-brenner-rfk-commissioner-314e69c5c8fe47165f79263f6b4b7b24?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-01T00:40:46Z"
     },
     {
-      "title": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeDR6aGY0YTJDOHF4WWpXc3Zwb0Y1VlZ6eE5DakhZLUVPY18zTG9rUTlRQmM3THFuVUhBd3BseTdVbHJZTHIyMGlrTld4WkhxV0xLc1FiY2ZGak1jSjlwV0c1MVZqRl9rNVc3S2JtVWJ6M0NTV1Vja2JRYlppczVydXBjVnMtODdRdDBER0RlTVlOTTU2VkRvTHRsdnBiUWpEaHZKa3EyU19hdFMzdFNuQmJXd3lia25GQjZ0bVJOemdVaEk?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T09:49:25Z"
+      "title": "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
+      "url": "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T00:19:19Z"
     },
     {
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "title": "Trump administration warns of new ‘significant’ risks to US businesses in China",
+      "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T23:56:10Z"
+    },
+    {
+      "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+      "url": "https://www.pbs.org/newshour/show/nvidia-ceo-testimony-and-shutdown-fight-highlight-busy-week-for-congress",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-11-30T23:45:45Z"
+    },
+    {
+      "title": "Board of Peace officials brief Trump and UN on Gaza developments",
+      "url": "https://apnews.com/article/israel-gaza-trump-palestinians-board-peace-ad677780bf755628174b988c788afc92?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-11-30T23:34:29Z"
+    },
+    {
+      "title": "Trump nominates former Rep. Louie Gohmert to be a US attorney in Texas",
+      "url": "https://thehill.com/homenews/administration/6249862-trump-nominates-louis-gohmert-texas/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T23:02:13Z"
+    },
+    {
+      "title": "Van Hollen memo lays out reforms he would make as Senate majority leader",
+      "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T22:38:33Z"
+    },
+    {
+      "title": "John Wayne Airport faces vote to remove actor’s name",
+      "url": "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T22:22:52Z"
+    },
+    {
+      "title": "Jeffries accuses GOP of trying to ‘bury’ truth about Huang spy scandal",
+      "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T22:21:57Z"
+    },
+    {
+      "title": "Alex Jones claims MAGA ‘worse than dead’ after GOP upset",
+      "url": "https://thehill.com/homenews/administration/6249669-alex-jones-maga-dead/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T22:08:41Z"
+    },
+    {
+      "title": "Knicks bash ‘biased left-wing’ New York Times over report of skipping White House trip",
+      "url": "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T21:11:24Z"
+    },
+    {
+      "title": "Israel greenlights ‘initial pilot’ of foreign peacekeepers in Gaza",
+      "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T21:08:55Z"
+    },
+    {
+      "title": "Trump administration issues new warning to U.S. companies about risks in China",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-11-30T21:07:46Z"
+    },
+    {
+      "title": "Jeffries urges Democrats to oppose procedural vote on permitting reform",
+      "url": "https://thehill.com/policy/energy-environment/6249528-jeffries-democrats-permitting-reform-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T21:06:11Z"
+    },
+    {
+      "title": "Mississippi governor calls for Supreme Court redistricting special session",
+      "url": "https://thehill.com/homenews/state-watch/6249522-reeves-calls-supreme-court-redistricting/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T21:01:15Z"
+    },
+    {
+      "title": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
+      "url": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
+      "source": "THE HILL",
+      "published_at": "2026-11-30T20:51:26Z"
+    },
+    {
+      "title": "These identical twins are making history, with one replacing the other in Congress",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+      "source": "NPR",
+      "published_at": "2026-11-30T20:45:23Z"
+    },
+    {
+      "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
+      "url": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
       "source": "THE GUARDIAN",
-      "published_at": "2026-11-30T09:13:58Z"
+      "published_at": "2026-11-30T20:11:05Z"
     },
     {
-      "title": "Spain's Sanchez convenes party leadership after election defeat - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTWpvRVViWFd6WC13N3Vfazg4U1pUV0pqYnREb25TZE5lRmdkdHlRX2R0cXVGREtLNFE1ZFBNUUEwVmtJZkFseHUyU0FzS3kzVmZyTURuRUpKV3l0Q3BLUFZrZi1SakVDMDNzSXRzN2ZaV0FVdWV5QTk1TzZDRThMc3FfbElBd3dCODZjTkktZXNjQlBxV2tMMHNMaFBNcW5ReXBfVmNYV2FuVGtUNHRzZQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T07:53:00Z"
-    },
-    {
-      "title": "In Australia, a state Labor wipeout sounds the alarm for federal election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNzBYZElxMzBUajhKLVhndWRYYmJRN0VscUxvS0x3Y1lXV1RzbmdkVkNUa3BlM0hFaW1zVDItek1CWkRRZVN4MkxGaVRXR3haZHNNTTJTMjRRVXZNb1g0YlNQSkdhOGhmVFBWcm44aHp0XzljODIyekxvTFUwcXgwdURuVmFPWWJrekJmcXJLWmtNVEdDNFZlZUVXYnBjY1pBV1VUWm9UVzB2VWRqdnhsNTJRRFQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T06:23:00Z"
-    },
-    {
-      "title": "Spain Swings Right: PP, Vox win majority in election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4QkhFaEUzTFk4cFNmRldqMXpnQWFhZzIxXzhLaUNBUlI5NEFkcEFGS2xwRVU3bU44R2szcVA0RER2WWMzNXJUQmtlalVBTEVhQ3Q5c1JnSW9XOVB0WmtfWXNPdjE1T05BanZTaWZXSXR6RWhPa1NfMXB3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T06:17:59Z"
-    },
-    {
-      "title": "How China's BYD laid groundwork for first European car plant deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd5a3lBbGFEVFpRcWEwWEVCSmhORWxWWHFha1RUbTR6QU9FQzVJQndzUFpaeW1EMFBqcC1qZUlUQUpnMDc0RVRBUzNwZkpQY2ktWnh4UG4wRUZVZ2ZCdURDRW5fUG94U2Y0WE9GcWR0c190T3hLRzZ5cnVuc1BIbGFQbVdMRTRtY2M1d3BWZHRGZHg0VHljaDI1?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T06:03:00Z"
-    },
-    {
-      "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T04:11:00Z"
-    },
-    {
-      "title": "Trump calls Jensen Huang ‘brilliant guy,’ compares him to Babe Ruth",
-      "url": "https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/",
+      "title": "Why Danny Trejo says he’s stuck in controversial immigration film",
+      "url": "https://thehill.com/blogs/in-the-know/6247474-danny-trejo-controversy-pawn-shop-movie-ice-critics/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T03:59:55Z"
+      "published_at": "2026-11-30T19:14:22Z"
     },
     {
-      "title": "Incoming Democratic veterans urge end to Iran war",
-      "url": "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/",
+      "title": "The fraud is still out there: Trump gave up on DOGE too soon",
+      "url": "https://thehill.com/opinion/finance/6248933-trump-quits-doge-midterm-impact/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T02:29:20Z"
+      "published_at": "2026-11-30T19:00:00Z"
     },
     {
-      "title": "Vietnam-China JV launches autos factory, starts building chip, robotics plants - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHh2X1Q0cG9MMW91ZHVKRHhIWFV2VGFJYXlnUGVZZGNTSWJJSk8zSXlvdzI3N0JYcTRFOWFENUwtSGpFQk5hZEtsLUd4dWVJZkNxVVU2YjR0c25idXN0S1lwcnJFdmdES1Zzc3h3ajdJRU1KbzdRY1hmOTM2amJxSEVXeTNUbHZ3b2Y4TXZuSEljcnQyR0VMNWpmSDlWWEQ1SU1ReG43ZXZHcWgzd1RFTk11aTctODEyY0RVRS1BZXRwSHl4cEE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T02:07:00Z"
-    },
-    {
-      "title": "China's factory sector stays in reverse, contracts for fourth time in five months - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T01:38:00Z"
-    },
-    {
-      "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T01:22:00Z"
-    },
-    {
-      "title": "North Korean leader Kim Jong Un will visit China, Xinhua reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T01:12:00Z"
-    },
-    {
-      "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T01:03:00Z"
-    },
-    {
-      "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-30T00:32:00Z"
-    },
-    {
-      "title": "Israeli cabinet backs international force’s initial Gaza deployment",
-      "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/",
+      "title": "Live updates: Congress returns for lame-duck sprint, with Nvidia in spotlight",
+      "url": "https://thehill.com/homenews/administration/6247461-live-updates-trump-congress-lame-duck/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T00:17:02Z"
-    },
-    {
-      "title": "What happens now after Spain's general election? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T23:12:00Z"
-    },
-    {
-      "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T22:58:05Z"
-    },
-    {
-      "title": "Reaction to Spain's People's Party winning the election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmJjc3BzZE0tSkVMUDZ1VUp0UDgxMXdpV0p0cXVPZk4tajF4ZDJteC1kTWFLeUxPSTFpX3VmRmxvUWQtSGgteG5lMkdGR0UwdUpOTW90Q29GSFY0WFg1VGRSa3pMcUY1ajkxc0NGZmxNSFczaC1KVVJoN0FlTWE3TVR2dW5sZmZWOElxRFgySFB5MDhKcVRuR2RqZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-11-29T22:41:00Z"
+      "published_at": "2026-11-30T18:56:56Z"
     }
   ]
 }
