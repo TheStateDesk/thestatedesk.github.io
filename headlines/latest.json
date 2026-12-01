@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:02:00.669592Z",
+  "generated_at": "2026-12-01T20:49:34.402195Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -8,50 +8,86 @@
     "THE GUARDIAN",
     "PBS NEWSHOUR",
     "BBC NEWS",
-    "AP VIA FLIPBOARD (UNOFFICIAL)"
+    "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [],
+  "source_warnings": [
+    "AP VIA FLIPBOARD (UNOFFICIAL): no recent politics items"
+  ],
   "priority": [
     {
-      "title": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
-      "url": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T20:51:26Z",
-      "source_count": 2,
+      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-01T20:35:02Z",
+      "source_count": 3,
       "other_sources": [
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/supreme-court-title-ix-machelle-joseph-4ba511c608a591496ba42e54ecb22638?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 13,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump administration issues new warning to U.S. companies about risks in China",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-11-30T21:07:46Z",
-      "source_count": 2,
-      "other_sources": [
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader"
+        },
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-huang-nvidia-china-guns-5d49d292fa11694f31e006229b9d51c9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Watch: Melania Trump unveils White House Christmas decorations",
-      "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+      "title": "Trump given Persian-style rug with his face on it",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-11-30T16:39:28Z",
+      "published_at": "2026-12-01T19:43:01Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6248176-watch-live-melania-trump-foster-children-white-house-holiday-event/"
+          "url": "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Live updates: Schumer beats Van Hollen 38-12 to lead Senate Democrats",
+      "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T19:30:50Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/schumer-and-van-hollen-face-off-in-secret-vote-to-become-senate-democratic-leader"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Chuck Schumer wins Senate leadership vote – video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-01T19:09:06Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-01T18:18:22Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
         }
       ],
       "priority_score": 5,
@@ -60,148 +96,148 @@
   ],
   "headlines": [
     {
-      "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T02:47:55Z"
+      "published_at": "2026-12-01T20:35:02Z"
     },
     {
-      "title": "Trump administration names self-described ‘MAHA Mom’ as acting FDA chief",
-      "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
-      "source": "THE HILL",
-      "published_at": "2026-12-01T02:26:53Z"
-    },
-    {
-      "title": "US military blows up another alleged drug trafficking boat, raising death toll to 250",
-      "url": "https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/",
-      "source": "THE HILL",
-      "published_at": "2026-12-01T00:59:09Z"
-    },
-    {
-      "title": "Trump administration names RFK Jr. ally to lead FDA on temporary basis",
-      "url": "https://apnews.com/article/fda-brenner-rfk-commissioner-314e69c5c8fe47165f79263f6b4b7b24?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-01T00:40:46Z"
-    },
-    {
-      "title": "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
-      "url": "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
-      "source": "THE HILL",
-      "published_at": "2026-12-01T00:19:19Z"
-    },
-    {
-      "title": "Trump administration warns of new ‘significant’ risks to US businesses in China",
-      "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T23:56:10Z"
-    },
-    {
-      "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
-      "url": "https://www.pbs.org/newshour/show/nvidia-ceo-testimony-and-shutdown-fight-highlight-busy-week-for-congress",
+      "title": "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
+      "url": "https://www.pbs.org/newshour/world/watch-trump-signs-notice-to-congress-in-move-to-end-restrictions-on-azerbaijan",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-11-30T23:45:45Z"
+      "published_at": "2026-12-01T20:31:47Z"
     },
     {
-      "title": "Board of Peace officials brief Trump and UN on Gaza developments",
-      "url": "https://apnews.com/article/israel-gaza-trump-palestinians-board-peace-ad677780bf755628174b988c788afc92?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-11-30T23:34:29Z"
-    },
-    {
-      "title": "Trump nominates former Rep. Louie Gohmert to be a US attorney in Texas",
-      "url": "https://thehill.com/homenews/administration/6249862-trump-nominates-louis-gohmert-texas/",
+      "title": "Supreme Court seems divided over whether Alaska can seize pilot’s plane over alcohol violation",
+      "url": "https://thehill.com/regulation/court-battles/6249829-supreme-court-dry-village-alcohol/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T23:02:13Z"
+      "published_at": "2026-12-01T20:19:03Z"
     },
     {
-      "title": "Van Hollen memo lays out reforms he would make as Senate majority leader",
-      "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T22:38:33Z"
-    },
-    {
-      "title": "John Wayne Airport faces vote to remove actor’s name",
-      "url": "https://thehill.com/homenews/state-watch/6249667-john-wayne-airport-name-vote/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T22:22:52Z"
-    },
-    {
-      "title": "Jeffries accuses GOP of trying to ‘bury’ truth about Huang spy scandal",
-      "url": "https://thehill.com/homenews/house/6249726-hakeem-jeffries-republicans-jensen-huang-nvidia-scandal/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T22:21:57Z"
-    },
-    {
-      "title": "Alex Jones claims MAGA ‘worse than dead’ after GOP upset",
-      "url": "https://thehill.com/homenews/administration/6249669-alex-jones-maga-dead/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T22:08:41Z"
-    },
-    {
-      "title": "Knicks bash ‘biased left-wing’ New York Times over report of skipping White House trip",
-      "url": "https://thehill.com/policy/sports-gaming/6249518-knicks-blast-ny-times-trump-white-house-story/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T21:11:24Z"
-    },
-    {
-      "title": "Israel greenlights ‘initial pilot’ of foreign peacekeepers in Gaza",
-      "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T21:08:55Z"
-    },
-    {
-      "title": "Trump administration issues new warning to U.S. companies about risks in China",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-11-30T21:07:46Z"
-    },
-    {
-      "title": "Jeffries urges Democrats to oppose procedural vote on permitting reform",
-      "url": "https://thehill.com/policy/energy-environment/6249528-jeffries-democrats-permitting-reform-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T21:06:11Z"
-    },
-    {
-      "title": "Mississippi governor calls for Supreme Court redistricting special session",
-      "url": "https://thehill.com/homenews/state-watch/6249522-reeves-calls-supreme-court-redistricting/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T21:01:15Z"
-    },
-    {
-      "title": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
-      "url": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T20:51:26Z"
-    },
-    {
-      "title": "These identical twins are making history, with one replacing the other in Congress",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-      "source": "NPR",
-      "published_at": "2026-11-30T20:45:23Z"
-    },
-    {
-      "title": "Knicks reportedly skipping White House visit despite owner Dolan’s desire to accept invite",
-      "url": "https://www.theguardian.com/sport/2026/nov/30/knicks-reportedly-skipping-white-house-visit-despite-owner-dolans-desire-to-accept-invite",
+      "title": "US House advances Trump-backed energy permitting bill",
+      "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
       "source": "THE GUARDIAN",
-      "published_at": "2026-11-30T20:11:05Z"
+      "published_at": "2026-12-01T20:09:20Z"
     },
     {
-      "title": "Why Danny Trejo says he’s stuck in controversial immigration film",
-      "url": "https://thehill.com/blogs/in-the-know/6247474-danny-trejo-controversy-pawn-shop-movie-ice-critics/",
+      "title": "Omar says ‘low quality’ Trump monuments may simply ‘demolish’ themselves",
+      "url": "https://thehill.com/homenews/house/6252071-omar-calls-trump-projects-low-quality/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T19:14:22Z"
+      "published_at": "2026-12-01T20:08:04Z"
     },
     {
-      "title": "The fraud is still out there: Trump gave up on DOGE too soon",
-      "url": "https://thehill.com/opinion/finance/6248933-trump-quits-doge-midterm-impact/",
-      "source": "THE HILL",
-      "published_at": "2026-11-30T19:00:00Z"
+      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T19:48:11Z"
     },
     {
-      "title": "Live updates: Congress returns for lame-duck sprint, with Nvidia in spotlight",
-      "url": "https://thehill.com/homenews/administration/6247461-live-updates-trump-congress-lame-duck/",
+      "title": "Trump given Persian-style rug with his face on it",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-01T19:43:01Z"
+    },
+    {
+      "title": "Live updates: Schumer beats Van Hollen 38-12 to lead Senate Democrats",
+      "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
       "source": "THE HILL",
-      "published_at": "2026-11-30T18:56:56Z"
+      "published_at": "2026-12-01T19:30:50Z"
+    },
+    {
+      "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T19:25:10Z"
+    },
+    {
+      "title": "US House to vote on new push to force release of Epstein files - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T19:10:16Z"
+    },
+    {
+      "title": "Trump’s immigration crackdown fuels first projected population decline: Analysis",
+      "url": "https://thehill.com/homenews/administration/6251474-us-population-set-shrink-migration-impact/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T19:09:35Z"
+    },
+    {
+      "title": "Chuck Schumer wins Senate leadership vote – video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-01T19:09:06Z"
+    },
+    {
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-01T19:04:12Z"
+    },
+    {
+      "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T19:03:01Z"
+    },
+    {
+      "title": "Portugal's Rangel expects major changes to Spain's immigration policy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3ltVF9iZlNJc0lmVk1uZ0xCa0VVR2JNd0xBUFNpRDFoRmdvaVBoU1pvbnB4ZDhXRnFVZUp3Wl83RHdEY1VmQ2R0QmxzSmNxZDZJMVR3SUZzQU1LbVlkNkltNjdiQUdVUG9WMFk1STBuLTJGMWJhQ095TGNKQk9mOFlQaXBxV2tydlJZYmMxYkZ1TGFMS1R5dHRScVdnYW9uNllFZHpNclFnUVNCaGlZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T19:02:05Z"
+    },
+    {
+      "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T18:57:41Z"
+    },
+    {
+      "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T18:57:22Z"
+    },
+    {
+      "title": "Trump says US is not looking for an agreement with Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T18:52:48Z"
+    },
+    {
+      "title": "Trump given a rug with his face on it by Azerbaijan’s president",
+      "url": "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T18:49:45Z"
+    },
+    {
+      "title": "Jon Ossoff abstains from Senate leadership vote",
+      "url": "https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T18:48:14Z"
+    },
+    {
+      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-01T18:45:17Z"
+    },
+    {
+      "title": "Congress is running out of road for BUILD America 250",
+      "url": "https://thehill.com/opinion/congress-blog/economy-budget/6249443-congress-delays-infrastructure-investment/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T18:30:00Z"
+    },
+    {
+      "title": "3 tankers hit mines near Strait of Hormuz, Iran says",
+      "url": "https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T18:23:48Z"
+    },
+    {
+      "title": "Johnson predicts near-full House GOP turnout for Tuesday after dozens of absences",
+      "url": "https://thehill.com/homenews/house/6251622-johnson-expects-full-gop-attendance/",
+      "source": "THE HILL",
+      "published_at": "2026-12-01T18:20:36Z"
     }
   ]
 }
