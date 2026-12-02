@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-01T03:54:20.600038+00:00",
+  "updatedAt": "2026-12-02T04:32:03.978887+00:00",
   "events": [
-    {
-      "at": "2026-10-30T14:12:58.031703+00:00",
-      "county": "Oceana",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://oceana.mi.us/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-30T22:59:45.639921+00:00",
-      "county": "Livingston",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-10-31T07:00:54.466531+00:00",
-      "county": "Livingston",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-10-31T07:00:54.466531+00:00",
       "county": "Oceana",
@@ -1404,6 +1380,30 @@
     },
     {
       "at": "2026-12-01T03:54:20.600038+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-02T04:32:03.978887+00:00",
+      "county": "Houghton",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://www.houghtoncounty.net/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-02T04:32:03.978887+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-02T04:32:03.978887+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
