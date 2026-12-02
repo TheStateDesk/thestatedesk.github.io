@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T20:49:34.402195Z",
+  "generated_at": "2026-12-02T16:42:47.248346Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -8,236 +8,186 @@
     "THE GUARDIAN",
     "PBS NEWSHOUR",
     "BBC NEWS",
+    "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "AP VIA FLIPBOARD (UNOFFICIAL): no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
     {
-      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T20:35:02Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader"
-        },
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump given Persian-style rug with his face on it",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-01T19:43:01Z",
+      "title": "Listen live: Supreme Court takes up high-stakes fight over assault weapons bans",
+      "url": "https://thehill.com/regulation/court-battles/6253351-listen-live-supreme-court-ar-15-assault-weapons-ban-arguments/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T14:00:00Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "THE HILL",
-          "url": "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/supreme-court-assault-weapons-ban-ar15-698d20b45b9e69b0f443e7fbdf65068d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
-      "priority_score": 5,
+      "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Live updates: Schumer beats Van Hollen 38-12 to lead Senate Democrats",
-      "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+      "title": "Supreme Court mulls whether states can ban AR-15s under Second Amendment",
+      "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T19:30:50Z",
+      "published_at": "2026-12-02T11:00:00Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/schumer-and-van-hollen-face-off-in-secret-vote-to-become-senate-democratic-leader"
+          "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment"
         }
       ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Chuck Schumer wins Senate leadership vote – video",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T19:09:06Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T18:18:22Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
-        }
-      ],
-      "priority_score": 5,
+      "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T20:35:02Z"
-    },
-    {
-      "title": "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
-      "url": "https://www.pbs.org/newshour/world/watch-trump-signs-notice-to-congress-in-move-to-end-restrictions-on-azerbaijan",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-01T20:31:47Z"
-    },
-    {
-      "title": "Supreme Court seems divided over whether Alaska can seize pilot’s plane over alcohol violation",
-      "url": "https://thehill.com/regulation/court-battles/6249829-supreme-court-dry-village-alcohol/",
+      "title": "Thune says Lutnick should testify before Senate Banking panel",
+      "url": "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T20:19:03Z"
+      "published_at": "2026-12-02T16:31:53Z"
     },
     {
-      "title": "US House advances Trump-backed energy permitting bill",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T20:09:20Z"
-    },
-    {
-      "title": "Omar says ‘low quality’ Trump monuments may simply ‘demolish’ themselves",
-      "url": "https://thehill.com/homenews/house/6252071-omar-calls-trump-projects-low-quality/",
-      "source": "THE HILL",
-      "published_at": "2026-12-01T20:08:04Z"
-    },
-    {
-      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T19:48:11Z"
-    },
-    {
-      "title": "Trump given Persian-style rug with his face on it",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-01T19:43:01Z"
+      "published_at": "2026-12-02T16:12:07Z"
     },
     {
-      "title": "Live updates: Schumer beats Van Hollen 38-12 to lead Senate Democrats",
-      "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/",
+      "title": "Trump withdraws judicial nomination after Cornyn objection",
+      "url": "https://thehill.com/homenews/administration/6254039-trump-gaiser-fahey-cornyn-judicial-nomination/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T19:30:50Z"
+      "published_at": "2026-12-02T15:50:35Z"
     },
     {
-      "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
+      "title": "Trump administration to issue first definition of ultra-processed foods - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkh2YkVsU1VzTkZGdlZaNmlyVi1qRF9tYy1qTEg1NDNxekxLY0RFX0JsZDlyMHM5RGt3ZXpiTE8zNnVQdEdNbWFHR0FTbjNFYkRrRGc2TEwxS2hHTGRwTG9TaXJHdk90R2EwbzJCVk0xWE1tc1gzMWFSSHU1bzBvak9mWDdUckFzN3JvR1FWRndoSDlCX3RHS3NYbmlxRkdnN0dQNjlack9GQ3llWldPejh5VDNRSWk1UUE?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T19:25:10Z"
+      "published_at": "2026-12-02T15:50:34Z"
     },
     {
-      "title": "US House to vote on new push to force release of Epstein files - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREhtR3BDTm14ejFWdXRob3dnMnZaaWZjNUtRQmJuUXExSjVUR2FaQ1hQazNKQzJjRVd5Qlh6WUZodnlVMDB5eFp0NHcyRHBmN0JZcXJZbTQ3LTJjaVEyX0l6Q1VNMEthMmxmVWFPM3ZVbFVUOTcyLWdobzFZMEdXTzdLclRSRUF6UUM0cmltXzBFSXdMX1M3UkdSczZUamVkTVhTZGJ3?oc=5",
+      "title": "US lawmakers to question Nvidia general counsel over chip smuggling to China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T19:10:16Z"
+      "published_at": "2026-12-02T15:34:59Z"
     },
     {
-      "title": "Trump’s immigration crackdown fuels first projected population decline: Analysis",
-      "url": "https://thehill.com/homenews/administration/6251474-us-population-set-shrink-migration-impact/",
+      "title": "The benefits and limits of Melania Trump’s ceasefire in Ukraine",
+      "url": "https://thehill.com/opinion/international/6252068-oleschky-humanitarian-ceasefire-success/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T19:09:35Z"
+      "published_at": "2026-12-02T15:30:00Z"
     },
     {
-      "title": "Chuck Schumer wins Senate leadership vote – video",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
+      "title": "Trump to sign energy permitting bill on Thursday, White House official says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1F6MFZWXzNMZzAybFFSeEpSTGI1d2ItWFd5NlEyVmdCTG5xcHdWYU9pck9fYVRmVjNHWEx0M0dCMU90dDk4Y0JEUnpLbko0SjhfY0pDNkZJbktGekZpNk5wRGFrc3BNWGg5dlFpeXk0MU5OZ3g0RGd0T0tSSDI2cjRFc05TbDJvRTBHb3JvZjRlbHBQQUxGYXN0eWhrZnNaa01ZOGtRbEFiX1ZqbDJjWTBEcFNSOXE5TTlfai1n?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-02T15:25:19Z"
+    },
+    {
+      "title": "US Supreme Court hears arguments over bans on assault rifles - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-02T15:24:00Z"
+    },
+    {
+      "title": "McCaul: Nvidia chip sales to China ‘borderline treason and espionage’",
+      "url": "https://thehill.com/homenews/house/6253458-mccaul-nvidia-ai-chips-china/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T15:13:27Z"
+    },
+    {
+      "title": "Live updates: Supreme Court hears AR-15 ban arguments; Duffy faces Senate grilling",
+      "url": "https://thehill.com/homenews/administration/6253019-live-updates-trump-supreme-court-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T15:07:03Z"
+    },
+    {
+      "title": "Smarter networks, not tariff walls, will secure America’s economic future",
+      "url": "https://thehill.com/opinion/finance/6252153-us-tariffs-supply-chains/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T15:00:00Z"
+    },
+    {
+      "title": "Trump expected to sign second House-passed Epstein bill: GOP rep",
+      "url": "https://thehill.com/homenews/house/6253377-buddy-carter-donald-trump-thomas-massie-jeffrey-epstein-files-transparency-act-2/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T14:00:04Z"
+    },
+    {
+      "title": "Listen live: Supreme Court takes up high-stakes fight over assault weapons bans",
+      "url": "https://thehill.com/regulation/court-battles/6253351-listen-live-supreme-court-ar-15-assault-weapons-ban-arguments/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T14:00:00Z"
+    },
+    {
+      "title": "Watch live: Duffy testifies before Senate on FAA overhaul, outages",
+      "url": "https://thehill.com/policy/transportation/6253349-watch-live-duffy-testifies-senate-faa-funding-ground-stop/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T14:00:00Z"
+    },
+    {
+      "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-01T19:09:06Z"
+      "published_at": "2026-12-02T13:46:39Z"
     },
     {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-01T19:04:12Z"
-    },
-    {
-      "title": "Trump and Azerbaijan leader meet at White House to deepen ties - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQmRnQ0JhdVVqellmdENWMVRFVTNETVpHNHN5QmQ5S2lUaGkzYkxmX2lRM0ZBa09DSWphV3gtdHAwbEZPVWtNYTNuNDZPQzVLMnUtX2IxWU83dkZubTFILTZEaENaYTBOT2h3LW1zMzVNT2xTQnkySHF0SWZ5LTU3Q1ljM1FzMVhEcWNZZENqaXRlN1F0Um5saTF3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T19:03:01Z"
-    },
-    {
-      "title": "Portugal's Rangel expects major changes to Spain's immigration policy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3ltVF9iZlNJc0lmVk1uZ0xCa0VVR2JNd0xBUFNpRDFoRmdvaVBoU1pvbnB4ZDhXRnFVZUp3Wl83RHdEY1VmQ2R0QmxzSmNxZDZJMVR3SUZzQU1LbVlkNkltNjdiQUdVUG9WMFk1STBuLTJGMWJhQ095TGNKQk9mOFlQaXBxV2tydlJZYmMxYkZ1TGFMS1R5dHRScVdnYW9uNllFZHpNclFnUVNCaGlZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T19:02:05Z"
-    },
-    {
-      "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T18:57:41Z"
-    },
-    {
-      "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTkxNzNwMGpKbTZpVnhRUnNwaC02aTFObWhnZ3ZaZ2JlZmdFNXI0bkhXN2pwR0RqSUFMZHFDN1FIVnFYYXpZR080ZzFnVFRYWVpEQUlhQlpRa3NUdFYzdUJRXzNCblktd3RZdVMwdXI3TjdSMVFnRWhEcU41NzZzVFlFTHBBbnZKM3lJWUhtYmQ4M1ZMZ05GV1NYZGdvOU1EdndFR1p0NDBBSzhHbXVYYzRTd1M4UQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T18:57:22Z"
-    },
-    {
-      "title": "Trump says US is not looking for an agreement with Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T18:52:48Z"
-    },
-    {
-      "title": "Trump given a rug with his face on it by Azerbaijan’s president",
-      "url": "https://thehill.com/blogs/in-the-know/6251734-trump-rug-azerbaijan-president/",
+      "title": "Van Hollen: ‘No regrets’ on Senate leadership bid",
+      "url": "https://thehill.com/homenews/senate/6253323-chris-van-hollen-senate-leadership-race-loss/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T18:49:45Z"
+      "published_at": "2026-12-02T13:43:45Z"
     },
     {
-      "title": "Jon Ossoff abstains from Senate leadership vote",
-      "url": "https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/",
+      "title": "Thune presses Senate colleagues on attendance: ‘We have to be here’",
+      "url": "https://thehill.com/homenews/senate/6253395-john-thune-donald-trump-gop-senate-attendance/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T18:48:14Z"
+      "published_at": "2026-12-02T13:30:07Z"
     },
     {
-      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+      "title": "How to stop China’s nuclear buildup: Put Golden Dome on the table",
+      "url": "https://thehill.com/opinion/international/6251701-china-nuclear-arsenal-buildup/",
+      "source": "THE HILL",
+      "published_at": "2026-12-02T13:30:00Z"
+    },
+    {
+      "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+      "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-02T13:22:56Z"
+    },
+    {
+      "title": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlc5dVlLcGtrRDVXSFZXQlJ1amUtUXo4Skg1Z3pfR09TVjZpOFVRYld3RVUxanRENlBwZERwamxzZHVzaFhBSlkyR0lCWUZTZFV2UEhVanJjNFJLZUFtNjhoVzVIUjJuVWRBLXRoZFhCN3RveXljQmU4emJSd3ljWEs1MUlIYTNOVlRpWHp6U3g4aDl6QlIwS1MzaGJxajRDWFhfazIyeTdIVjRtM0tXQ3VGMTFMT3NCY2gzbVVsMWRXcmVS?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-01T18:45:17Z"
+      "published_at": "2026-12-02T13:02:51Z"
     },
     {
-      "title": "Congress is running out of road for BUILD America 250",
-      "url": "https://thehill.com/opinion/congress-blog/economy-budget/6249443-congress-delays-infrastructure-investment/",
+      "title": "Why is Jared Kushner praising Vladimir Putin for not launching nukes in Ukraine?",
+      "url": "https://thehill.com/opinion/international/6249035-reagan-appeasement-warns-kushner/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T18:30:00Z"
+      "published_at": "2026-12-02T13:00:00Z"
     },
     {
-      "title": "3 tankers hit mines near Strait of Hormuz, Iran says",
-      "url": "https://thehill.com/policy/defense/6251729-strait-of-hormuz-mines-hit-3-tankers-iran-war/",
+      "title": "Trump praises permitting reform passage: ‘Investment will pour in’",
+      "url": "https://thehill.com/homenews/administration/6253288-donald-trump-bipartisan-permitting-reform-bill-passage/",
       "source": "THE HILL",
-      "published_at": "2026-12-01T18:23:48Z"
+      "published_at": "2026-12-02T12:50:34Z"
     },
     {
-      "title": "Johnson predicts near-full House GOP turnout for Tuesday after dozens of absences",
-      "url": "https://thehill.com/homenews/house/6251622-johnson-expects-full-gop-attendance/",
-      "source": "THE HILL",
-      "published_at": "2026-12-01T18:20:36Z"
+      "title": "French PM takes step towards passing budget without a vote - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTC1nUGJpMEZIZ29WLXVaWFVOTDI4cmd1TThWTEFWcFU1UTdySjVLelhKS0NES0FJbDZwMHRhSnZyMWhrSXZVLVVFbTVyREpmTm1LYUVTaElLR3hTbnV4dmFPMFdMNzlsa3hMeko3VFdtVkpHdVdDNHZ4cVlOdE1YNUNGMVIybUl6TjZUVVJiYWhRTG9RRTcwUWluUGNXeHM?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-02T12:49:43Z"
+    },
+    {
+      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-02T12:40:37Z"
     }
   ]
 }
