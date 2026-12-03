@@ -1,14 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T05:43:45.776485+00:00",
+  "generatedAt": "2026-12-03T10:10:33.819352+00:00",
   "summary": {
     "districts": 435,
-    "districtsWithAtLeastOneCandidate": 434,
+    "districtsWithAtLeastOneCandidate": 432,
     "missingDistricts": [
-      "NV-01"
+      "FL-14",
+      "IN-01",
+      "MI-13"
     ],
     "districtsWithBothSources": 0,
-    "totalCandidates": 865,
+    "totalCandidates": 876,
     "multipleMajorPartyCandidates": [
       {
         "raceId": "AL-02",
@@ -466,12 +468,12 @@
     ],
     "sourceRows": {
       "elections_in_usa_source_rows": 2236,
-      "electionsinusa_nominees": 865
+      "electionsinusa_nominees": 876
     },
     "sourceFailures": {
       "deepsyte": "HTTPError: HTTP Error 429: Too Many Requests"
     },
-    "candidateRacesWithD": 417,
-    "candidateRacesWithR": 360
+    "candidateRacesWithD": 415,
+    "candidateRacesWithR": 359
   }
 }
