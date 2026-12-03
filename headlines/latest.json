@@ -1,193 +1,236 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T16:42:47.248346Z",
+  "generated_at": "2026-12-03T18:43:51.102050Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "PBS NEWSHOUR",
     "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [],
+  "source_warnings": [
+    "PBS NEWSHOUR: no recent politics items"
+  ],
   "priority": [
     {
-      "title": "Listen live: Supreme Court takes up high-stakes fight over assault weapons bans",
-      "url": "https://thehill.com/regulation/court-battles/6253351-listen-live-supreme-court-ar-15-assault-weapons-ban-arguments/",
+      "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
+      "url": "https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T14:00:00Z",
-      "source_count": 2,
+      "published_at": "2026-12-03T13:50:30Z",
+      "source_count": 4,
       "other_sources": [
         {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWI5SGt1QU9jdmtMT2l0dnhTUWlxN082LS1zemYweGtJY3VuRlVGRnF5Vl9pWFREdVNoWFE2VUZWcGZpbkhNb2h0dVZHOWIzUzVXeEdmS1VOV3FOYS0zVDNVbk0yYXNMeXFrTi1FeHNqbkNmUkVkX1ZpVVFqbGxEMGdnUzdPaUxfNlRUNUViQWdSc1RJcVlLdVFaRm5ndUNkYnJXZERPMkowQldBQlRjR0ZB?oc=5"
+        },
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/supreme-court-assault-weapons-ban-ar15-698d20b45b9e69b0f443e7fbdf65068d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Supreme Court mulls whether states can ban AR-15s under Second Amendment",
-      "url": "https://thehill.com/regulation/court-battles/6252445-supreme-court-assault-weapons-ban-challenge/",
+      "title": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
+      "url": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T11:00:00Z",
+      "published_at": "2026-12-03T18:20:22Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
-      "priority_score": 9,
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-03T17:36:02Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/technology/6256179-watch-live-jensen-huang-senate-banking-committee-hearing-nvidia-scandal-china/"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-03T17:17:29Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Thune says Lutnick should testify before Senate Banking panel",
-      "url": "https://thehill.com/homenews/senate/6254226-thune-calls-lutnick-testimony/",
+      "title": "Congress can save gold and silver markets from systemic failure",
+      "url": "https://thehill.com/opinion/finance/6255895-silver-act-bipartisan-bill/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T16:31:53Z"
+      "published_at": "2026-12-03T18:30:00Z"
     },
     {
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "title": "Senate Banking panel moves to subpoena Lutnick if he doesn’t appear for public hearing",
+      "url": "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:29:40Z"
+    },
+    {
+      "title": "Ted Cruz: Vance is not Trump ‘heir apparent’; GOP preparing for ‘new chapter’",
+      "url": "https://thehill.com/homenews/senate/6257472-cruz-challenges-vance-2028/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:25:17Z"
+    },
+    {
+      "title": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
+      "url": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:20:22Z"
+    },
+    {
+      "title": "Shameful: Dems will pack Supreme Court if AR-15 ban fails",
+      "url": "https://thehill.com/opinion/robbys-radar/6257433-blumenthal-threatens-court-packing/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:11:46Z"
+    },
+    {
+      "title": "Rep. McCormick touts AI use in healthcare but warns government to ‘get out of the way’",
+      "url": "https://thehill.com/policy/healthcare/6257358-rep-rich-mccormick-ai-healthcare/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:06:51Z"
+    },
+    {
+      "title": "Slotkin spokesperson rebuts Stevens on Van Hollen vote: ‘This is false’",
+      "url": "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T18:05:09Z"
+    },
+    {
+      "title": "Congress has one more chance to make healthcare more affordable",
+      "url": "https://thehill.com/opinion/healthcare/6255693-patients-deserve-price-tags-act/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T17:40:00Z"
+    },
+    {
+      "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-02T16:12:07Z"
+      "published_at": "2026-12-03T17:36:02Z"
     },
     {
-      "title": "Trump withdraws judicial nomination after Cornyn objection",
-      "url": "https://thehill.com/homenews/administration/6254039-trump-gaiser-fahey-cornyn-judicial-nomination/",
+      "title": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
+      "url": "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T15:50:35Z"
+      "published_at": "2026-12-03T17:35:22Z"
     },
     {
-      "title": "Trump administration to issue first definition of ultra-processed foods - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkh2YkVsU1VzTkZGdlZaNmlyVi1qRF9tYy1qTEg1NDNxekxLY0RFX0JsZDlyMHM5RGt3ZXpiTE8zNnVQdEdNbWFHR0FTbjNFYkRrRGc2TEwxS2hHTGRwTG9TaXJHdk90R2EwbzJCVk0xWE1tc1gzMWFSSHU1bzBvak9mWDdUckFzN3JvR1FWRndoSDlCX3RHS3NYbmlxRkdnN0dQNjlack9GQ3llWldPejh5VDNRSWk1UUE?oc=5",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-03T17:17:29Z"
+    },
+    {
+      "title": "Democrat offers bill to reverse Trump Medicaid work requirements",
+      "url": "https://thehill.com/policy/healthcare/6257202-democrats-oppose-medicaid-work-requirements/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T17:16:40Z"
+    },
+    {
+      "title": "Trump fires off lengthy post amid heated Huang hearing",
+      "url": "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T17:14:35Z"
+    },
+    {
+      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T15:50:34Z"
+      "published_at": "2026-12-03T17:07:19Z"
     },
     {
-      "title": "US lawmakers to question Nvidia general counsel over chip smuggling to China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+      "title": "Warren grills Huang over chips smuggled to China: ‘You lied to the public’",
+      "url": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T17:04:03Z"
+    },
+    {
+      "title": "Congress should weigh in and help reform failed homelessness policy",
+      "url": "https://thehill.com/opinion/congress-blog/economy-budget/6255146-trump-homelessness-policy-reform/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T17:00:00Z"
+    },
+    {
+      "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T15:34:59Z"
+      "published_at": "2026-12-03T16:57:36Z"
     },
     {
-      "title": "The benefits and limits of Melania Trump’s ceasefire in Ukraine",
-      "url": "https://thehill.com/opinion/international/6252068-oleschky-humanitarian-ceasefire-success/",
+      "title": "Trump gives posthumous pardon to boxing legend Joe Louis",
+      "url": "https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T15:30:00Z"
+      "published_at": "2026-12-03T16:56:02Z"
     },
     {
-      "title": "Trump to sign energy permitting bill on Thursday, White House official says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1F6MFZWXzNMZzAybFFSeEpSTGI1d2ItWFd5NlEyVmdCTG5xcHdWYU9pck9fYVRmVjNHWEx0M0dCMU90dDk4Y0JEUnpLbko0SjhfY0pDNkZJbktGekZpNk5wRGFrc3BNWGg5dlFpeXk0MU5OZ3g0RGd0T0tSSDI2cjRFc05TbDJvRTBHb3JvZjRlbHBQQUxGYXN0eWhrZnNaa01ZOGtRbEFiX1ZqbDJjWTBEcFNSOXE5TTlfai1n?oc=5",
+      "title": "Senate passes tweaks to permitting reform bill aimed at reducing tribal concerns",
+      "url": "https://thehill.com/policy/energy-environment/6257093-senate-baaja-permitting-reform/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T16:54:28Z"
+    },
+    {
+      "title": "Forest Service gets new chief as Trump reshapes agency",
+      "url": "https://thehill.com/homenews/administration/6256649-jacqueline-buchanan-named-us-forest-service-chief/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T16:50:36Z"
+    },
+    {
+      "title": "Confidence in US military slips amid Iran war: Survey",
+      "url": "https://thehill.com/policy/defense/6257062-us-military-confidence-declines/",
+      "source": "THE HILL",
+      "published_at": "2026-12-03T16:47:39Z"
+    },
+    {
+      "title": "Focus: Proposed US curbs force rethink of China biotech deals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2JOd3puN2VUYThqa29fSWNQTnBzODRmRUlOLVdjcFZTc2NWOVVzVXhzOVp4ZVl5QmlWZ1gwMU5xNGJ3Wng5aGVrYmhHTjVnQ2RnMXZ6LUx0VWJlQjJOM0RtOW1tbV9aR0VBalN3UE1xTUh6emdHOERpMkdVbU5iUllyNHJJYU1IdWViZ1otRUJuUWNabTNFS0NVcW9DWVhxZGZuRGtCdw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T15:25:19Z"
+      "published_at": "2026-12-03T16:45:11Z"
     },
     {
-      "title": "US Supreme Court hears arguments over bans on assault rifles - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmVaejZwYVViZGlvN1hvNjZEMFNyLUh4Q3l4LU1ySE9taE9XT3FmeFRuMHhmVWd1NXF4cXNpTG5PcnhTeEhaQ2FmdlpSNG5tb0U3UG1wNE90cC1WOXcxT0VCaWpCR2dPOWZZWWdldFJPVk4tUUlzTTRTaUVZRlBqYndmcEdzZklvXzFvOGtyaTFGa1FOX2Zyc3gzODJNeXZ4eDNKYWZVZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T15:24:00Z"
-    },
-    {
-      "title": "McCaul: Nvidia chip sales to China ‘borderline treason and espionage’",
-      "url": "https://thehill.com/homenews/house/6253458-mccaul-nvidia-ai-chips-china/",
+      "title": "Live updates: Jensen Huang under fire at tense Senate Banking hearing, with his affair under scrutiny",
+      "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T15:13:27Z"
+      "published_at": "2026-12-03T16:42:00Z"
     },
     {
-      "title": "Live updates: Supreme Court hears AR-15 ban arguments; Duffy faces Senate grilling",
-      "url": "https://thehill.com/homenews/administration/6253019-live-updates-trump-supreme-court-congress/",
+      "title": "O’Reilly says Trump shouldn’t have played a role in Huang reinstatement",
+      "url": "https://thehill.com/homenews/administration/6256959-bill-oreilly-trump-nvidia/",
       "source": "THE HILL",
-      "published_at": "2026-12-02T15:07:03Z"
-    },
-    {
-      "title": "Smarter networks, not tariff walls, will secure America’s economic future",
-      "url": "https://thehill.com/opinion/finance/6252153-us-tariffs-supply-chains/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T15:00:00Z"
-    },
-    {
-      "title": "Trump expected to sign second House-passed Epstein bill: GOP rep",
-      "url": "https://thehill.com/homenews/house/6253377-buddy-carter-donald-trump-thomas-massie-jeffrey-epstein-files-transparency-act-2/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T14:00:04Z"
-    },
-    {
-      "title": "Listen live: Supreme Court takes up high-stakes fight over assault weapons bans",
-      "url": "https://thehill.com/regulation/court-battles/6253351-listen-live-supreme-court-ar-15-assault-weapons-ban-arguments/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T14:00:00Z"
-    },
-    {
-      "title": "Watch live: Duffy testifies before Senate on FAA overhaul, outages",
-      "url": "https://thehill.com/policy/transportation/6253349-watch-live-duffy-testifies-senate-faa-funding-ground-stop/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T14:00:00Z"
-    },
-    {
-      "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
-      "url": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-02T13:46:39Z"
-    },
-    {
-      "title": "Van Hollen: ‘No regrets’ on Senate leadership bid",
-      "url": "https://thehill.com/homenews/senate/6253323-chris-van-hollen-senate-leadership-race-loss/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T13:43:45Z"
-    },
-    {
-      "title": "Thune presses Senate colleagues on attendance: ‘We have to be here’",
-      "url": "https://thehill.com/homenews/senate/6253395-john-thune-donald-trump-gop-senate-attendance/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T13:30:07Z"
-    },
-    {
-      "title": "How to stop China’s nuclear buildup: Put Golden Dome on the table",
-      "url": "https://thehill.com/opinion/international/6251701-china-nuclear-arsenal-buildup/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T13:30:00Z"
-    },
-    {
-      "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-      "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-02T13:22:56Z"
-    },
-    {
-      "title": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlc5dVlLcGtrRDVXSFZXQlJ1amUtUXo4Skg1Z3pfR09TVjZpOFVRYld3RVUxanRENlBwZERwamxzZHVzaFhBSlkyR0lCWUZTZFV2UEhVanJjNFJLZUFtNjhoVzVIUjJuVWRBLXRoZFhCN3RveXljQmU4emJSd3ljWEs1MUlIYTNOVlRpWHp6U3g4aDl6QlIwS1MzaGJxajRDWFhfazIyeTdIVjRtM0tXQ3VGMTFMT3NCY2gzbVVsMWRXcmVS?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T13:02:51Z"
-    },
-    {
-      "title": "Why is Jared Kushner praising Vladimir Putin for not launching nukes in Ukraine?",
-      "url": "https://thehill.com/opinion/international/6249035-reagan-appeasement-warns-kushner/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T13:00:00Z"
-    },
-    {
-      "title": "Trump praises permitting reform passage: ‘Investment will pour in’",
-      "url": "https://thehill.com/homenews/administration/6253288-donald-trump-bipartisan-permitting-reform-bill-passage/",
-      "source": "THE HILL",
-      "published_at": "2026-12-02T12:50:34Z"
-    },
-    {
-      "title": "French PM takes step towards passing budget without a vote - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTC1nUGJpMEZIZ29WLXVaWFVOTDI4cmd1TThWTEFWcFU1UTdySjVLelhKS0NES0FJbDZwMHRhSnZyMWhrSXZVLVVFbTVyREpmTm1LYUVTaElLR3hTbnV4dmFPMFdMNzlsa3hMeko3VFdtVkpHdVdDNHZ4cVlOdE1YNUNGMVIybUl6TjZUVVJiYWhRTG9RRTcwUWluUGNXeHM?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T12:49:43Z"
-    },
-    {
-      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-02T12:40:37Z"
+      "published_at": "2026-12-03T16:36:13Z"
     }
   ]
 }
