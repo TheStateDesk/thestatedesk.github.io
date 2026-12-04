@@ -1,86 +1,115 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T18:43:51.102050Z",
+  "generated_at": "2026-12-04T09:53:56.381415Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
+    "PBS NEWSHOUR",
     "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "PBS NEWSHOUR: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
     {
-      "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
-      "url": "https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T13:50:30Z",
-      "source_count": 4,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOWI5SGt1QU9jdmtMT2l0dnhTUWlxN082LS1zemYweGtJY3VuRlVGRnF5Vl9pWFREdVNoWFE2VUZWcGZpbkhNb2h0dVZHOWIzUzVXeEdmS1VOV3FOYS0zVDNVbk0yYXNMeXFrTi1FeHNqbkNmUkVkX1ZpVVFqbGxEMGdnUzdPaUxfNlRUNUViQWdSc1RJcVlLdVFaRm5ndUNkYnJXZERPMkowQldBQlRjR0ZB?oc=5"
-        },
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
-      "url": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:20:22Z",
+      "title": "California attorney general says he will no longer defend the death penalty - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxuWXNXVXFCRzgzeUFJcWdHY3E3SEkwTEo3bUxkSFpOM2dPQlM1Zl9rUWdqVF9GdmZIVVMyYldnd0lRQ1VNLS1tQ202ZmxfSkVscEVSOGJHcmxHdWVzdlJ3bEhUcWxNMFE1MzJYRjFiSGZaRk1rUjdtNlJ5b2U1cUJyMzVySUdpTTFjcEJERWk1Qk9Gc1ZjcU1RekRlLVktZHpmeG9SeUdMMks4SllqT0dsYjVueURiVXVaZkxhWk9HUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T08:05:22Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "THE HILL",
+          "url": "https://thehill.com/regulation/court-battles/6258063-bonta-death-penalty-unconstitutional/"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-03T17:36:02Z",
+      "title": "Trump signs energy and infrastructure permitting bill into law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T07:54:20Z",
       "source_count": 3,
       "other_sources": [
         {
-          "source": "THE HILL",
-          "url": "https://thehill.com/policy/technology/6256179-watch-live-jensen-huang-senate-banking-committee-hearing-nvidia-scandal-china/"
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
         },
         {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/energy-environment/6256492-trump-bipartisan-permitting-reform-bill-baaja/"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+      "url": "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-04T07:18:46Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T01:01:08Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-03T17:17:29Z",
+      "published_at": "2026-12-03T22:57:43Z",
+      "source_count": 4,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "State Department's top lawyer leaves role after less than six months - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS2hKRlVoSUF1VUJmRE1tc2Fhd28zTzdaT19sMzhYc3poR2QwSEFaR1FMcU5LMXN0LWJSZERFckV3S0pxNDNDZDlfbjVTcVJyZTRJLW5HTFVicGRWbmZiV1BaMkx5V2ZOSEQ4WklZeGRaZWREWEJNWU5UajZhVm16QXVrWjBWVnZ1Q0taVXAyZHJIMXhtRnZ4OFItdHNNZ0RuRVdlb09veUw4ZmdoVzczWkljU0lUNjU0RHhvUUgyRjA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-03T22:42:03Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/"
+          "url": "https://thehill.com/homenews/administration/6257856-brock-dahl-leaves-state-department/"
         }
       ],
       "priority_score": 5,
@@ -89,148 +118,148 @@
   ],
   "headlines": [
     {
-      "title": "Congress can save gold and silver markets from systemic failure",
-      "url": "https://thehill.com/opinion/finance/6255895-silver-act-bipartisan-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:30:00Z"
+      "title": "Congress embraces oversight of Nvidia after years of deference to Trump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T08:12:45Z"
     },
     {
-      "title": "Senate Banking panel moves to subpoena Lutnick if he doesn’t appear for public hearing",
-      "url": "https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:29:40Z"
+      "title": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T08:06:55Z"
     },
     {
-      "title": "Ted Cruz: Vance is not Trump ‘heir apparent’; GOP preparing for ‘new chapter’",
-      "url": "https://thehill.com/homenews/senate/6257472-cruz-challenges-vance-2028/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:25:17Z"
+      "title": "California attorney general says he will no longer defend the death penalty - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxuWXNXVXFCRzgzeUFJcWdHY3E3SEkwTEo3bUxkSFpOM2dPQlM1Zl9rUWdqVF9GdmZIVVMyYldnd0lRQ1VNLS1tQ202ZmxfSkVscEVSOGJHcmxHdWVzdlJ3bEhUcWxNMFE1MzJYRjFiSGZaRk1rUjdtNlJ5b2U1cUJyMzVySUdpTTFjcEJERWk1Qk9Gc1ZjcU1RekRlLVktZHpmeG9SeUdMMks4SllqT0dsYjVueURiVXVaZkxhWk9HUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T08:05:22Z"
     },
     {
-      "title": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
-      "url": "https://thehill.com/homenews/administration/6257071-watch-live-donald-trump-interior-department-bipartisan-permitting-reform-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:20:22Z"
+      "title": "Trump signs energy and infrastructure permitting bill into law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T07:54:20Z"
     },
     {
-      "title": "Shameful: Dems will pack Supreme Court if AR-15 ban fails",
-      "url": "https://thehill.com/opinion/robbys-radar/6257433-blumenthal-threatens-court-packing/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:11:46Z"
+      "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+      "url": "https://apnews.com/article/trump-arch-lawsuit-washington-judge-b73eed213761e2a0d1eebf7b19f70d4c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-04T07:18:46Z"
     },
     {
-      "title": "Rep. McCormick touts AI use in healthcare but warns government to ‘get out of the way’",
-      "url": "https://thehill.com/policy/healthcare/6257358-rep-rich-mccormick-ai-healthcare/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:06:51Z"
-    },
-    {
-      "title": "Slotkin spokesperson rebuts Stevens on Van Hollen vote: ‘This is false’",
-      "url": "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T18:05:09Z"
-    },
-    {
-      "title": "Congress has one more chance to make healthcare more affordable",
-      "url": "https://thehill.com/opinion/healthcare/6255693-patients-deserve-price-tags-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:40:00Z"
-    },
-    {
-      "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gn3ejj8xyo?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-03T17:36:02Z"
+      "published_at": "2026-12-04T07:16:32Z"
     },
     {
-      "title": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
-      "url": "https://thehill.com/homenews/administration/6257110-trump-nobel-peace-prize-politics/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:35:22Z"
+      "title": "Second federal judge blocks Trump’s proposed triumphal arch",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/second-federal-judge-blocks-trumps-proposed-arch",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T07:02:46Z"
     },
     {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-03T17:17:29Z"
+      "title": "Trump seems more than willing to hand control to the Huang gang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T07:00:37Z"
     },
     {
-      "title": "Democrat offers bill to reverse Trump Medicaid work requirements",
-      "url": "https://thehill.com/policy/healthcare/6257202-democrats-oppose-medicaid-work-requirements/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:16:40Z"
+      "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+      "url": "https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-04T05:55:12Z"
     },
     {
-      "title": "Trump fires off lengthy post amid heated Huang hearing",
-      "url": "https://thehill.com/homenews/administration/6257172-trump-defends-nvidia-ceo-huang-hearing/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:14:35Z"
+      "title": "Trump faces the Epstein files … again – podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T05:00:36Z"
     },
     {
-      "title": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYm5XbmM2bEhfbDZScFU0QUdFZVJJVmwwblBTaVQ5WXdCaFFvcDdvTGtISzFrX2ZKWmVDSG1SeXZwZW5YY0RqUlhLbHd6UDhmLVFreVNYWkZKdTVHSm5sQ3NfblpNU2FPeGwwM2N0MjNmWE1mUklPblJzQXZITzNuWlMwb3JsbEdUbC1TdTZVTGY5NjdfNmtVWFNSOUxTQWdzYTN3NlVNZDZFODlMMjJ0ampjVUo5NEloOG82NQ?oc=5",
+      "title": "Philippine Vice President Duterte takes the stand in 'politicised' impeachment trial - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlM4SkFGQmdTVHFnaE9EUzVYQlRYMTdmSEtXVExJcEU5bk1wbjZkUHc1dzBhYXZnVXE3ZkNGZmtIMmh6LWZQNG82bjFuSWdVNlJsdUVJNU9WR2lYRHpoMDdsZVQwQkdBRHZXdkhSc3V2MFVUNTZlc2ZQRU04MTlsYjc1ZGRWY1NxNlV5SVVHcXg5VlJMX1FXOXFNOUhVMWJhY1F2ZmlBZ1JvV1NkTWJhU0lLMjFucjNVWGF1SWR3?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-03T17:07:19Z"
+      "published_at": "2026-12-04T03:47:04Z"
     },
     {
-      "title": "Warren grills Huang over chips smuggled to China: ‘You lied to the public’",
-      "url": "https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:04:03Z"
-    },
-    {
-      "title": "Congress should weigh in and help reform failed homelessness policy",
-      "url": "https://thehill.com/opinion/congress-blog/economy-budget/6255146-trump-homelessness-policy-reform/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T17:00:00Z"
-    },
-    {
-      "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNemt6ZDhvUldremRUUEd2bXp5NTFGRkhvdW42Wk5BeExLV2N2bjktVUxtY0IwbTVQN3JmcFI5QWh4V3d3bHI2Z1hDSGZBOU5oaFV3djNxV2ZIdmt0ZVlFSG1kWFc1RldqaWExUHlOOGVsWmtqWkJoR3JvU3E3MVpMMEFqMUMwZktEbFNNZFF3MWRmT21kR0RkNFZ4RjBvUEVqUlRHMEhqUG10TjRSemNfcHZxOUxhWkQwNVJLY3VB?oc=5",
+      "title": "Nvidia lawyer says Chinese tech giants gave US government feedback on planned chip sale guardrails - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-03T16:57:36Z"
+      "published_at": "2026-12-04T03:25:43Z"
     },
     {
-      "title": "Trump gives posthumous pardon to boxing legend Joe Louis",
-      "url": "https://thehill.com/homenews/administration/6257092-trump-pardons-joe-louis/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T16:56:02Z"
-    },
-    {
-      "title": "Senate passes tweaks to permitting reform bill aimed at reducing tribal concerns",
-      "url": "https://thehill.com/policy/energy-environment/6257093-senate-baaja-permitting-reform/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T16:54:28Z"
-    },
-    {
-      "title": "Forest Service gets new chief as Trump reshapes agency",
-      "url": "https://thehill.com/homenews/administration/6256649-jacqueline-buchanan-named-us-forest-service-chief/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T16:50:36Z"
-    },
-    {
-      "title": "Confidence in US military slips amid Iran war: Survey",
-      "url": "https://thehill.com/policy/defense/6257062-us-military-confidence-declines/",
-      "source": "THE HILL",
-      "published_at": "2026-12-03T16:47:39Z"
-    },
-    {
-      "title": "Focus: Proposed US curbs force rethink of China biotech deals - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2JOd3puN2VUYThqa29fSWNQTnBzODRmRUlOLVdjcFZTc2NWOVVzVXhzOVp4ZVl5QmlWZ1gwMU5xNGJ3Wng5aGVrYmhHTjVnQ2RnMXZ6LUx0VWJlQjJOM0RtOW1tbV9aR0VBalN3UE1xTUh6emdHOERpMkdVbU5iUllyNHJJYU1IdWViZ1otRUJuUWNabTNFS0NVcW9DWVhxZGZuRGtCdw?oc=5",
+      "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-03T16:45:11Z"
+      "published_at": "2026-12-04T03:05:15Z"
     },
     {
-      "title": "Live updates: Jensen Huang under fire at tense Senate Banking hearing, with his affair under scrutiny",
-      "url": "https://thehill.com/homenews/administration/6255842-live-updates-trump-jensen-huang-senate/",
+      "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
+      "url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
       "source": "THE HILL",
-      "published_at": "2026-12-03T16:42:00Z"
+      "published_at": "2026-12-04T02:04:41Z"
     },
     {
-      "title": "O’Reilly says Trump shouldn’t have played a role in Huang reinstatement",
-      "url": "https://thehill.com/homenews/administration/6256959-bill-oreilly-trump-nvidia/",
+      "title": "Who were the 8 advisers seated behind Huang in Senate hearing?",
+      "url": "https://thehill.com/homenews/senate/6258612-nvidias-jensen-huang-senate-hearing/",
       "source": "THE HILL",
-      "published_at": "2026-12-03T16:36:13Z"
+      "published_at": "2026-12-04T01:09:34Z"
+    },
+    {
+      "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T01:01:08Z"
+    },
+    {
+      "title": "Federal charges against all 16 anti-ICE protesters in Minnesota to be dismissed",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-04T00:46:03Z"
+    },
+    {
+      "title": "Democrat flips Finstad’s Minnesota House seat",
+      "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
+      "source": "THE HILL",
+      "published_at": "2026-12-04T00:26:14Z"
+    },
+    {
+      "title": "Panetta calls Hegseth a ‘liability,’ urges Trump to ‘take action to replace him’",
+      "url": "https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability/",
+      "source": "THE HILL",
+      "published_at": "2026-12-04T00:19:29Z"
+    },
+    {
+      "title": "DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalRmVHROdlpLc1hHMHhhOGQzQ1Y5VC1QZ1h2Y1RfTjE0dkZsb0lldTdkNXNCanozS0ZpNVhrOHNfYzMzWlFnbHRCMk1EWTcxdWlSaGtOLXpIZnY0cExnN1U5ZWh3Q25kWlJoWnRuMDJwbzlreFNCQXRSM0VLUUtSRm5NS1JDX1haWkpiR09WQll3QldyZjF5NmJMV0NBMzBkSlMyMkkxWjFhWlFCODFCLWM2azhHVlBCYzRjdEF4NA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-04T00:00:19Z"
+    },
+    {
+      "title": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
+      "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-03T23:55:55Z"
+    },
+    {
+      "title": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
+      "url": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-03T23:50:33Z"
+    },
+    {
+      "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+      "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-03T23:28:51Z"
+    },
+    {
+      "title": "Amundi is bullish on China's economy, but wary of its stocks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-03T23:28:24Z"
     }
   ]
 }
