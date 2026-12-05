@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:41:39.635249Z",
+  "generated_at": "2026-12-05T10:29:58.684111Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -32,7 +32,7 @@
       "title": "US Supreme Court will not stop Fort Hood attacker's execution",
       "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-05T01:26:01Z",
+      "published_at": "2026-12-05T02:00:24Z",
       "source_count": 5,
       "other_sources": [
         {
@@ -52,46 +52,39 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-05T01:32:05Z",
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-05T06:57:50Z",
+      "source_count": 5,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump grants posthumous pardon to Billie Holiday",
+      "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T04:09:34Z",
       "source_count": 3,
       "other_sources": [
         {
           "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
+          "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction"
         },
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6259007-second-federal-judge-blocks-trump-arch/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T00:19:36Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-      "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-04T23:31:15Z",
-      "source_count": 2,
-      "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/trump-pardons-billie-holiday-2e920130d0ed865c5f0af51ebbdec099?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
@@ -104,46 +97,57 @@
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-04T22:26:29Z",
-      "source_count": 3,
+      "published_at": "2026-12-05T03:48:08Z",
+      "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Former Trump adviser John Bolton sentenced to six months in prison in classified documents case - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-04T22:00:05Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-pardons-ai-nvidia-huang-chips-fd0171f31cdd28816f6e6e3ef7855abe?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Watch: Trump gives remarks at Reagan National Defense Forum",
-      "url": "https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/",
+      "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+      "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
       "source": "THE HILL",
-      "published_at": "2026-12-04T22:00:00Z",
+      "published_at": "2026-12-05T03:34:35Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump renames California forest, peak for John Wayne",
+      "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T01:42:31Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-05T01:32:05Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum"
+          "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project"
         }
       ],
       "priority_score": 5,
@@ -152,148 +156,148 @@
   ],
   "headlines": [
     {
+      "title": "‘Trump loves a bad boy’: why sex scandals fail to topple powerful men in the US",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-05T10:00:24Z"
+    },
+    {
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T07:49:54Z"
+    },
+    {
+      "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+      "url": "https://apnews.com/article/hasan-execution-military-fort-hood-b0614517b5e6c48a3d4741c1a421c1b5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-05T07:39:05Z"
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-05T06:57:50Z"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "url": "https://apnews.com/article/trump-press-secretary-un-mike-waltz-65505a7128b82541f350eb46179e995c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-05T06:03:56Z"
+    },
+    {
+      "title": "Germany's ties with Taiwan are not up to China, top diplomat in Taipei says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOenB2MDVzUm9XTC1sanlwRzBhekRVcU9oSWRtdEVnRndBc21yUkppZmtBREZUWWdZemp6aGhaNjF6a3pZbW02ZUsxQ2I2UHRnQl9iblRNdm44c1d6a3phRFZncWltczlwdFRXNUVZU3NLZkNWTGVvUEs2YV83RDY4bVdCcjZDZ2x1a3d2TDZaQ1JaUFA3TlNZZHl5STRVSG1uV1NQcERMV1ZGbG5CeU1UWXUtNENVQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T05:40:51Z"
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-05T05:25:10Z"
+    },
+    {
+      "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T05:20:48Z"
+    },
+    {
+      "title": "Trump names Waltz as new White House press secretary",
+      "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T04:40:41Z"
+    },
+    {
+      "title": "Trump grants posthumous pardon to Billie Holiday",
+      "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T04:09:34Z"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-05T03:48:08Z"
+    },
+    {
+      "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
+      "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T03:34:35Z"
+    },
+    {
+      "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-05T03:01:07Z"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-05T02:34:15Z"
+    },
+    {
+      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T02:31:41Z"
+    },
+    {
+      "title": "Huang's 'I don't recall' testimony offers legal cover but angers Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUYyWURuVXBWbmVlQkhuMUpNRkhpT2JjMllCcklQUjF4Y04ycVpFUXFnSEtSemNLcnNFVW5IZVdpQkIzQmNPSmswaTJqYzV4WElzeWpaVVViSHFjU2cwV3lFYUxmWXFJcTUxdHVPaXpwXzBtd1dTYlBYaENoQ3oxTHloLVhkMjVLNkt3TEhFX0REY0JuLThJYjl2aDhKdnN6bDJUaFFIMUNMcDdXYlktM3o2QkRwdE02SkE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T02:25:20Z"
+    },
+    {
+      "title": "Trump touts US industrial revival at defense forum - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T02:19:43Z"
+    },
+    {
+      "title": "Cruz defends Huang, breaking with Senate colleagues",
+      "url": "https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T02:08:29Z"
+    },
+    {
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-05T02:00:24Z"
+    },
+    {
+      "title": "Trump renames California forest, peak for John Wayne",
+      "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T01:42:31Z"
+    },
+    {
+      "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-05T01:37:51Z"
+    },
+    {
       "title": "Second US judge blocks Trump's plan to build giant arch",
       "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
       "published_at": "2026-12-05T01:32:05Z"
     },
     {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-05T01:26:01Z"
+      "title": "Trump signs orders renaming California forest, peak after John Wayne airport dispute - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVdibFI1d1lFZFBRREhzVnJ0R0lMNE9mRFgtU2lGa0g5Yzl1eWVGNDMxNFRhOUZfMmZJd09pTTdFbnpvb2JxY0FWd1A2akdDSHUwT2Z6NURndTlLZnBIM2lvNHU2WGlmb0Zad3NsMGtIX0xrQUwwUkZVR3hPUlFRSzl3RHJwZE1hdUNLYkJ1Q01Jd3VKVV9vU09PcFlqQUotNTZyb2JncktZS29Jc3VxeTE4SHl4eHZYS2l3Tw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-05T01:26:33Z"
     },
     {
       "title": "Pentagon eyes power plants, data centers at Forts Bragg, Hood and 7 other sites",
       "url": "https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases/",
       "source": "THE HILL",
       "published_at": "2026-12-05T01:22:21Z"
-    },
-    {
-      "title": "Trump official says Huang lost security clearance, ‘no plans’ for reinstatement",
-      "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
-      "source": "THE HILL",
-      "published_at": "2026-12-05T01:18:36Z"
-    },
-    {
-      "title": "US Supreme Court clears way for Fort Hood shooter's execution - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T01:16:12Z"
-    },
-    {
-      "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-05T01:07:49Z"
-    },
-    {
-      "title": "110 House members and 19 senators will not return to their seats in Congress next term",
-      "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-05T00:19:56Z"
-    },
-    {
-      "title": "China-linked hackers used AI to breach US agencies, NYT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T00:19:49Z"
-    },
-    {
-      "title": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T00:19:36Z"
-    },
-    {
-      "title": "Incoming New Hampshire secretary of state says she won’t follow DNC’s 2028 primary calendar",
-      "url": "https://thehill.com/homenews/state-watch/6260781-beriont-challenges-dnc-calendar/",
-      "source": "THE HILL",
-      "published_at": "2026-12-05T00:12:47Z"
-    },
-    {
-      "title": "Iranian president says Iran is ready for dialogue with US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T00:09:20Z"
-    },
-    {
-      "title": "US F-16 fighter jet goes down near Iran; pilot rescued, source says",
-      "url": "https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz/",
-      "source": "THE HILL",
-      "published_at": "2026-12-04T23:59:20Z"
-    },
-    {
-      "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
-      "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-04T23:51:28Z"
-    },
-    {
-      "title": "Federal charges against anti-ICE protesters in Minnesota dismissed",
-      "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-04T23:49:49Z"
-    },
-    {
-      "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-      "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-04T23:45:03Z"
-    },
-    {
-      "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-      "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-04T23:31:15Z"
-    },
-    {
-      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-04T23:30:01Z"
-    },
-    {
-      "title": "Paul, Comer call on Trump to delay hemp ban for a year",
-      "url": "https://thehill.com/policy/healthcare/6260696-paul-comer-hemp-ban-delay/",
-      "source": "THE HILL",
-      "published_at": "2026-12-04T23:18:31Z"
-    },
-    {
-      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-04T22:52:16Z"
-    },
-    {
-      "title": "PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWNyLUlzS2JFYUt6TTBpazNsMEladjk3LW9vQllmNFNJUHZRZHZ2X2ZDV3loVVplYk03bTJQNDFMUV9YMjZXTkJMX0F5SUZqdnR0Ml9kczc2Z2V6QUYzekt3RW1vOExjem51YWxSUGp4VUFaaVF4b2pBd1ZrQ1hLRWlvdHlQQWo0Z2cwdWZHeDVwdFBlTWFIV0VScVR6VkpHOWNyYWRkbXhHNkNw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-04T22:49:15Z"
-    },
-    {
-      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-04T22:42:19Z"
-    },
-    {
-      "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-      "url": "https://apnews.com/article/trump-pardons-billie-holiday-2e920130d0ed865c5f0af51ebbdec099?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-04T22:32:58Z"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-04T22:26:29Z"
-    },
-    {
-      "title": "Top Rubio aide becomes the latest senior official to leave US State Department",
-      "url": "https://apnews.com/article/state-department-rubio-dan-holler-0e321f30c9475d1b424b1f928dd02933?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-04T22:22:34Z"
     }
   ]
 }
