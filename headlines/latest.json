@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T00:52:53.870634Z",
+  "generated_at": "2026-12-06T08:43:17.526757Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,15 +14,23 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-05T15:11:37Z",
-      "source_count": 2,
+      "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
+      "url": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/",
+      "source": "THE HILL",
+      "published_at": "2026-12-05T19:47:56Z",
+      "source_count": 4,
       "other_sources": [
         {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/mike-waltz-press-secretary-trump-reagan-defense-d1f97aeb1f0064012f58ef5d9e49487f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+        },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
         }
       ],
       "priority_score": 9,
@@ -46,24 +54,51 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "What you need to know about new White House press secretary Mike Waltz",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-      "source": "NPR",
-      "published_at": "2026-12-05T22:01:00Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
+    {
+      "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T08:33:43Z"
+    },
+    {
+      "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T05:03:15Z"
+    },
+    {
+      "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+      "url": "https://apnews.com/article/mike-waltz-press-secretary-trump-reagan-defense-d1f97aeb1f0064012f58ef5d9e49487f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-06T03:38:50Z"
+    },
+    {
+      "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T03:22:53Z"
+    },
+    {
+      "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+      "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-06T02:36:37Z"
+    },
+    {
+      "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T02:08:10Z"
+    },
+    {
+      "title": "US military investigating if friendly fire downed F-16 near Iran",
+      "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T01:12:58Z"
+    },
     {
       "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
       "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
@@ -75,6 +110,12 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-06T00:25:18Z"
+    },
+    {
+      "title": "Brazil ex-president Bolsonaro released from hospital - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjJBZkc0WXV0N01lTmJ5U1c2ZG40Yk10YTlZV1BXYXk2QzdzWmlBbHlhTnBvY0pDR2x0dEZYRW1tWU5zUFdxdTRGOGVjTE1DbXpsTEk5Y3NINGwtMzkzLWpVc0hITHlaOWlIcGx6MHJPV3NhWVhmeE9zSm5aVGRhekFCUFdQTmxRbkZOU3ZRMlNtTTZLWGdDZGtqZXJlSW8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T00:06:43Z"
     },
     {
       "title": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
@@ -125,12 +166,6 @@
       "published_at": "2026-12-05T20:30:31Z"
     },
     {
-      "title": "Huang's 'I don't recall' testimony offers legal cover but angers Congress - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUYyWURuVXBWbmVlQkhuMUpNRkhpT2JjMllCcklQUjF4Y04ycVpFUXFnSEtSemNLcnNFVW5IZVdpQkIzQmNPSmswaTJqYzV4WElzeWpaVVViSHFjU2cwV3lFYUxmWXFJcTUxdHVPaXpwXzBtd1dTYlBYaENoQ3oxTHloLVhkMjVLNkt3TEhFX0REY0JuLThJYjl2aDhKdnN6bDJUaFFIMUNMcDdXYlktM3o2QkRwdE02SkE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T19:58:51Z"
-    },
-    {
       "title": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
       "url": "https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary/",
       "source": "THE HILL",
@@ -165,48 +200,6 @@
       "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
       "source": "NPR",
       "published_at": "2026-12-05T18:25:34Z"
-    },
-    {
-      "title": "Trump says US F-16 pilot 'in great shape' after jet went down near Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QSUhfd2EwVG81M2FsVWloNGgyYUZyd1F0dkxVWWdURmQxZGFRWjFUNkg2ZGhtV29TaE44cEI2ZFJGaVo4b2hfZ0RwTUF4NktVdm5IWm5rb2wtWGkzX1NQWTJxdXB6S1U?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T18:14:06Z"
-    },
-    {
-      "title": "All sides of the Iran War are finding incentives to escalate",
-      "url": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
-      "source": "THE HILL",
-      "published_at": "2026-12-05T18:00:00Z"
-    },
-    {
-      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T17:53:31Z"
-    },
-    {
-      "title": "China says it used water cannon against Philippine vessel in South China Sea - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-05T17:25:42Z"
-    },
-    {
-      "title": "Trump renames California national forest after John Wayne days after airport removal",
-      "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-05T17:13:08Z"
-    },
-    {
-      "title": "Trump renames California forest after film star John Wayne",
-      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-05T16:59:38Z"
-    },
-    {
-      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-      "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-05T16:49:09Z"
     }
   ]
 }
