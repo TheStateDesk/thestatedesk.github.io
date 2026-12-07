@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T17:46:22.172722Z",
+  "generated_at": "2026-12-07T00:04:21.875590Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,15 +14,30 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-      "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-06T17:08:54Z",
+      "title": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T23:10:09Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/mike-waltz-press-secretary-trump-reagan-defense-d1f97aeb1f0064012f58ef5d9e49487f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+      "url": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-06T21:24:54Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-vance-rubio-2028-republican-presidential-election-fd6008cbe5e5684a2f71766baf17563a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -30,9 +45,9 @@
     },
     {
       "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PMS11R2laazBEOVBIWmFzRzUxZ2tCdHFPd05Ec0NjSVRCRV9VVWVfNUxjaWh6XzhpZVBtUXh2SXVhd3N5X19xVVp5bjg1cDBnTW5hYzFBYWJnSlhmdVdIa29YR2x6TDdiRG1Fd1E0NXQtMUFoRkNablFwNTJXdw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T16:35:53Z",
+      "published_at": "2026-12-06T20:32:30Z",
       "source_count": 5,
       "other_sources": [
         {
@@ -54,148 +69,148 @@
   ],
   "headlines": [
     {
-      "title": "US-registered government plane lands in Moscow without announced visit, flight data show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T17:21:23Z"
+      "title": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+      "url": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T23:41:58Z"
     },
     {
-      "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-      "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T23:31:20Z"
+    },
+    {
+      "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+      "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T23:22:19Z"
+    },
+    {
+      "title": "Ukraine cut troop losses by a quarter while holding back Russia, commander says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFWS0padlFuMjlCVGJUQS0xRHpQcUNNbU5PRldQME95NHZzQ0FGcmkzR21RdklhcmduVlJIZVhRQXM1cm9zR1VWV0ZQYlNtbXljSU1jajgyclQxeEI0SzV1TWlTOXZrczFYUkJ5R0NOWkg5UUdLblpVU254U3pWNDVwN0ZxWjc1Y0NyeW9wNy1MY1hWZDRZUXJCWThjRWp2N0lVWXVlZ1AyREViSjM2YTMzQlBnZG9LN0g4cWRydG52S3R2dEZoaDM3ZU9lRWtlZnlkcFpn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T23:10:10Z"
+    },
+    {
+      "title": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T23:10:09Z"
+    },
+    {
+      "title": "Revenue at China military firms turns the corner after corruption crackdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T23:03:43Z"
+    },
+    {
+      "title": "Senator Schumer announces plans to retire",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+      "source": "NPR",
+      "published_at": "2026-12-06T22:49:06Z"
+    },
+    {
+      "title": "Israel says it killed Hamas commander in Gaza strike",
+      "url": "https://thehill.com/policy/international/6262365-idf-kills-hamas-commander-sabih/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T22:19:02Z"
+    },
+    {
+      "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
+      "url": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T22:00:00Z"
+    },
+    {
+      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T21:40:04Z"
+    },
+    {
+      "title": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
+      "url": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-06T17:08:54Z"
+      "published_at": "2026-12-06T21:24:54Z"
     },
     {
-      "title": "How to renew the partnership between Congress and higher education",
-      "url": "https://thehill.com/opinion/education/6259735-congress-renew-higher-education/",
+      "title": "Zelensky questions G20 exclusion: ‘Who is the boss, Trump or Putin?’",
+      "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
       "source": "THE HILL",
-      "published_at": "2026-12-06T17:00:00Z"
+      "published_at": "2026-12-06T21:23:32Z"
     },
     {
-      "title": "ICC’s trial of Trump ally reverberates in US war on suspected narco-boats",
-      "url": "https://thehill.com/policy/international/6259445-trump-duterte-icc-trial-impact/",
-      "source": "THE HILL",
-      "published_at": "2026-12-06T17:00:00Z"
-    },
-    {
-      "title": "Live updates: Schumer won’t seek 2028 reelection; Government funding deadline looms",
-      "url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/",
-      "source": "THE HILL",
-      "published_at": "2026-12-06T16:54:03Z"
-    },
-    {
-      "title": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T16:51:43Z"
+      "published_at": "2026-12-06T21:21:28Z"
     },
     {
-      "title": "Ukraine's Zelenskiy arrives in Britain for talks with PM, meeting of Crimea Platform - Reuters",
+      "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+      "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-06T21:02:12Z"
+    },
+    {
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PMS11R2laazBEOVBIWmFzRzUxZ2tCdHFPd05Ec0NjSVRCRV9VVWVfNUxjaWh6XzhpZVBtUXh2SXVhd3N5X19xVVp5bjg1cDBnTW5hYzFBYWJnSlhmdVdIa29YR2x6TDdiRG1Fd1E0NXQtMUFoRkNablFwNTJXdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T20:32:30Z"
+    },
+    {
+      "title": "Hassett: Low jobs numbers attributed to reductions in jobs of ‘illegal immigrants,’ federal employees",
+      "url": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/",
+      "source": "THE HILL",
+      "published_at": "2026-12-06T20:18:57Z"
+    },
+    {
+      "title": "Ukraine's Zelenskiy in Britain for talks with PM, meeting of Crimea Platform - Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T16:50:28Z"
-    },
-    {
-      "title": "Waltz: Idea that Trump hasn’t been tough on Russia ‘kind of ridiculous’",
-      "url": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
-      "source": "THE HILL",
-      "published_at": "2026-12-06T16:44:45Z"
+      "published_at": "2026-12-06T20:02:52Z"
     },
     {
       "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T16:35:53Z"
+      "published_at": "2026-12-06T20:01:33Z"
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-06T16:08:49Z"
+      "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T19:23:02Z"
     },
     {
-      "title": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-      "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "title": "US-registered government plane leaves Moscow after brief stop, flight data show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T19:17:22Z"
+    },
+    {
+      "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-06T19:12:09Z"
+    },
+    {
+      "title": "President Adama Barrow secures controversial third term in Gambia’s election",
+      "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-06T15:58:03Z"
+      "published_at": "2026-12-06T18:59:03Z"
     },
     {
-      "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-06T15:34:04Z"
-    },
-    {
-      "title": "Majority of Brazil's top court backs law that could reduce ex-president Bolsonaro's prison term - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckJLVFZVVERha3dYSWVwRVNHWWxqbEUxbDVGZWtzb1ZTcUVaV2MtYjhjTmFyVnNxSVB5STc2RVZOMXRwZHVCS1FCaXdLMHhhWUFIX0twZFpZcVpGOEJLQld3ZEowSkkzQkR2Q2x6N3lEM1Fva25oOTdPVktwTVowX0NCVngtc3AyUU43UGM1ZzMtVGY5djRUX20yazhLbFVNR1VCWnVrTlEyX3hzc2FhaDl1UEtaQkJNMmd6ektUUDFkWEJERkZVcw?oc=5",
+      "title": "Thousands flood Mexico streets in protest over election rules - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T15:21:43Z"
+      "published_at": "2026-12-06T18:53:58Z"
     },
     {
-      "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
-      "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-06T15:16:11Z"
-    },
-    {
-      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "title": "IMF reaches staff-level agreement with Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzVGeHoxN3otdHZsWGJENUlHdTZDd1JBYi1yaWo0bEprcXVmMmlDa2xZYUJxOWVwVHoxcnRTMUp5LWF0Y2xMaWNWd3BUMXdZTWo4czVCbWlqaHhuXzlFOEJRaFRrbGh2Qkh5NHdZWU5CaW9RZUJJckZ2UHlIOFg0clJJdGNiY1dGbTR3TkJDVWFXZw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T15:07:29Z"
-    },
-    {
-      "title": "Ukraine's Zelenskiy urges US to change tactics on Russia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T14:35:43Z"
-    },
-    {
-      "title": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T13:25:02Z"
-    },
-    {
-      "title": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
-      "url": "https://apnews.com/article/trump-vance-rubio-2028-republican-presidential-election-fd6008cbe5e5684a2f71766baf17563a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-06T13:13:34Z"
-    },
-    {
-      "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
-      "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-06T12:00:55Z"
-    },
-    {
-      "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T11:38:20Z"
-    },
-    {
-      "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-      "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-06T11:26:21Z"
-    },
-    {
-      "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
-      "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-06T10:32:55Z"
-    },
-    {
-      "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T09:20:07Z"
-    },
-    {
-      "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-06T09:07:09Z"
+      "published_at": "2026-12-06T18:26:17Z"
     }
   ]
 }
