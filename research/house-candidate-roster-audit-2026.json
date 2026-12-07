@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:03:05.363099+00:00",
+  "generatedAt": "2026-12-07T21:48:18.684680+00:00",
   "summary": {
     "districts": 435,
     "districtsWithAtLeastOneCandidate": 432,
@@ -10,7 +10,7 @@
       "MI-13"
     ],
     "districtsWithBothSources": 0,
-    "totalCandidates": 876,
+    "totalCandidates": 880,
     "multipleMajorPartyCandidates": [
       {
         "raceId": "AL-02",
@@ -381,6 +381,13 @@
         "issue": "multiple_same_major_party_listed",
         "candidates": [
           {
+            "name": "Chauna Banks",
+            "party": "D",
+            "source": [
+              "Elections in USA"
+            ]
+          },
+          {
             "name": "Lindsay Garcia",
             "party": "D",
             "source": [
@@ -467,8 +474,8 @@
       }
     ],
     "sourceRows": {
-      "elections_in_usa_source_rows": 2236,
-      "electionsinusa_nominees": 876
+      "elections_in_usa_source_rows": 2239,
+      "electionsinusa_nominees": 880
     },
     "sourceFailures": {
       "deepsyte": "HTTPError: HTTP Error 429: Too Many Requests"
