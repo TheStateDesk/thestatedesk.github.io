@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:42:12.595877Z",
+  "generated_at": "2026-12-08T07:33:03.751653Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -13,6 +13,21 @@
   ],
   "source_warnings": [],
   "priority": [
+    {
+      "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+      "url": "https://apnews.com/article/supreme-court-parental-rights-transgender-youth-washington-6595a6ea3bb7c83ca8a5cb999dc5f141?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-07T20:13:36Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "US Supreme Court grapples with parental dispute over care for transgender runaways - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYW9VTS10WUxQYWR5RS1hczhNbjI2enNvV0VqYTZEZ1EtMjYzb2NoT1hiZmVFZ1FnTHAxcU1qMnAySkNtTXg5MVpJSVU2NWx4d183Qnl0R3V3dUxBLTRKQTNCcUlwblRMZV94ZWtCVlo5cDVUZ3kxVlZDTEdJdzhaUHdiUG1HaFZBRllpRHFtMmt4aTRkTUpfckN0ZzZPVG85djd5Y3oxdkliOGdIYXFQVG1hOEpGQXZVMXVUeGEwbk8?oc=5",
@@ -29,30 +44,79 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal",
-      "source": "NPR",
-      "published_at": "2026-12-07T21:38:10Z",
+      "title": "Supreme Court will not review case of Illinois political leader convicted of corruption",
+      "url": "https://www.pbs.org/newshour/nation/supreme-court-will-not-review-case-of-illinois-political-leader-convicted-of-corruption",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-07T18:34:25Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-vance-waltz-schumer-ice-democrats-b9ef1267595abf13321c70ae0bf77969?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm9FalFnNUhOVjc0RnZuWW81WTN2WlN6TWRZV3FfSUlmNmZtMlVkbWVmVG9IbDRhYzZGUE4zSkRPVlRRX2FEcXUweDVqOFhPQmNVT3ptd2Zzc1dvcnUtWFMwalhFMnVhWFNxbHdXZzlJU1l2M210ZFdTbmlWNS0yTXV2Q0k0bDZlbU1KSDRJNHdCYjV0NklNN3hObEREUXlOSnJKMko2ZHRQazBPbHZCdWo4OHkxdm50eURfZzdnQUdvUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T03:48:47Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/"
+        },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Fact-checking Trump's claims that there 'is no real inflation'",
-      "url": "https://www.pbs.org/newshour/politics/fact-checking-trumps-claims-that-there-is-no-real-inflation",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-07T13:53:17Z",
+      "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-07T23:46:04Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-inflation-interest-rates-federal-reserve-29ea3eae4c0dab38b104037000be9990?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+      "url": "https://apnews.com/article/trump-tiktok-arch-ballroom-golf-course-e13fc5a55fc33ecde7366d77f4e59a00?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-07T21:51:16Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+      "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-07T19:46:48Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5"
         }
       ],
       "priority_score": 5,
@@ -61,148 +125,148 @@
   ],
   "headlines": [
     {
-      "title": "Kalshi urges Supreme Court to send prediction market dispute back to lower court",
-      "url": "https://thehill.com/policy/technology/6264337-kalshi-urges-supreme-court-lower-courts/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T21:40:21Z"
-    },
-    {
-      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal",
-      "source": "NPR",
-      "published_at": "2026-12-07T21:38:10Z"
-    },
-    {
-      "title": "House, Senate GOP clash over rival bids to prevent shutdown",
-      "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T21:36:56Z"
-    },
-    {
-      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
-      "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-07T21:30:35Z"
-    },
-    {
       "title": "Zelenskiy urges US to be decisive in its backing for Ukraine - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMGlFUkNnQkxfcmNPVHJzYzVIMXVGN1ZVZlFxZ1pwZjBVRXVBYTd1cE11dDNvRngxYUJuRVYwaHZJVmJvS3ZHV2ZRRkh0cUJDem9nNDRHZkdlN1A1Z3pHbjJRTFA1UTFmcHpVWlRicFE4Z3lFYXlKelJwaHpUTm5pUWQ3QjU4VDBvUW94WW1Nb3NxcE1xc1Y1bnFmbEE1ZTRhU19Sc05OUjZPWDZYQWN0UTQ4UXdYRnM4NmNhblFqRQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-07T21:15:50Z"
+      "published_at": "2026-12-08T06:45:25Z"
     },
     {
-      "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-07T21:01:51Z"
+      "title": "US government plane lands in Moscow for second time in three days, data shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T06:27:34Z"
     },
     {
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-07T20:59:09Z"
-    },
-    {
-      "title": "Trump criticizes Congress over Ukraine aid, calls priorities ‘misguided’",
-      "url": "https://thehill.com/homenews/administration/6264219-trump-criticizes-congress-ukraine-aid/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T20:56:13Z"
-    },
-    {
-      "title": "Watch: Trump hosts Kennedy Center medallion ceremony",
-      "url": "https://thehill.com/homenews/administration/6264149-watch-live-donald-trump-oval-office-kennedy-center-medallions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T20:23:46Z"
-    },
-    {
-      "title": "Senate Democrats call for independent Iran war investigation",
-      "url": "https://thehill.com/homenews/senate/6263836-iran-war-independent-commission-schiff-senate-democrats/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T20:20:55Z"
-    },
-    {
-      "title": "Zelensky: ‘I’m not sure’ Trump is my friend",
-      "url": "https://thehill.com/policy/international/6264101-zelensky-denies-trump-friendship/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T20:07:19Z"
-    },
-    {
-      "title": "Arkansas Supreme Court says 82 bar exam scores were improperly changed to passing",
-      "url": "https://thehill.com/homenews/state-watch/6264121-arkansas-bar-exam-scandal-supreme-court/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T20:06:12Z"
+      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T06:25:48Z"
     },
     {
       "title": "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-07T20:01:00Z"
+      "published_at": "2026-12-08T05:48:38Z"
     },
     {
-      "title": "WATCH: Trump bestows Kennedy Center Honors Medallions on this year's awardees",
-      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-bestows-kennedy-center-honors-medallions-on-this-years-awardees",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-07T20:00:57Z"
+      "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T05:28:42Z"
     },
     {
-      "title": "Senator? President? AOC’s plans in the spotlight as Schumer readies to retire",
-      "url": "https://www.theguardian.com/us-news/2026/dec/07/aoc-2028-campaign-plan-president-senate",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-07T19:55:36Z"
+      "title": "China's trade surplus hits record $1.16 trillion as AI demand powers exports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T05:19:05Z"
     },
     {
-      "title": "Watchdog cries foul over Trump plan to use TikTok settlement for DC projects",
-      "url": "https://thehill.com/policy/energy-environment/6264074-tiktok-settlement-trump-dc-projects-kennedy-center-arch/",
+      "title": "Trump calls Liang Jie Cai’s killer an ‘animal’ who should ‘pay a much bigger price’",
+      "url": "https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/",
       "source": "THE HILL",
-      "published_at": "2026-12-07T19:55:15Z"
+      "published_at": "2026-12-08T04:26:14Z"
     },
     {
-      "title": "ICC open to talks with US over Trump sanctions but vows to protect independence",
-      "url": "https://thehill.com/policy/international/6263937-icc-passes-us-sanctions-resolution/",
+      "title": "Trump attends first Kennedy Center Honors held at different venue",
+      "url": "https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/",
       "source": "THE HILL",
-      "published_at": "2026-12-07T19:52:15Z"
+      "published_at": "2026-12-08T04:20:32Z"
     },
     {
-      "title": "Live updates: Senate returns with possible shutdown days away; Vance explains use of TikTok settlement",
-      "url": "https://thehill.com/homenews/administration/6262415-live-updates-trump-government-funding-nvidia/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T19:49:41Z"
+      "title": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T04:13:18Z"
     },
     {
-      "title": "Mississippi governor calls special session for legislative redistricting",
-      "url": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T19:44:50Z"
+      "title": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm9FalFnNUhOVjc0RnZuWW81WTN2WlN6TWRZV3FfSUlmNmZtMlVkbWVmVG9IbDRhYzZGUE4zSkRPVlRRX2FEcXUweDVqOFhPQmNVT3ptd2Zzc1dvcnUtWFMwalhFMnVhWFNxbHdXZzlJU1l2M210ZFdTbmlWNS0yTXV2Q0k0bDZlbU1KSDRJNHdCYjV0NklNN3hObEREUXlOSnJKMko2ZHRQazBPbHZCdWo4OHkxdm50eURfZzdnQUdvUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T03:48:47Z"
     },
     {
-      "title": "Trump warns shutdown would force troop withdrawals, cuts to foreign aid",
-      "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-08T03:23:34Z"
+    },
+    {
+      "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T02:49:11Z"
+    },
+    {
+      "title": "Federal judge blocks Trump from releasing more unredacted USAID documents",
+      "url": "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/",
       "source": "THE HILL",
-      "published_at": "2026-12-07T19:23:17Z"
+      "published_at": "2026-12-08T02:45:49Z"
+    },
+    {
+      "title": "Trump says he’s ‘entitled’ to use TikTok settlement money for triumphal arch",
+      "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+      "source": "THE HILL",
+      "published_at": "2026-12-08T01:38:06Z"
+    },
+    {
+      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T01:10:56Z"
+    },
+    {
+      "title": "Hegseth readies memo to suspend all Ukraine support if government shuts down",
+      "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/",
+      "source": "THE HILL",
+      "published_at": "2026-12-08T01:03:39Z"
+    },
+    {
+      "title": "New York City teens charged with murder on subway, China protests killing - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T00:48:10Z"
+    },
+    {
+      "title": "China pledges to modernise factories as US trade truce nears expiry - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T00:47:09Z"
+    },
+    {
+      "title": "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+      "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+      "source": "THE HILL",
+      "published_at": "2026-12-08T00:34:15Z"
+    },
+    {
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-08T00:08:18Z"
     },
     {
       "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
       "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-07T19:18:09Z"
+      "published_at": "2026-12-07T23:46:04Z"
     },
     {
-      "title": "Trump administration cites new permitting law in East Potomac golf course case",
-      "url": "https://thehill.com/policy/energy-environment/6263959-trump-east-potomac-golf-course-case-baaja-permitting-reform/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T19:16:16Z"
+      "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+      "url": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-07T23:40:48Z"
     },
     {
-      "title": "Carlson speaks with Iran’s Araghchi about war, nuclear program",
-      "url": "https://thehill.com/homenews/media/6263877-tucker-carlson-iran-war-araghchi-nuclear-deal-israel-netanyahu/",
-      "source": "THE HILL",
-      "published_at": "2026-12-07T19:06:10Z"
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-07T23:36:26Z"
     },
     {
-      "title": "Congress announces deal to require aircraft tracking systems after deadly DCA crash",
-      "url": "https://thehill.com/policy/transportation/6263766-congress-announces-aviation-safety-bill/",
+      "title": "Knicks owner gifts Trump championship ring during White House visit without players",
+      "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
       "source": "THE HILL",
-      "published_at": "2026-12-07T19:00:07Z"
+      "published_at": "2026-12-07T23:35:56Z"
     }
   ]
 }
