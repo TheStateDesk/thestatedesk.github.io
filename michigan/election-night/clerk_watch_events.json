@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-08T02:59:47.197880+00:00",
+  "updatedAt": "2026-12-08T19:33:31.570739+00:00",
   "events": [
-    {
-      "at": "2026-11-03T20:07:59.200468+00:00",
-      "county": "Van Buren",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "See Live Election Results Click on this banner to see the live election results for the November 3rd election.",
-          "url": "https://app.enhancedvoting.com/results/public/van-buren-county-mi/elections/November2026"
-        }
-      ],
-      "sourceUrl": "https://www.vanburencountymi.gov/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-11-03T22:50:52.725867+00:00",
-      "county": "Leelanau",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "November 03 November 3, 2026 - General Election - Unofficial Results",
-          "url": "https://www.leelanau.gov/news_detail_T5_R192.php"
-        }
-      ],
-      "sourceUrl": "https://www.leelanau.gov/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-03T22:50:52.725867+00:00",
       "county": "Livingston",
@@ -1389,6 +1363,22 @@
     },
     {
       "at": "2026-12-08T02:59:47.197880+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-08T19:33:31.570739+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-08T19:33:31.570739+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
