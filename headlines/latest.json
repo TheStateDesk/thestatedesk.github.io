@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T04:41:02.932841Z",
+  "generated_at": "2026-12-09T18:48:09.654174Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,124 +14,60 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-      "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-08T20:23:33Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
-      "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-08T20:04:59Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/supreme-court-proof-of-citizenship-arizona-b9a6c8267621ce8f5498ba978c7f75bc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "House and Senate Republicans at odds over how to avoid government shutdown",
-      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-08T23:55:39Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/"
-        }
-      ],
-      "priority_score": 7,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "title": "Senate releases text of temporary spending bill to avert December 12 US government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWJHczN4MnB1NnBQS1ZEM3plT1pPQW1aYmtWYkpwYXhLVGlxMUdldi1TUDQ0VDZCM18zVnVYc0ZQeXdSdHA3Zm9hUFZyOWZ3NkdZREY5bnVubzRTMlpkWGFfRVdKUThHNWFPWXpMMGMtNmZKazhodHNpb01NY1lLVXZtYkk4Q19rWWR6N0VWRkN1V2xaa2hXeXR5OEpxWkZ2Z2QwRnJLb3k0WWpubTVIbDNOUjJZU2Z3YzRGeGRR?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-08T20:54:29Z",
+      "published_at": "2026-12-09T02:54:24Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6266570-bessent-iran-sanctions-economic-outcast-select/"
+          "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
         }
       ],
-      "priority_score": 7,
+      "priority_score": 10,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "title": "LISTEN LIVE: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
+      "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-hears-religious-liberty-case-involving-orthodox-jewish-prayer-group",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T16:03:48Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/regulation/court-battles/6268431-listen-live-supreme-court-prayer-rights-case-ohio/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T03:03:32Z",
+      "published_at": "2026-12-09T18:13:34Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
-      "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-09T00:29:17Z",
+      "title": "Subpoenas to ex-FBI employees in Trump classified files case rescinded",
+      "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T16:30:39Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/saudi-nuclear-deal-senate-vote-trump-917b545384a26f5c5f8a606d5962f81a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Steven Cheung to step down as Trump's White House communications director",
-      "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-08T22:03:43Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-08T21:29:13Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/"
+          "url": "https://apnews.com/article/trump-maralago-justice-department-3afcaa312374af814da4b8a32aefad76?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -140,148 +76,148 @@
   ],
   "headlines": [
     {
-      "title": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump-Xi meeting, US officials and wife say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T03:58:49Z"
-    },
-    {
-      "title": "State Department responding to cyberattack on unclassified system",
-      "url": "https://thehill.com/homenews/administration/6267764-state-department-cyberattack-shutdown/",
+      "title": "House passes stopgap to prevent shutdown, fund government through March 19",
+      "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T03:53:29Z"
+      "published_at": "2026-12-09T18:40:12Z"
     },
     {
-      "title": "Trump administration unlawfully ended Venezuelans' deportation protections, US court rules - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1FjSHA3eUE4VWFSUHRDcEhKVXBtY1lNT2Y2RGxtaFBSOXBQVXlmTEdUTE85d2dGRFgxLTltMk8zR1R0b0dhbDN5WnhTUVRzQlVWNkVFVXJtbGk1bHVFd05mVU5UQ1hXTDY5aDd6SkZoam42bkRlSXdzOVhtNVk1ZjQ3MW9Eb3N1U2liM3RwYU9tMzZCd09YMmFMWU1fTC1qTGRGa0ctQ0FlcGt5VmQxRFo3T0Q2RXpzVks5QmRJSlRVZ29Oa0VuTA?oc=5",
+      "title": "Supreme Court calls into question judge’s block on ‘third-country’ deportations",
+      "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T18:38:01Z"
+    },
+    {
+      "title": "Senate Democrats plan hearing with insurance CEOs next year",
+      "url": "https://thehill.com/homenews/senate/6269403-sanders-wyden-health-insurance-hearings/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T18:32:57Z"
+    },
+    {
+      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+      "source": "NPR",
+      "published_at": "2026-12-09T18:20:36Z"
+    },
+    {
+      "title": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
+      "url": "https://www.pbs.org/newshour/politics/congress-could-delay-making-states-pay-for-snap-benefits-based-on-errors-in-the-food-aid-program",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T18:16:50Z"
+    },
+    {
+      "title": "Supreme Court skeptical toward challenge to Trump's 'third country' deportation policy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T03:53:15Z"
+      "published_at": "2026-12-09T18:16:24Z"
     },
     {
-      "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
+      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T03:05:52Z"
+      "published_at": "2026-12-09T18:13:34Z"
     },
     {
-      "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – as it happened",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T03:03:32Z"
-    },
-    {
-      "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+      "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T02:44:48Z"
+      "published_at": "2026-12-09T18:12:55Z"
     },
     {
-      "title": "Provision to change Pentagon name to ‘Department of War’ missing in NDAA",
-      "url": "https://thehill.com/homenews/house/6267631-gop-defense-bill-war-department-renaming/",
+      "title": "Bad Bunny rips Trump, team for song in deportation ad: ‘F—ing comedy show’",
+      "url": "https://thehill.com/blogs/in-the-know/6269227-bad-bunny-time-interview-ice-song/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T02:04:06Z"
+      "published_at": "2026-12-09T18:08:04Z"
     },
     {
-      "title": "House GOP releases $1.15 trillion defense policy bill",
-      "url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
+      "title": "Thune delays vote on shutdown motion after Democrats object",
+      "url": "https://thehill.com/homenews/senate/6269300-democrats-block-shutdown-deal/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T01:02:10Z"
+      "published_at": "2026-12-09T18:04:42Z"
     },
     {
-      "title": "Trump says he’s declaring Fort Hood shooting ‘Act of Terrorism’",
-      "url": "https://thehill.com/newsletters/defense-national-security/6267594-trump-declares-fort-hood-terrorism/",
+      "title": "NDAA talks on the rocks after House, Senate release dueling texts",
+      "url": "https://thehill.com/policy/defense/6269263-house-senate-ndaa-negotiations-confusion/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T00:54:41Z"
-    },
-    {
-      "title": "Yonkers mayor eyes Senate run following Ocasio-Cortez announcement",
-      "url": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T00:36:55Z"
+      "published_at": "2026-12-09T17:51:34Z"
     },
     {
       "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T00:35:53Z"
+      "published_at": "2026-12-09T17:46:01Z"
     },
     {
-      "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
-      "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-09T00:29:17Z"
+      "title": "Khanna says he is ‘surprised’ AOC isn’t running for president",
+      "url": "https://thehill.com/homenews/campaign/6269204-khanna-considers-presidential-bid/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T17:44:49Z"
     },
     {
-      "title": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiZGJkdmlNUFJPX3dMQ1RZWVM0TGh2YzRVYXNGLW5JYV8xVThMeUFleWVDd1c0QmdSaTFha3hHMEpSZ0lyYkFsY2R2YktnU1VXcmE0VE1wbmlVdEZIZGFHLVBpWjhZLVpCTnhmSk1SX25vUDh3aENxWGR2UHhydXoyYXlHcjQ5R0hxNWdna1V5MWdtclJETVNaUFZjVy15dW1MamY2NlhsYU9KR1ZMNjJDdzczdENyd2NYaUZJLU4?oc=5",
+      "title": "Trump doesn’t want Ukraine to win war against Russia, Zelensky says",
+      "url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T17:23:39Z"
+    },
+    {
+      "title": "Live updates: Senate, House work dueling tracks to fund government; Supreme Court hears third-country deportation case",
+      "url": "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T17:19:58Z"
+    },
+    {
+      "title": "Clinton on Ocasio-Cortez Senate bid: Race will be ‘more contested than it looks like right now’",
+      "url": "https://thehill.com/homenews/campaign/6269053-clinton-predicts-contested-ny-senate-race/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T17:16:17Z"
+    },
+    {
+      "title": "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T00:26:13Z"
+      "published_at": "2026-12-09T17:09:41Z"
     },
     {
-      "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
-      "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-09T00:18:36Z"
-    },
-    {
-      "title": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia",
-      "url": "https://apnews.com/article/saudi-nuclear-deal-senate-vote-trump-917b545384a26f5c5f8a606d5962f81a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-09T00:09:58Z"
-    },
-    {
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T00:07:34Z"
-    },
-    {
-      "title": "El-Sayed shuts down 2028 White House chatter: ‘I don’t want that’",
-      "url": "https://thehill.com/homenews/campaign/6267443-el-sayed-shuts-down-2028-white-house-chatter-i-dont-want-that/",
+      "title": "Google Maps adopts Trump name changes honoring John Wayne",
+      "url": "https://thehill.com/business/6269032-google-apple-maps-john-wayne/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T00:05:43Z"
+      "published_at": "2026-12-09T17:08:45Z"
     },
     {
-      "title": "US House tees up Wednesday vote to extend government funding and avert shutdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
+      "title": "Stocks slightly in red ahead of Federal Reserve rates decision",
+      "url": "https://thehill.com/business/6269094-stocks-fluctuate-ahead-fomc-decision/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T17:04:37Z"
+    },
+    {
+      "title": "Trump issues endorsements in last 2 House elections of 2026 midterms",
+      "url": "https://thehill.com/homenews/campaign/6269041-trump-endorses-louisiana-house-candidates/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T16:50:43Z"
+    },
+    {
+      "title": "Subpoenas to ex-FBI employees in Trump classified files case rescinded",
+      "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T16:30:39Z"
+    },
+    {
+      "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
+      "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T16:21:41Z"
+    },
+    {
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-09T16:08:33Z"
+    },
+    {
+      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-08T23:56:24Z"
-    },
-    {
-      "title": "House and Senate Republicans at odds over how to avoid government shutdown",
-      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-08T23:55:39Z"
-    },
-    {
-      "title": "Fetterman: Ossoff ‘crazy not to run’ for president after Ocasio-Cortez opts for 2028 Senate bid",
-      "url": "https://thehill.com/homenews/campaign/6267492-fetterman-urges-ossoff-presidential-bid/",
-      "source": "THE HILL",
-      "published_at": "2026-12-08T23:52:44Z"
-    },
-    {
-      "title": "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China",
-      "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-08T23:50:28Z"
-    },
-    {
-      "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
-      "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-08T23:48:17Z"
-    },
-    {
-      "title": "How a Supreme Court case could make it harder to register to vote",
-      "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-08T23:40:29Z"
-    },
-    {
-      "title": "Fourteen US sailors took their lives during Iran war, Pentagon confirms",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-08T23:32:00Z"
+      "published_at": "2026-12-09T16:05:25Z"
     }
   ]
 }
