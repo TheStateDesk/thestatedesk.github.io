@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:48:09.654174Z",
+  "generated_at": "2026-12-10T08:11:35.353190Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,22 +14,26 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Senate releases text of temporary spending bill to avert December 12 US government shutdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWJHczN4MnB1NnBQS1ZEM3plT1pPQW1aYmtWYkpwYXhLVGlxMUdldi1TUDQ0VDZCM18zVnVYc0ZQeXdSdHA3Zm9hUFZyOWZ3NkdZREY5bnVubzRTMlpkWGFfRVdKUThHNWFPWXpMMGMtNmZKazhodHNpb01NY1lLVXZtYkk4Q19rWWR6N0VWRkN1V2xaa2hXeXR5OEpxWkZ2Z2QwRnJLb3k0WWpubTVIbDNOUjJZU2Z3YzRGeGRR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T02:54:24Z",
-      "source_count": 2,
+      "title": "Supreme Court weighs Trump's third-country deportations",
+      "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T23:35:11Z",
+      "source_count": 3,
       "other_sources": [
         {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5"
+        },
+        {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
+          "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/"
         }
       ],
-      "priority_score": 10,
+      "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "LISTEN LIVE: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
+      "title": "LISTEN: Supreme Court hears religious liberty case involving Orthodox Jewish prayer group",
       "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-hears-religious-liberty-case-involving-orthodox-jewish-prayer-group",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-09T16:03:48Z",
@@ -44,30 +48,94 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T18:13:34Z",
+      "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T20:13:39Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 7,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Republican senator calls decision to convict Trump ‘the best vote I ever took’ in emotional farewell speech",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-10T01:42:24Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Subpoenas to ex-FBI employees in Trump classified files case rescinded",
-      "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T16:30:39Z",
+      "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-10T01:32:32Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-maralago-justice-department-3afcaa312374af814da4b8a32aefad76?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Mitch McConnell speaks on Senate floor for first time since hospitalization – video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-09T23:36:02Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/senate/6269737-mitch-mcconnell-senate-return/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
+      "url": "https://www.pbs.org/newshour/politics/aoc-isnt-running-for-president-which-other-bernie-sanders-loyalists-are-stepping-into-the-void",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T22:16:43Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/campaign/6269204-khanna-considers-presidential-bid/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Justice Department rescinds subpoenas to ex-FBI officials involved in Trump classified files case",
+      "url": "https://www.pbs.org/newshour/politics/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T21:45:59Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/"
         }
       ],
       "priority_score": 5,
@@ -76,148 +144,148 @@
   ],
   "headlines": [
     {
-      "title": "House passes stopgap to prevent shutdown, fund government through March 19",
-      "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T18:40:12Z"
-    },
-    {
-      "title": "Supreme Court calls into question judge’s block on ‘third-country’ deportations",
-      "url": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T18:38:01Z"
-    },
-    {
-      "title": "Senate Democrats plan hearing with insurance CEOs next year",
-      "url": "https://thehill.com/homenews/senate/6269403-sanders-wyden-health-insurance-hearings/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T18:32:57Z"
-    },
-    {
-      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
-      "source": "NPR",
-      "published_at": "2026-12-09T18:20:36Z"
-    },
-    {
-      "title": "Congress could delay making states pay for SNAP benefits based on errors in the food aid program",
-      "url": "https://www.pbs.org/newshour/politics/congress-could-delay-making-states-pay-for-snap-benefits-based-on-errors-in-the-food-aid-program",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-09T18:16:50Z"
-    },
-    {
-      "title": "Supreme Court skeptical toward challenge to Trump's 'third country' deportation policy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
+      "title": "US House approves Chinese car ban bill but fate is uncertain in Senate - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T18:16:24Z"
+      "published_at": "2026-12-10T07:43:41Z"
     },
     {
-      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+      "title": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-10T06:50:37Z"
+    },
+    {
+      "title": "Japan's military buildup reaches an island paradise where war ghosts linger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXd5ZnNWWUM2OVVra1hCMGtZOE5CT2lZczZWa1pvSlJhU2ZfSENBZ1pvMEVOTmpwWjRsbUhMUzVQaWRQZ0hxMHNqRmJ0dkJtZXBlZVc4bWxaMVVta3Foc3FvRzd1YWZTc1BOSGRHUDVFdFVaaE1STUdGSkZxeGR4N19jVkQwcVA4bVlSeVZfeWJOOGpxUU56S3NsakxzNU5wTnhtM3lDX0gwSC1UN1lIXzMzaERXSkk?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-10T05:29:24Z"
+    },
+    {
+      "title": "Israeli parliament to vote on new government, pushing Netanyahu from office - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-10T05:08:07Z"
+    },
+    {
+      "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+      "url": "https://apnews.com/article/trump-tiktok-dc-arch-ballroom-vanity-projects-dcfbf7e9719f609a09a4a4fe605bbe6c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-10T05:02:08Z"
+    },
+    {
+      "title": "Trump rejects calls to take troops out of Iran conflict",
+      "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
+      "source": "THE HILL",
+      "published_at": "2026-12-10T03:50:08Z"
+    },
+    {
+      "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – as it happened",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-09T18:13:34Z"
+      "published_at": "2026-12-10T03:01:15Z"
     },
     {
-      "title": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
+      "title": "Republican senator calls decision to convict Trump ‘the best vote I ever took’ in emotional farewell speech",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-10T01:42:24Z"
+    },
+    {
+      "title": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T18:12:55Z"
+      "published_at": "2026-12-10T01:38:49Z"
     },
     {
-      "title": "Bad Bunny rips Trump, team for song in deportation ad: ‘F—ing comedy show’",
-      "url": "https://thehill.com/blogs/in-the-know/6269227-bad-bunny-time-interview-ice-song/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T18:08:04Z"
-    },
-    {
-      "title": "Thune delays vote on shutdown motion after Democrats object",
-      "url": "https://thehill.com/homenews/senate/6269300-democrats-block-shutdown-deal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T18:04:42Z"
-    },
-    {
-      "title": "NDAA talks on the rocks after House, Senate release dueling texts",
-      "url": "https://thehill.com/policy/defense/6269263-house-senate-ndaa-negotiations-confusion/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T17:51:34Z"
-    },
-    {
-      "title": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+      "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T17:46:01Z"
+      "published_at": "2026-12-10T01:32:32Z"
     },
     {
-      "title": "Khanna says he is ‘surprised’ AOC isn’t running for president",
-      "url": "https://thehill.com/homenews/campaign/6269204-khanna-considers-presidential-bid/",
+      "title": "Trump administration removes American Bar Association as official accreditor of law schools",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-10T00:53:20Z"
+    },
+    {
+      "title": "US House approves stopgap funding measure to avert government shutdown",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-10T00:46:09Z"
+    },
+    {
+      "title": "House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump",
+      "url": "https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T17:44:49Z"
+      "published_at": "2026-12-10T00:45:12Z"
     },
     {
-      "title": "Trump doesn’t want Ukraine to win war against Russia, Zelensky says",
-      "url": "https://thehill.com/policy/defense/6269107-zelensky-doubts-trump-wants-ukraine-win/",
+      "title": "Trump lets Congress flail as shutdown fight nears deadline",
+      "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T17:23:39Z"
+      "published_at": "2026-12-10T00:43:46Z"
     },
     {
-      "title": "Live updates: Senate, House work dueling tracks to fund government; Supreme Court hears third-country deportation case",
-      "url": "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/",
+      "title": "Senate Dems agree to committee leadership term limits for first time",
+      "url": "https://thehill.com/homenews/senate/6270534-senate-democrats-term-limits-committee-leaders/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T17:19:58Z"
+      "published_at": "2026-12-10T00:39:12Z"
     },
     {
-      "title": "Clinton on Ocasio-Cortez Senate bid: Race will be ‘more contested than it looks like right now’",
-      "url": "https://thehill.com/homenews/campaign/6269053-clinton-predicts-contested-ny-senate-race/",
+      "title": "Kimmel says he almost retired but stayed because he ‘loves’ poking fun of Trump",
+      "url": "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
       "source": "THE HILL",
-      "published_at": "2026-12-09T17:16:17Z"
+      "published_at": "2026-12-10T00:31:00Z"
     },
     {
-      "title": "US House tees up vote to avert shutdown, but Senate pursues a different approach - Reuters",
+      "title": "Stevens teases Trump meeting while dodging question on interest in administration",
+      "url": "https://thehill.com/homenews/house/6270442-haley-stevens-dodges-admin-rumors/",
+      "source": "THE HILL",
+      "published_at": "2026-12-10T00:21:19Z"
+    },
+    {
+      "title": "US House passes ban on government officials buying stocks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-10T00:20:26Z"
+    },
+    {
+      "title": "US House votes to avert shutdown as Senate fails to advance its own package - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T17:09:41Z"
+      "published_at": "2026-12-10T00:11:39Z"
     },
     {
-      "title": "Google Maps adopts Trump name changes honoring John Wayne",
-      "url": "https://thehill.com/business/6269032-google-apple-maps-john-wayne/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T17:08:45Z"
-    },
-    {
-      "title": "Stocks slightly in red ahead of Federal Reserve rates decision",
-      "url": "https://thehill.com/business/6269094-stocks-fluctuate-ahead-fomc-decision/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T17:04:37Z"
-    },
-    {
-      "title": "Trump issues endorsements in last 2 House elections of 2026 midterms",
-      "url": "https://thehill.com/homenews/campaign/6269041-trump-endorses-louisiana-house-candidates/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T16:50:43Z"
-    },
-    {
-      "title": "Subpoenas to ex-FBI employees in Trump classified files case rescinded",
-      "url": "https://thehill.com/regulation/court-battles/6268965-doj-rescinds-ex-fbi-subpoenas/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T16:30:39Z"
-    },
-    {
-      "title": "Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law",
-      "url": "https://thehill.com/regulation/court-battles/6268913-supreme-court-paramount-1980s-video-privacy-law/",
-      "source": "THE HILL",
-      "published_at": "2026-12-09T16:21:41Z"
-    },
-    {
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-09T16:08:33Z"
-    },
-    {
-      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+      "title": "US Senate fails to advance its own government funding bill to avert a shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-09T16:05:25Z"
+      "published_at": "2026-12-10T00:06:10Z"
+    },
+    {
+      "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
+      "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T23:58:58Z"
+    },
+    {
+      "title": "Cassidy: Impeaching Trump was ‘the best vote I ever took in my life’",
+      "url": "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-09T23:45:56Z"
+    },
+    {
+      "title": "GOP Sen. Capito on shutdown talks and benefits of permitting reform",
+      "url": "https://www.pbs.org/newshour/show/gop-sen-capito-on-shutdown-talks-and-benefits-of-permitting-reform",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-09T23:40:47Z"
+    },
+    {
+      "title": "Mitch McConnell speaks on Senate floor for first time since hospitalization – video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-09T23:36:02Z"
     }
   ]
 }
