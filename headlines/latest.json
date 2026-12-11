@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T01:54:48.748133Z",
+  "generated_at": "2026-12-11T17:58:35.896827Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,244 +14,165 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Netanyahu ousted as Eisenkot confirmed as Israel’s prime minister",
-      "url": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
-      "source": "THE HILL",
-      "published_at": "2026-12-10T20:41:29Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-parliament-1c3b9f1c064a12c1201854726bd83789?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-11T01:39:14Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US House passes fourth war powers resolution in effort to end Iran war",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-10T23:43:53Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US House of Representatives blocks sweeping bill to overhaul college sports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWRlX0l0SUNldnBuNE1Yb292a0dvcUVxdXFTNm95a0VOZ2JfV2Q5RVUwdjd0OUtjdVFqZmpfaVJZb1ZiLWFqTkZVTGdqSVZJS0pxdWFRSkFWOUhzOVBpY3RJdkJDY1p5aXA5aXM3YXJpV0lOOE55dEo0bU1ZX1FGMVRQMXgwdGViYU5fUHVGVWhmQmlqcWx1eDBqNHZCUU1IaWE1TmY4bkY5T3dpVHlJZA?oc=5",
+      "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T22:57:28Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/house-blocks-trump-backed-legislation-aiming-to-overhaul-college-sports"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/college-sports-overhaul-trump-f4119dc9de58bda3e380b92ec1dd31a4?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump administration proposes a rule barring some immigrant kids from Head Start preschools",
-      "url": "https://apnews.com/article/head-start-preschool-trump-students-rules-249cc2fe96b3f996c324e457afe70d48?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-10T18:33:43Z",
+      "published_at": "2026-12-11T17:41:43Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/education/trump-administration-proposes-rule-barring-some-immigrant-kids-from-head-start-preschools"
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
         }
       ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "WATCH: Trump named honorary FBI special agent amid questions on Patel's unannounced Moscow trip",
-      "url": "https://www.pbs.org/newshour/politics/watch-trump-named-honorary-fbi-special-agent-amid-questions-on-patels-unannounced-moscow-trip",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-10T16:41:27Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6271175-donald-trump-fbi-academy-graduation-honorary-special-agent/"
-        }
-      ],
-      "priority_score": 5,
+      "priority_score": 10,
       "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "title": "Jeffries says defense bill is dead this year without tough Iran limits",
+      "url": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:49:32Z"
+    },
+    {
+      "title": "US Senate advances short-term funding bill to avert government shutdown",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-11T01:39:14Z"
+      "published_at": "2026-12-11T17:42:50Z"
     },
     {
-      "title": "2027 governor’s contests lean GOP in first ratings of cycle: Cook Political Report",
-      "url": "https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T01:34:06Z"
+      "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+      "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-11T17:42:11Z"
     },
     {
-      "title": "House unveils standalone health package, eyes vote next week",
-      "url": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T01:19:19Z"
-    },
-    {
-      "title": "Australian government says wave of cyberattacks to weigh on sentiment and economy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+      "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T01:02:11Z"
+      "published_at": "2026-12-11T17:41:43Z"
     },
     {
-      "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
-      "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+      "title": "Live updates: Government shutdown stopgap passes first test in Senate; House OKs farm bill",
+      "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:38:13Z"
+    },
+    {
+      "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-vote-on-continuing-resolution-to-avoid-shutdown",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-11T00:38:48Z"
+      "published_at": "2026-12-11T17:33:47Z"
     },
     {
-      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
+      "title": "Senate takes first step to avoid shutdown, moves forward on House spending bill",
+      "url": "https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-continuing-resolution-procedural-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:33:01Z"
+    },
+    {
+      "title": "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine",
+      "url": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:29:20Z"
+    },
+    {
+      "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-11T17:28:47Z"
+    },
+    {
+      "title": "New York attorney general rules out Senate run, praises Ocasio-Cortez",
+      "url": "https://thehill.com/homenews/campaign/6275137-letitia-james-declines-senate-run/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:27:56Z"
+    },
+    {
+      "title": "House Democrat: Nvidia hearing reveals ‘massive counterintelligence failure’",
+      "url": "https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T17:15:39Z"
+    },
+    {
+      "title": "Trump mixes his properties with the presidency for the G20, and some decry 'bad optics'",
+      "url": "https://www.pbs.org/newshour/politics/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-11T16:47:25Z"
+    },
+    {
+      "title": "GOP senator blocks Democratic move to restrict funds for Iran war",
+      "url": "https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T16:39:53Z"
+    },
+    {
+      "title": "Jewish politicians’ historic midterm gains could influence 2028",
+      "url": "https://thehill.com/opinion/campaign/6272446-midterm-election-jewish-representation/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T16:30:00Z"
+    },
+    {
+      "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T00:11:13Z"
+      "published_at": "2026-12-11T16:27:27Z"
     },
     {
-      "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-      "url": "https://apnews.com/article/ndaa-defense-budget-military-trump-hegseth-b49a62fa840d3f07852ac4d8a1e23993?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-11T00:01:00Z"
-    },
-    {
-      "title": "Congress races to avert government shutdown as Friday deadline looms",
-      "url": "https://www.pbs.org/newshour/show/congress-races-to-avert-government-shutdown-as-friday-deadline-looms",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-10T23:45:48Z"
-    },
-    {
-      "title": "US House passes fourth war powers resolution in effort to end Iran war",
-      "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-10T23:43:53Z"
-    },
-    {
-      "title": "Congressman criticizes Trump administration's oversight of Huang and Nvidia",
-      "url": "https://www.pbs.org/newshour/show/congressman-criticizes-trump-administrations-oversight-of-huang-and-nvidia",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-10T23:35:59Z"
-    },
-    {
-      "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T23:29:56Z"
-    },
-    {
-      "title": "Trump signs bill to update federal boxing rules",
-      "url": "https://thehill.com/policy/sports-gaming/6273473-trump-signs-boxing-law/",
+      "title": "House passes bipartisan farm bill, sends it to Senate",
+      "url": "https://thehill.com/homenews/house/6274915-house-passes-bipartisan-farm-bill/",
       "source": "THE HILL",
-      "published_at": "2026-12-10T23:26:38Z"
+      "published_at": "2026-12-11T16:23:15Z"
     },
     {
-      "title": "US House backs resolution seeking to end Iran war - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T23:22:15Z"
-    },
-    {
-      "title": "House passes Iran war powers resolution for fourth time",
-      "url": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+      "title": "Appeals court rules Hegseth cannot penalize Kelly for speaking out against illegal Pentagon orders",
+      "url": "https://thehill.com/policy/defense/6274937-appeals-court-hegseth-dod-mark-kelly-illegal-orders-video/",
       "source": "THE HILL",
-      "published_at": "2026-12-10T23:20:38Z"
+      "published_at": "2026-12-11T16:19:49Z"
     },
     {
-      "title": "Defense, surveillance bills stall in US House, a blow to Trump's Republicans - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjY1aFRVZ3FDdjBYOHFBQTlscmhTZ01kakI0cEYtZXF1VnFoSUlqbDcxVDlJem0teFA4dGl6cUlZcndZaWlFRTlXMFdGQnpENG9HOXBuNFFfa0ZzdVM2YkhRbS1qZHhNM3I1ODJjMVJmNGJPZFRnOHpjeTdEdWNLY0VZRUl2bGNZOXZyVk05SUtqemlt?oc=5",
+      "title": "US court blocks punishment of Senator Mark Kelly over troop remarks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T23:08:36Z"
+      "published_at": "2026-12-11T16:17:20Z"
     },
     {
-      "title": "US House of Representatives blocks sweeping bill to overhaul college sports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWRlX0l0SUNldnBuNE1Yb292a0dvcUVxdXFTNm95a0VOZ2JfV2Q5RVUwdjd0OUtjdVFqZmpfaVJZb1ZiLWFqTkZVTGdqSVZJS0pxdWFRSkFWOUhzOVBpY3RJdkJDY1p5aXA5aXM3YXJpV0lOOE55dEo0bU1ZX1FGMVRQMXgwdGViYU5fUHVGVWhmQmlqcWx1eDBqNHZCUU1IaWE1TmY4bkY5T3dpVHlJZA?oc=5",
+      "title": "US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejkwX2k2NFpNUWx4ZktpZHNiUG43cmtSUjB2ZHdBOFBKZkpCTTVFSEtYUVN5QXg3YWozTjRqUTFzZkJuWTdjWXJ6VTF4X2lUU1dNS1Vwa2s1Y1lmd3Z3VEFET3BfbF8wMmdfQVhSaUN2bXRNTzBmMzBzaTh5V1VxNlh6UWl4NHRYWEVNak1vblRNV2J6Ul96cmY2RjdMLTQyckkxV01oNlBmZEs4VEhNZF9R?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T22:57:28Z"
+      "published_at": "2026-12-11T16:10:18Z"
     },
     {
-      "title": "Trump administration seeks to seize land for contentious border construction in Texas’s Big Bend region",
-      "url": "https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain/",
-      "source": "THE HILL",
-      "published_at": "2026-12-10T22:55:46Z"
-    },
-    {
-      "title": "Trump administration ends deportation protections for Lebanese immigrants",
-      "url": "https://thehill.com/homenews/administration/6273287-trump-terminates-lebanon-tps/",
-      "source": "THE HILL",
-      "published_at": "2026-12-10T22:54:07Z"
-    },
-    {
-      "title": "GOP floor blockade forces Republican leaders to make concessions",
-      "url": "https://thehill.com/homenews/house/6273375-gop-leaders-concede-house-impasse/",
-      "source": "THE HILL",
-      "published_at": "2026-12-10T22:50:54Z"
-    },
-    {
-      "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+      "title": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUlUVFhxZlR6bzZTUGRNUTdjUWdyTG5vWW5qQTk3Skt1RnVDTWtDYXJNTXA3OFR4X21pUENaZVBDcmJuRHdLN0o2YWhnaWVBYk9SRlZHbGpXYW00aW95VmRXSm1UNDh6eTJjUE9QV1E1MXpCY0NSRS1MYUFraWR6OFNIM0RobWZNa3hzN3JMT3VCaFowZmRjamVFQnprZWxLSjlZMWdhWmt4MEFBVGw2dnFZQzRkamdaTjZlUw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T22:48:42Z"
+      "published_at": "2026-12-11T16:08:32Z"
     },
     {
-      "title": "‘Enough is enough’: DOJ brings Venezuela TPS fight back to Supreme Court",
-      "url": "https://thehill.com/regulation/court-battles/6273317-temporary-protected-status-venezuela-supreme-court/",
+      "title": "Merkley proposes expanding tax revenue for Social Security",
+      "url": "https://thehill.com/homenews/senate/6274670-merkley-introduces-social-security-bill/",
       "source": "THE HILL",
-      "published_at": "2026-12-10T22:15:06Z"
+      "published_at": "2026-12-11T15:47:38Z"
     },
     {
-      "title": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
+      "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T22:15:01Z"
+      "published_at": "2026-12-11T15:40:56Z"
     },
     {
-      "title": "Israel's Netanyahu loses power, faces uncertain future - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVV3MTkyNmFIWERXYV9yemNWMVZlUUJOMkZzZGF4dXhISnEwM1JSemxSNzNkUnMxYlZyQ1FacjdXRmdPN1hVMUg4TXdlZ2trZEcxdHdUdHBkdlZKZlFuY1dxMzlaR3hCRWx0N05TVGZ3OGhFOUtyMlo3SmV6YnozVy1TbDRmdklPa2JDUXJyajJ6YUEta1pvMXVR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-10T22:02:29Z"
-    },
-    {
-      "title": "Newsom responds to Trump comments on LA riots: ‘Grandpa is rewriting history again’",
-      "url": "https://thehill.com/homenews/state-watch/6272984-newsom-trump-la-riots/",
+      "title": "Group encourages Stewart to run for White House in 2028",
+      "url": "https://thehill.com/homenews/campaign/6274523-organizers-push-jon-stewart-2028-run/",
       "source": "THE HILL",
-      "published_at": "2026-12-10T21:54:57Z"
+      "published_at": "2026-12-11T15:31:57Z"
+    },
+    {
+      "title": "Washington must mind NATO’s high north",
+      "url": "https://thehill.com/opinion/international/6272440-nato-russia-arctic-military-buildups/",
+      "source": "THE HILL",
+      "published_at": "2026-12-11T15:30:00Z"
     }
   ]
 }
