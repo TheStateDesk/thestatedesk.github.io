@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T17:08:04.184600+00:00",
+  "checkedAt": "2026-12-12T10:18:06.035819+00:00",
   "purpose": "Public connectivity only; no automatic county return ingestion",
   "localCounties": {
     "status": "ready",
@@ -24,8 +24,8 @@
     "livingston": {
       "label": "Livingston · county results",
       "url": "https://milivcounty.gov/elections/election-results/",
-      "status": "reachable",
-      "note": "Portal responds; precinct feed and actual returns unverified",
+      "status": "indeterminate",
+      "note": "HTTP 202",
       "role": "page"
     },
     "state_directory": {
