@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-11T16:27:02.332323+00:00",
+  "updatedAt": "2026-12-12T10:08:27.458792+00:00",
   "events": [
-    {
-      "at": "2026-11-04T04:47:21.755343+00:00",
-      "county": "Schoolcraft",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "November 3, 2026 General Election UNOFFICIAL RESULTS",
-          "url": "https://www.schoolcraftcounty.net/government/november-3-2026-general-election-unofficial-results"
-        }
-      ],
-      "sourceUrl": "https://www.schoolcraftcounty.net/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-11-04T07:30:35.575132+00:00",
-      "county": "Alger",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "Unofficial Results for the November 3, 2026 General Election",
-          "url": "https://algercounty.gov/unofficial-results-for-the-november-3-2026-general-election/"
-        }
-      ],
-      "sourceUrl": "https://www.algercounty.gov/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-04T07:30:35.575132+00:00",
       "county": "Bay",
@@ -1356,6 +1330,22 @@
     },
     {
       "at": "2026-12-11T16:27:02.332323+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-12T10:08:27.458792+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-12T10:08:27.458792+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
