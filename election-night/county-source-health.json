@@ -1,13 +1,13 @@
 {
   "version": 1,
   "election": "2026-11-03",
-  "checkedAt": "2026-12-12T01:37:04.810765+00:00",
+  "checkedAt": "2026-12-13T00:13:50.418079+00:00",
   "scope": "All 50 locally bundled county-equivalent geographies, with independently sourced county election office URLs where available. No actual 2026 results asserted.",
   "summary": {
     "states": 50,
     "countyEquivalents": 3143,
     "countySourcesIndependentlyLinked": 104,
-    "countySourcePagesResponding": 80,
+    "countySourcePagesResponding": 88,
     "countiesWithoutDirectVerifiedSource": 3039,
     "machineReadableCountyFeedsConfirmed": 0,
     "verified2026CountyReturnsBeforePollClose": 0
@@ -354,8 +354,8 @@
         "26023": {
           "county": "Branch",
           "sourceUrl": "https://www.countyofbranch.com",
-          "connectivity": "indeterminate",
-          "note": "HTTP 202",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -435,8 +435,8 @@
         "26041": {
           "county": "Delta",
           "sourceUrl": "https://deltacountymi.gov",
-          "connectivity": "indeterminate",
-          "note": "Connection timeout or automated access blocked",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -480,8 +480,8 @@
         "26051": {
           "county": "Gladwin",
           "sourceUrl": "https://gladwincounty-mi.gov",
-          "connectivity": "indeterminate",
-          "note": "HTTP 202",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -561,8 +561,8 @@
         "26069": {
           "county": "Iosco",
           "sourceUrl": "https://iosco.net",
-          "connectivity": "indeterminate",
-          "note": "HTTP 202",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -669,8 +669,8 @@
         "26093": {
           "county": "Livingston",
           "sourceUrl": "https://milivcounty.gov/elections/election-results/",
-          "connectivity": "indeterminate",
-          "note": "HTTP 202",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -876,8 +876,8 @@
         "26139": {
           "county": "Ottawa",
           "sourceUrl": "https://miottawa.org",
-          "connectivity": "indeterminate",
-          "note": "HTTP 202",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1091,8 +1091,8 @@
         "34001": {
           "county": "Atlantic",
           "sourceUrl": "https://www.atlanticcountyclerk.org/elections-2/elections-results/",
-          "connectivity": "indeterminate",
-          "note": "Connection timeout or automated access blocked",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
@@ -1235,8 +1235,8 @@
         "34033": {
           "county": "Salem",
           "sourceUrl": "https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html",
-          "connectivity": "indeterminate",
-          "note": "HTTP 403 to robot",
+          "connectivity": "reachable",
+          "note": "Webpage or portal reachable; actual vote feed and 2026 results NOT verified",
           "authorityListed": true,
           "machineReadable": false,
           "resultsVerified": false
