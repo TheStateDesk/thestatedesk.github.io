@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T09:22:25.720678Z",
+  "generated_at": "2026-12-13T01:28:10.173100Z",
   "sources_checked": 8,
   "sources_reporting": [
+    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
@@ -10,59 +11,42 @@
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "NPR: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
     {
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T03:58:17Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
-        },
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
-        }
-      ],
-      "priority_score": 10,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Senate passes bill to avoid government shutdown hours before deadline",
-      "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T01:58:02Z",
+      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-12T20:21:07Z",
       "source_count": 4,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
         },
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
         },
         {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/"
         }
       ],
-      "priority_score": 10,
+      "priority_score": 7,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-12T03:54:14Z",
-      "source_count": 2,
+      "published_at": "2026-12-12T18:35:31Z",
+      "source_count": 3,
       "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+        },
         {
           "source": "REUTERS VIA GOOGLE NEWS",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5"
@@ -72,79 +56,15 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-      "url": "https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-11T21:34:25Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 7,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Kelly’s big victory: Court rules Pentagon can’t punish senator over video",
-      "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
+      "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+      "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
       "source": "THE HILL",
-      "published_at": "2026-12-11T23:36:52Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Fed governor on Trump’s email: ‘I read it and deleted it’",
-      "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T22:55:25Z",
+      "published_at": "2026-12-12T20:15:15Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump opposes shutting down government over daylight saving bill",
-      "url": "https://thehill.com/homenews/administration/6275807-trump-pushes-permanent-daylight-saving/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T21:06:48Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTldTdnJkS1lfREhFOVhwaTV1cjJEbERsX29EMlc4X2JRSTlOY2VvM2gwZmtUUVlvNmR3SjdBQjQwaVFwb2JlYmN1eGh5QUhCS2FJMVliYU1KaFdpR3FFVWgwcV8yT0o0WGlmWUEzYkRudG9nRS02Z1hQbGRSenhidWY5czJwWXRCVGFhMUlyVmMzRWFMYUZXTXNPOGVsd0U5VEI3UDUyNXhNMFNSWkhsS1N5TXZ2Zw?oc=5"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Federal Reserve's Cook says White House hearing is an 'ambush' she won't attend. Read the full letter",
-      "url": "https://www.pbs.org/newshour/politics/federal-reserves-lisa-cook-says-white-house-hearing-is-an-ambush-that-she-wont-attend",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-11T19:00:41Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-cook-federal-reserve-0b581df281c3cff9ceb78857a88be5a9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
         }
       ],
       "priority_score": 5,
@@ -153,148 +73,148 @@
   ],
   "headlines": [
     {
-      "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-      "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T08:26:00Z"
-    },
-    {
-      "title": "US Senate passes funding bill that also gives Trump control over Copyright Office - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T05:40:44Z"
+      "published_at": "2026-12-13T01:17:25Z"
     },
     {
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump - Reuters",
+      "title": "Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’",
+      "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T00:14:08Z"
+    },
+    {
+      "title": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
+      "url": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T23:07:11Z"
+    },
+    {
+      "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era ‘over’ at G20 roundtable",
+      "url": "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T22:55:19Z"
+    },
+    {
+      "title": "Trump says he urged Zelenskiy to 'get the deal done' with Russia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSWhBTnI3NU1TbnFIbDFTREhyeEZNQXNWd01TUE9JbjIxNkVYanREMTJBS0ppWWlOVkIyYWlfMGlwLWtTZUU3WndObTN5czFhZGRXQjJhRHBTaUhiUnpMM0ZlclZCRHc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T22:35:09Z"
+    },
+    {
+      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+      "source": "NPR",
+      "published_at": "2026-12-12T22:33:45Z"
+    },
+    {
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-12T21:48:48Z"
+    },
+    {
+      "title": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T21:46:42Z"
+    },
+    {
+      "title": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral",
+      "url": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T21:18:05Z"
+    },
+    {
+      "title": "Congress must act before the G20 to free two Americans wrongfully detained in China",
+      "url": "https://thehill.com/opinion/international/6273680-trump-xi-summit-wrongful-detention/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T21:00:00Z"
+    },
+    {
+      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "url": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-12T20:25:01Z"
+    },
+    {
+      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
+      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-12T20:21:07Z"
+    },
+    {
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-12T20:15:54Z"
+    },
+    {
+      "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+      "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T20:15:15Z"
+    },
+    {
+      "title": "Trump to host Xi for bilateral dinner after G20",
+      "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T20:10:15Z"
+    },
+    {
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T20:00:32Z"
+    },
+    {
+      "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T19:43:10Z"
+    },
+    {
+      "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T19:18:44Z"
+    },
+    {
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-12T19:16:43Z"
+    },
+    {
+      "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
+      "url": "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-12T19:10:51Z"
+    },
+    {
+      "title": "Trump signs bill to avert government shutdown - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T03:58:17Z"
+      "published_at": "2026-12-12T18:57:26Z"
+    },
+    {
+      "title": "Trump signs bill that keeps the government open and averts shutdown",
+      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-12T18:53:16Z"
+    },
+    {
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "url": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-12-12T18:48:13Z"
     },
     {
       "title": "Senate passes funding bill to avert US government shutdown",
       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-12T03:54:14Z"
-    },
-    {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-12T03:13:27Z"
-    },
-    {
-      "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JLemhVanpSb1dnZ1pIdHVPbDV4QWVLS3JlcC1fVWV5N3J5VVdaSWV3Q0ZZX0JtTHVrbjk3eU8yZUstcnRtV0RmZFh6RVhuNWlHOF9oSDU1a2oyN0c5QmU1cnlWb1BWMUYwUnNjWG1nQXRhbjgzRFU0bTZxdlNvbWhMUHhvSXRYRzBzcjVvLUpybjFNaHJYemJueTRTRWJuRHA0SDZtbldKMnpRaGdrR0N4RmZWUEw2RVgzV3lR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T02:36:32Z"
-    },
-    {
-      "title": "US Senate passes stopgap bill to avert weekend government shutdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T02:06:18Z"
-    },
-    {
-      "title": "Live updates: Senate passes bill to avoid government shutdown",
-      "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T02:04:57Z"
-    },
-    {
-      "title": "US Senate passes short-term measure to avoid government shutdown",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-12T02:00:15Z"
-    },
-    {
-      "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
-      "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T01:58:21Z"
-    },
-    {
-      "title": "Senate passes bill to avoid government shutdown hours before deadline",
-      "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T01:58:02Z"
-    },
-    {
-      "title": "The loneliness of power in Xi's China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXZ0OHJBZ2g1RHZOdW1GUXhnNTkxcHdZcGVOOUxGU21TSElwYmcyS3dKanlIZmxaeV9rNnNRTTZ3VEVJbTRkUkV0N2tWLWVNTUFhT1JlVzF5VkQzS0RMLVVCcjM4TW9neFVoWC1xTTM0V1Fud25wZlFaYTcxVnotaVFDM2JwZGNY?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T01:05:43Z"
-    },
-    {
-      "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGFUeVJ3SmFPTUFNYlJ6TThaYjFmN05jUURqOWtuc3gtTU5wY2xCUnBQN0Fidmd3SmJDSzZ0ZGZYbmh2X1hFQTdDNEVhOVN5SGlSRnZKVmdkZ2dLT0IzQkpvQ1ZnNW9SQWRYaUVManc5eEtHLVltcEZSUE04S3ZjM3hsbW1WUGlRVG04S0RYWUFQM3NwYWxBNVg1aDh5MnR6bWhPQXF4VHMxbDdTMGw0S2NzdEJCVHE4Zkg1VDM5RWtrYmwy?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T00:01:42Z"
-    },
-    {
-      "title": "Incoming House committee chair says Democrats will take on Trump’s ballroom on day 1",
-      "url": "https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T23:47:12Z"
-    },
-    {
-      "title": "Kelly’s big victory: Court rules Pentagon can’t punish senator over video",
-      "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T23:36:52Z"
-    },
-    {
-      "title": "Trump’s DOJ clears path to exclude migrants without legal status from US census - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmVpcnlKc0ZvUF8yRHEwVHEyTUhZeUJjdFhZZm92ZXRXZW5wekR2N01RdzlwTmp4a21VV3VmV0NrT1B2cnRUZnRpQXU2YTFIYm45WDRmS00xZDNzQmFEZEhOLUhwTFdIaDZhSkZoTi0tdWMxY0hMTHRFS05UMC1rWWhRZ3UyVG5aSGFEaVdXUDBCSkkwVEdyN252RmpfUVVEX2Q2TlA0MFc3SG4yUldDVEFhbGlOMGowSlpKM0JYQ2E?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T23:28:08Z"
-    },
-    {
-      "title": "Trump holds up Saudi nuclear deal over Israel",
-      "url": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T23:05:07Z"
-    },
-    {
-      "title": "Fed governor on Trump’s email: ‘I read it and deleted it’",
-      "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
-      "source": "THE HILL",
-      "published_at": "2026-12-11T22:55:25Z"
-    },
-    {
-      "title": "US court blocks punishment of Senator Mark Kelly over troop remarks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T22:42:04Z"
-    },
-    {
-      "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-to-weigh-trumps-bid-to-keep-u-s-attorneys-in-power-without-senate-approval",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-11T22:10:18Z"
-    },
-    {
-      "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T22:01:44Z"
-    },
-    {
-      "title": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T22:00:48Z"
-    },
-    {
-      "title": "What does Israel's new leader mean for the US and Trump?",
-      "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-11T21:52:18Z"
-    },
-    {
-      "title": "Supreme Court to weigh Trump bid to keep allies as top federal prosecutors - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEE5Q2hiT2wxaUN6amhqTVlWTXpQM0VHSzRpQXc0OTJQdWQ0RWpGYjJDUlJaNC1tYjJWeWFldXdmaXNRZkNvaXN3WUY1b2JFT3FKMW1SSnd1TWJ6dGYxNjJyd0x0WlAtNWNSRlpsbGZvNTIwbzhwVXF0WFV4WG0tckxMVnV0UTRRNkNSUEFvcFpQR3laX2QweXRZejNvQVo4Sk5yc1NGVmlCd1k?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-11T21:45:28Z"
+      "published_at": "2026-12-12T18:35:31Z"
     }
   ]
 }
