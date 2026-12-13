@@ -1,70 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T01:28:10.173100Z",
+  "generated_at": "2026-12-13T14:57:26.218438Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "PBS NEWSHOUR",
-    "BBC NEWS",
-    "AP VIA FLIPBOARD (UNOFFICIAL)",
-    "REUTERS VIA GOOGLE NEWS"
+    "AP VIA FLIPBOARD (UNOFFICIAL)"
   ],
-  "source_warnings": [],
+  "source_warnings": [
+    "PBS NEWSHOUR: no recent politics items",
+    "BBC NEWS: no recent politics items"
+  ],
   "priority": [
     {
-      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
-      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T20:21:07Z",
-      "source_count": 4,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
-        },
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/"
-        }
-      ],
-      "priority_score": 7,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-12T18:35:31Z",
+      "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-13T14:18:32Z",
       "source_count": 3,
       "other_sources": [
         {
           "source": "NPR",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown"
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
         },
         {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5"
-        }
-      ],
-      "priority_score": 7,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
-      "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T20:15:15Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -73,10 +35,106 @@
   ],
   "headlines": [
     {
-      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-13T01:17:25Z"
+      "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-13T14:18:32Z"
+    },
+    {
+      "title": "Biological weapons are the overlooked threat in Trump’s national security agenda",
+      "url": "https://thehill.com/opinion/national-security/6275813-funding-strategic-national-stockpile/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T14:00:00Z"
+    },
+    {
+      "title": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-13T13:00:06Z"
+    },
+    {
+      "title": "Judge orders Trump administration to keep East Potomac golf course open indefinitely",
+      "url": "https://thehill.com/regulation/court-battles/6277202-judge-orders-east-potomac-golf-open/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T12:54:30Z"
+    },
+    {
+      "title": "How midterm losses are emboldening Republicans to push back against Trump",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+      "source": "NPR",
+      "published_at": "2026-12-13T12:15:52Z"
+    },
+    {
+      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+      "source": "NPR",
+      "published_at": "2026-12-13T12:15:36Z"
+    },
+    {
+      "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-13T12:11:11Z"
+    },
+    {
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "source": "NPR",
+      "published_at": "2026-12-13T12:04:23Z"
+    },
+    {
+      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
+      "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-13T11:40:34Z"
+    },
+    {
+      "title": "Which Republicans might run for president in 2028?",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-13T11:00:03Z"
+    },
+    {
+      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
+      "url": "https://apnews.com/article/france-elections-greens-france-unbowed-decc5dd3bed9bfeffcfad90cb287b7ff?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-13T10:15:36Z"
+    },
+    {
+      "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
+      "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-13T05:47:32Z"
+    },
+    {
+      "title": "Trump says Putin will join G20 via Zoom",
+      "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T03:37:17Z"
+    },
+    {
+      "title": "Moskowitz says he’ll ‘take a look’ at 2028 Senate run against Ashley Moody",
+      "url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T03:06:15Z"
+    },
+    {
+      "title": "Republican wins Louisiana runoff for Letlow seat",
+      "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T02:57:57Z"
+    },
+    {
+      "title": "Republican wins Fields’s redistricted House seat in Louisiana",
+      "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T02:46:09Z"
+    },
+    {
+      "title": "Louisiana’s Fields wins state Senate seat after declining House reelection bid",
+      "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
+      "source": "THE HILL",
+      "published_at": "2026-12-13T02:13:37Z"
     },
     {
       "title": "Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’",
@@ -97,28 +155,10 @@
       "published_at": "2026-12-12T22:55:19Z"
     },
     {
-      "title": "Trump says he urged Zelenskiy to 'get the deal done' with Russia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSWhBTnI3NU1TbnFIbDFTREhyeEZNQXNWd01TUE9JbjIxNkVYanREMTJBS0ppWWlOVkIyYWlfMGlwLWtTZUU3WndObTN5czFhZGRXQjJhRHBTaUhiUnpMM0ZlclZCRHc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T22:35:09Z"
-    },
-    {
       "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
       "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
       "source": "NPR",
       "published_at": "2026-12-12T22:33:45Z"
-    },
-    {
-      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-12T21:48:48Z"
-    },
-    {
-      "title": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T21:46:42Z"
     },
     {
       "title": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral",
@@ -131,90 +171,6 @@
       "url": "https://thehill.com/opinion/international/6273680-trump-xi-summit-wrongful-detention/",
       "source": "THE HILL",
       "published_at": "2026-12-12T21:00:00Z"
-    },
-    {
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "url": "https://apnews.com/article/cybersecurity-attacks-states-social-security-unemployment-90ae60c2ee614593815484c1bacf6930?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T20:25:01Z"
-    },
-    {
-      "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March",
-      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T20:21:07Z"
-    },
-    {
-      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-12T20:15:54Z"
-    },
-    {
-      "title": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
-      "url": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T20:15:15Z"
-    },
-    {
-      "title": "Trump to host Xi for bilateral dinner after G20",
-      "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T20:10:15Z"
-    },
-    {
-      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T20:00:32Z"
-    },
-    {
-      "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T19:43:10Z"
-    },
-    {
-      "title": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T19:18:44Z"
-    },
-    {
-      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T19:16:43Z"
-    },
-    {
-      "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
-      "url": "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-12T19:10:51Z"
-    },
-    {
-      "title": "Trump signs bill to avert government shutdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-12T18:57:26Z"
-    },
-    {
-      "title": "Trump signs bill that keeps the government open and averts shutdown",
-      "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-12T18:53:16Z"
-    },
-    {
-      "title": "Trump signs funding bill to avoid government shutdown",
-      "url": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T18:48:13Z"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-12T18:35:31Z"
     }
   ]
 }
