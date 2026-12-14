@@ -1,253 +1,272 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T05:33:21.758430Z",
+  "generated_at": "2026-12-14T23:15:24.939434Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
+    "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "BBC NEWS: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
-    {
-      "title": "Trump to meet 'many' leaders and Saudi defense chief at G20 summit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZHczcmFaUFRZM1RaNlA0eWZPOG1mbDJwSWw5S0RSRExEaUhmRUZhdTRvNkkzNDB6Nm53SE12aXlpQ0hjVkpPQTZrUGNJX1VuMHpldDAxWGZIRElMZGZRQXJtbFVpb2s?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:14:13Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T03:26:36Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
-      "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
-      "source": "THE HILL",
-      "published_at": "2026-12-14T02:26:54Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/house-speaker-johnson-full-term-congress-democrats-3f84ad321d91d0f7a9156dbda584ce09?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
-      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-13T23:16:05Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
-      "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-13T16:17:16Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
     {
       "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T02:16:45Z",
-      "source_count": 1,
-      "other_sources": [],
-      "priority_score": 7,
+      "published_at": "2026-12-14T08:17:56Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
+        }
+      ],
+      "priority_score": 12,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T22:57:31Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+      "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-14T22:28:35Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+        },
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFVpNFJHbzE3ODBWT0pGUGFEZ2tvbVk0blNNbmVtU1FHV2t4LU5SV0pQRDlFOVRGZnNmMVlHMFFTdXNLaU53UWRoN0ZMWmFjQW1rOHdkZ24xamxVYmpVaHhBTUx5Ymh0dFhITldFOC1aT0V0RHhadUFxU1JHQUNVZWQtOWhKVHh2R0R2Z0h0VzlNVjRzWmgtUFB0N1FMOGlaZk9SSFROdk5menVBQ0c3aUhMdXJJX210eVNIb2VQdkM?oc=5"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump seeks oil deal with China",
+      "url": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T21:15:23Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T17:21:14Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Vietnam announces Trump Tower Hanoi approval",
+      "url": "https://thehill.com/policy/international/6278303-vietnam-announces-trump-tower-hanoi-approval/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T15:37:32Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLU5tbzlLc1ZaMVhQcVpETlY5QkcyUUttZ0doTFkwUm0wQXVSRUVlRElGYU9tMVRJME12RzVJai1SbW9pVUJjU0U2US1qaUVWcXlHM3U0VWpyWl8tOUc2dFRmZmR3ZzVxSC1Oc2RGX1Z5VlVRMV84MkxrX05fZmR1U0NwRTF3cnlvbWluRW9RQzlmZ3hCc0tZTDRwaW9IeWppcWVXLWpDcmVBWnQ2Mk9vekRmMmF0d2RfWEo1STRmMkZFZmRzbUZWLTBpbi1OZmhhMF9uTU5n?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Iran claims attack on Kuwait base used by US forces",
+      "url": "https://thehill.com/policy/defense/6278516-iran-drone-strike-kuwait-base/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T14:57:12Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/mideast-wars-kuwait-iran-houthis-503f63be3b61d5ce0845a099ab278d81?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:25:02Z"
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T22:57:31Z"
     },
     {
-      "title": "UK's Burnham vows to call out Putin over Ukraine at G20 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:21:45Z"
-    },
-    {
-      "title": "Earthquake in northwest China kills 39, trapping dozens - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:21:27Z"
-    },
-    {
-      "title": "Vietnam licences Trump Tower project in Hanoi - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhrN09IUzFvc3dyU1FDaFA4UVlQOGVqMVVKQnhONUlkcEpJYU9rdmU4S2JfODlqdlA4VlhqZEQtZktyS2pHRkY3REVESnBicjkxOG9FTHNsUk1FUWR4MWFXTGVWaEpHaVpnelRkaUpObVRvTWdZRnQ2UGplbGRNR2xNTjdDMERxbG9QR2NlUjNfTVJsMm43TDlsTDZpQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:16:12Z"
-    },
-    {
-      "title": "Trump to meet 'many' leaders and Saudi defense chief at G20 summit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZHczcmFaUFRZM1RaNlA0eWZPOG1mbDJwSWw5S0RSRExEaUhmRUZhdTRvNkkzNDB6Nm53SE12aXlpQ0hjVkpPQTZrUGNJX1VuMHpldDAxWGZIRElMZGZRQXJtbFVpb2s?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:14:13Z"
-    },
-    {
-      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:13:24Z"
-    },
-    {
-      "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T04:10:17Z"
-    },
-    {
-      "title": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
-      "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
+      "title": "Trump says Turkey agreed to remove S400s in exchange for F-35 jets",
+      "url": "https://thehill.com/policy/defense/6280143-trump-turkey-s400-us-f-35-jets/",
       "source": "THE HILL",
-      "published_at": "2026-12-14T04:02:23Z"
+      "published_at": "2026-12-14T22:46:14Z"
     },
     {
-      "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
-      "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
+      "title": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T22:43:06Z"
+    },
+    {
+      "title": "Live updates: G20 leaders push back on Putin; Trump signs trade deals; House panel advances NDAA",
+      "url": "https://thehill.com/homenews/administration/6277812-live-updates-trump-g20-senate-house/",
       "source": "THE HILL",
-      "published_at": "2026-12-14T03:59:11Z"
+      "published_at": "2026-12-14T22:40:35Z"
     },
     {
-      "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+      "title": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+      "url": "https://apnews.com/article/supreme-court-ten-commandments-school-2bf3bdbf1cfe2ef33d3b02b5a950fa3c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-14T22:28:35Z"
+    },
+    {
+      "title": "Congress approves legislation to lift US ban on supersonic airplanes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2tneGs0QkVHRkNFekp0MkhmNm1oWi1iakpjRHpFYndwRERJTV9BSzlMQzR2TGFhTnZ1Y3g3djAxUWd5Uno3eXYtVV84b1JUS3FSeWZDblk3MmRyRG9qNzRqLWRWU09qRjBvX1U0SFVzWXlERVVnMDRVd1Q1VmVCSnBPc1J5WjVadWluX3Q4VHVNdWtrYmlfRXNudlpDeUViaEFwTkh0OHdITlEwQXVzTWQ2a2wtLTNUNkZmek5maURRZXc?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T03:42:21Z"
+      "published_at": "2026-12-14T22:25:41Z"
     },
     {
-      "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T03:28:10Z"
-    },
-    {
-      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T03:26:36Z"
-    },
-    {
-      "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
-      "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+      "title": "Johnson, outgoing Budget chair, regrets GOP failed to cut deficits",
+      "url": "https://thehill.com/homenews/senate/6279964-ron-johnson-one-big-beautiful-bill/",
       "source": "THE HILL",
-      "published_at": "2026-12-14T02:26:54Z"
+      "published_at": "2026-12-14T22:23:56Z"
     },
     {
-      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+      "title": "DeSantis shuts down 2030 Senate speculation",
+      "url": "https://thehill.com/homenews/campaign/6279980-ron-desantis-rejects-senate-run/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T22:14:39Z"
+    },
+    {
+      "title": "Trump open to waiving executive privilege for Lutnick to testify on chip exports to China",
+      "url": "https://thehill.com/homenews/administration/6279885-trump-waive-lutnick-executive-privilege/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T22:09:55Z"
+    },
+    {
+      "title": "Judge dismisses Trump officials’ classified leak charges against James Comey",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T22:09:26Z"
+    },
+    {
+      "title": "Trump says he has not spoken with Biden recently",
+      "url": "https://thehill.com/homenews/administration/6280009-biden-trump-phone-call/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T22:04:38Z"
+    },
+    {
+      "title": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T02:16:45Z"
+      "published_at": "2026-12-14T22:04:09Z"
     },
     {
-      "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "title": "Trump says he will sign trade deal with India after months of negotiations - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T01:55:15Z"
+      "published_at": "2026-12-14T22:03:43Z"
     },
     {
-      "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "source": "NPR",
+      "published_at": "2026-12-14T22:01:23Z"
+    },
+    {
+      "title": "Trump, Vietnamese president Lam sign trade agreement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUxaazUyN2lKRTJyS21aN1d0c2F4S0pGNnJ4bGVHLW5hSXhXekxHNTZoNVNGY3k0OGxnZmNSOEQ1ZjFmMkZKSGhGZ2hqQmwtT3dBSHJtUkliR2VTNkl3TVlqaUd5QnphZDFGeVlPdWpEZ1FXWDNOcS1IVlRxSzhnb2JjazFScG5pWThuUjJCVHhzY0hVd25yNg?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T01:31:32Z"
+      "published_at": "2026-12-14T21:45:34Z"
     },
     {
-      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T01:27:21Z"
-    },
-    {
-      "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-14T00:06:28Z"
-    },
-    {
-      "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
-      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
+      "title": "Putin tells the G20 that Russia is open to peace with Ukraine. But European leaders hit back hard",
+      "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-13T23:16:05Z"
+      "published_at": "2026-12-14T21:41:43Z"
     },
     {
-      "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
-      "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
-      "source": "THE HILL",
-      "published_at": "2026-12-13T22:51:40Z"
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-14T21:38:18Z"
     },
     {
-      "title": "Trump stokes drama with G20 invite list: 5 things to know",
-      "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
-      "source": "THE HILL",
-      "published_at": "2026-12-13T22:00:00Z"
-    },
-    {
-      "title": "Greer waves off concern about China retaliation with export controls",
-      "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
-      "source": "THE HILL",
-      "published_at": "2026-12-13T21:47:17Z"
-    },
-    {
-      "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "title": "Eight states sue Trump administration over deal to cancel offshore wind lease - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-13T21:27:38Z"
+      "published_at": "2026-12-14T21:35:50Z"
     },
     {
-      "title": "Greene suggests Trump is withholding signature on Epstein bill to protect ‘friends’",
-      "url": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
+      "title": "Federal judge halts prosecution of Comey on leak charges, citing statute of limitations",
+      "url": "https://thehill.com/homenews/6279817-comey-prosecution-attempt-leaks-statute-limitations/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T21:13:07Z"
+      "published_at": "2026-12-14T21:15:23Z"
+    },
+    {
+      "title": "Trump seeks oil deal with China",
+      "url": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T21:15:23Z"
+    },
+    {
+      "title": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
+      "url": "https://www.theguardian.com/world/2026/dec/14/trump-host-g20-at-his-own-resort",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T20:56:03Z"
+    },
+    {
+      "title": "California Supreme Court presses lawyers on governor's bid to commute hundreds of death sentences",
+      "url": "https://apnews.com/article/california-newsom-death-penalty-commutations-55872e87eb8d265cf111a37351d066e9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-14T20:51:30Z"
+    },
+    {
+      "title": "Trump is driving up our legal costs",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/trump-is-driving-up-our-legal-costs",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-14T20:40:35Z"
+    },
+    {
+      "title": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
+      "url": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-14T20:30:40Z"
     }
   ]
 }
