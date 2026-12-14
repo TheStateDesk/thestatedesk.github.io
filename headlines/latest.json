@@ -1,176 +1,253 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:57:26.218438Z",
+  "generated_at": "2026-12-14T05:33:21.758430Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "AP VIA FLIPBOARD (UNOFFICIAL)"
+    "PBS NEWSHOUR",
+    "AP VIA FLIPBOARD (UNOFFICIAL)",
+    "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "PBS NEWSHOUR: no recent politics items",
     "BBC NEWS: no recent politics items"
   ],
   "priority": [
     {
-      "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-13T14:18:32Z",
+      "title": "Trump to meet 'many' leaders and Saudi defense chief at G20 summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZHczcmFaUFRZM1RaNlA0eWZPOG1mbDJwSWw5S0RSRExEaUhmRUZhdTRvNkkzNDB6Nm53SE12aXlpQ0hjVkpPQTZrUGNJX1VuMHpldDAxWGZIRElMZGZRQXJtbFVpb2s?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:14:13Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T03:26:36Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
+      "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
+      "source": "THE HILL",
+      "published_at": "2026-12-14T02:26:54Z",
       "source_count": 3,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress"
+        },
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/house-speaker-johnson-full-term-congress-democrats-3f84ad321d91d0f7a9156dbda584ce09?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-13T23:16:05Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Judge blocks Trump's golf course redo in latest setback for the president's D.C. revamp",
+      "url": "https://www.pbs.org/newshour/politics/judge-blocks-trumps-golf-course-redo-in-latest-setback-for-the-presidents-d-c-revamp",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-13T16:17:16Z",
+      "source_count": 2,
       "other_sources": [
         {
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T02:16:45Z",
+      "source_count": 1,
+      "other_sources": [],
+      "priority_score": 7,
       "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Judge blocks Trump’s DC golf course redo in latest blow to president’s Washington revamp",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/judge-blocks-trumps-dc-golf-course-renovation",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-13T14:18:32Z"
+      "title": "China's Xi says EU's trade diversification push should not mean excluding China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:25:02Z"
     },
     {
-      "title": "Biological weapons are the overlooked threat in Trump’s national security agenda",
-      "url": "https://thehill.com/opinion/national-security/6275813-funding-strategic-national-stockpile/",
+      "title": "UK's Burnham vows to call out Putin over Ukraine at G20 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:21:45Z"
+    },
+    {
+      "title": "Earthquake in northwest China kills 39, trapping dozens - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:21:27Z"
+    },
+    {
+      "title": "Vietnam licences Trump Tower project in Hanoi - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhrN09IUzFvc3dyU1FDaFA4UVlQOGVqMVVKQnhONUlkcEpJYU9rdmU4S2JfODlqdlA4VlhqZEQtZktyS2pHRkY3REVESnBicjkxOG9FTHNsUk1FUWR4MWFXTGVWaEpHaVpnelRkaUpObVRvTWdZRnQ2UGplbGRNR2xNTjdDMERxbG9QR2NlUjNfTVJsMm43TDlsTDZpQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:16:12Z"
+    },
+    {
+      "title": "Trump to meet 'many' leaders and Saudi defense chief at G20 summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZHczcmFaUFRZM1RaNlA0eWZPOG1mbDJwSWw5S0RSRExEaUhmRUZhdTRvNkkzNDB6Nm53SE12aXlpQ0hjVkpPQTZrUGNJX1VuMHpldDAxWGZIRElMZGZRQXJtbFVpb2s?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:14:13Z"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:13:24Z"
+    },
+    {
+      "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T04:10:17Z"
+    },
+    {
+      "title": "Ivanka Trump ‘not considering’ UN ambassador role after president’s suggestion",
+      "url": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T14:00:00Z"
+      "published_at": "2026-12-14T04:02:23Z"
     },
     {
-      "title": "Trump’s approval of 1m datacenters in space without environmental review is ‘reckless’, experts say",
-      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-13T13:00:06Z"
-    },
-    {
-      "title": "Judge orders Trump administration to keep East Potomac golf course open indefinitely",
-      "url": "https://thehill.com/regulation/court-battles/6277202-judge-orders-east-potomac-golf-open/",
+      "title": "Trump says he will meet with Saudi defense minister, Italy, France at G20 summit",
+      "url": "https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T12:54:30Z"
+      "published_at": "2026-12-14T03:59:11Z"
     },
     {
-      "title": "How midterm losses are emboldening Republicans to push back against Trump",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-      "source": "NPR",
-      "published_at": "2026-12-13T12:15:52Z"
+      "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T03:42:21Z"
     },
     {
-      "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-      "source": "NPR",
-      "published_at": "2026-12-13T12:15:36Z"
+      "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T03:28:10Z"
     },
     {
-      "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-      "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-13T12:11:11Z"
+      "title": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T03:26:36Z"
     },
     {
-      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-      "source": "NPR",
-      "published_at": "2026-12-13T12:04:23Z"
-    },
-    {
-      "title": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
-      "url": "https://apnews.com/article/russia-ukraine-putin-trump-zelenskyy-g20-545cf38e4968ca9689ce69ba973835df?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-13T11:40:34Z"
-    },
-    {
-      "title": "Which Republicans might run for president in 2028?",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-13T11:00:03Z"
-    },
-    {
-      "title": "France's Greens back Mélenchon in coalition deal for next presidential election",
-      "url": "https://apnews.com/article/france-elections-greens-france-unbowed-decc5dd3bed9bfeffcfad90cb287b7ff?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-13T10:15:36Z"
-    },
-    {
-      "title": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
-      "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-13T05:47:32Z"
-    },
-    {
-      "title": "Trump says Putin will join G20 via Zoom",
-      "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+      "title": "Johnson debating if he’d be a ‘bigger influence on things’ outside of Congress",
+      "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T03:37:17Z"
+      "published_at": "2026-12-14T02:26:54Z"
     },
     {
-      "title": "Moskowitz says he’ll ‘take a look’ at 2028 Senate run against Ashley Moody",
-      "url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
+      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T02:16:45Z"
+    },
+    {
+      "title": "Weakened Trump goes to G20 in Florida in search of win - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T01:55:15Z"
+    },
+    {
+      "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T01:31:32Z"
+    },
+    {
+      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T01:27:21Z"
+    },
+    {
+      "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-14T00:06:28Z"
+    },
+    {
+      "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-13T23:16:05Z"
+    },
+    {
+      "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+      "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T03:06:15Z"
+      "published_at": "2026-12-13T22:51:40Z"
     },
     {
-      "title": "Republican wins Louisiana runoff for Letlow seat",
-      "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+      "title": "Trump stokes drama with G20 invite list: 5 things to know",
+      "url": "https://thehill.com/homenews/administration/6276254-trump-g20-summit-miami/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T02:57:57Z"
+      "published_at": "2026-12-13T22:00:00Z"
     },
     {
-      "title": "Republican wins Fields’s redistricted House seat in Louisiana",
-      "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+      "title": "Greer waves off concern about China retaliation with export controls",
+      "url": "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T02:46:09Z"
+      "published_at": "2026-12-13T21:47:17Z"
     },
     {
-      "title": "Louisiana’s Fields wins state Senate seat after declining House reelection bid",
-      "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
+      "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-13T21:27:38Z"
+    },
+    {
+      "title": "Greene suggests Trump is withholding signature on Epstein bill to protect ‘friends’",
+      "url": "https://thehill.com/homenews/house/6277703-greene-claims-trump-protecting-friends/",
       "source": "THE HILL",
-      "published_at": "2026-12-13T02:13:37Z"
-    },
-    {
-      "title": "Vance draws Trump-Reagan economic parallels, says globalism era ‘is over’",
-      "url": "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/",
-      "source": "THE HILL",
-      "published_at": "2026-12-13T00:14:08Z"
-    },
-    {
-      "title": "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami",
-      "url": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T23:07:11Z"
-    },
-    {
-      "title": "Live updates: Trump heads to Mar-a-Lago after Army-Navy game; Vance calls globalism era ‘over’ at G20 roundtable",
-      "url": "https://thehill.com/homenews/administration/6276512-live-trump-army-navy-government-shutdown/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T22:55:19Z"
-    },
-    {
-      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-      "source": "NPR",
-      "published_at": "2026-12-12T22:33:45Z"
-    },
-    {
-      "title": "Trump thanks Xi for helping Jacky Liang’s family travel to US for funeral",
-      "url": "https://thehill.com/homenews/administration/6276903-trump-thanks-xi-for-helping-jacky-liangs-family-travel-to-us-for-funeral/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T21:18:05Z"
-    },
-    {
-      "title": "Congress must act before the G20 to free two Americans wrongfully detained in China",
-      "url": "https://thehill.com/opinion/international/6273680-trump-xi-summit-wrongful-detention/",
-      "source": "THE HILL",
-      "published_at": "2026-12-12T21:00:00Z"
+      "published_at": "2026-12-13T21:13:07Z"
     }
   ]
 }
