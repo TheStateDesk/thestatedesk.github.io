@@ -1,35 +1,6 @@
 {
-  "updatedAt": "2026-12-14T15:41:28.384781+00:00",
+  "updatedAt": "2026-12-15T14:41:30.670812+00:00",
   "events": [
-    {
-      "at": "2026-11-04T12:46:52.832083+00:00",
-      "county": "Oceana",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://oceana.mi.us/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-11-04T20:26:52.691989+00:00",
-      "county": "Bay",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://www.baycountymi.gov/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-11-04T20:26:52.691989+00:00",
-      "county": "Gogebic",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "November 3, 2026 General Election Unofficial Results",
-          "url": "https://www.gogebic.gov/StatementOfVotesCastRPT.pdf?t=202611040903540"
-        }
-      ],
-      "sourceUrl": "https://www.gogebic.gov/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-04T20:26:52.691989+00:00",
       "county": "Houghton",
@@ -1313,6 +1284,30 @@
     },
     {
       "at": "2026-12-14T15:41:28.384781+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-15T14:41:30.670812+00:00",
+      "county": "Bay",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://www.baycountymi.gov/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-15T14:41:30.670812+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-15T14:41:30.670812+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
