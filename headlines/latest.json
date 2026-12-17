@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T00:51:25.558209Z",
+  "generated_at": "2026-12-17T07:04:20.522188Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -13,6 +13,25 @@
   ],
   "source_warnings": [],
   "priority": [
+    {
+      "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+      "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T00:41:58Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/supreme-court-guns-second-amendment-assault-weapons-1bc1113327231d9a64bbbe87ebee5260?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/regulation/court-battles/6284551-supreme-court-high-capacity-gun-magazine-ban-case/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
@@ -53,6 +72,44 @@
         }
       ],
       "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump vetoes Epstein bill requiring release of more files - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T05:31:03Z",
+      "source_count": 5,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+        },
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+      "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T01:57:39Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
@@ -103,65 +160,140 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump administration extends ObamaCare open enrollment deadline",
-      "url": "https://thehill.com/policy/healthcare/6285646-trump-extends-obamacare-deadline/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T19:49:22Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXBvTTRUdWVBSVg2TzB2VHNOZXdZMzZyQTduMGxwQWxZaUE1Z3RGZ1ZaeTNXeDM0R2xHeXpxeGdRZm1nbHhtOFJKaEpiX3FmYXJubjVjTjRuSEpqX2lDQUlkcUZoNDVGclYzbEdZakxmQkNEZEp2c0gwdEExcWVuWWVJdnotTnNOdEY4NERPUWZFVWwtVXN3VXhsT0xpRHNrYmRBUXpEMzhZdGdrVmh4czlkMnRMejA?oc=5"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-16T19:26:16Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker",
-      "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T18:35:26Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-17T00:18:13Z"
+      "title": "Trump vetoes Epstein bill requiring release of more files - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T05:31:03Z"
+    },
+    {
+      "title": "Trump vetoes second Epstein transparency bill",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "source": "NPR",
+      "published_at": "2026-12-17T05:26:09Z"
+    },
+    {
+      "title": "Cantor Fitzgerald defends Nvidia trades ahead of Lutnick hearing in US Senate - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUJ4QXBDRXlxUWllXzBYX21FempTWmM5SkFPYXB2amFHTGhzVXhJdHN5eFVmRGlEV3RVVTl1UVowNUFZYjFlY21rOHBwOG10X0JjZVBoTTJaNWc5a2p2SUx5dEphSnc2NXFxX2tpUGhaV3p6S1ZuWjc5U0NHUVFhaUVyMF90djdDbVJTdGZNaDlNT2JVVW52VWVBZFNXZ1hjUU41TlotV2JjcVpMV05CdU9ZaXRuazdhR1F2eFRtdWJXOWtrMGpPRUJB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T05:20:37Z"
+    },
+    {
+      "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+      "url": "https://apnews.com/article/turning-point-americafest-conference-republicans-trump-cfddd5f48e10059fb0702b055d1d7c08?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-17T05:05:48Z"
+    },
+    {
+      "title": "Philippine Senate convenes for make-or-break ruling in VP Duterte impeachment trial - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNk9WbGdNNWIxMVZLNlA1bjVBTG1wdENCdVlDZ01JZE9aQ1dBSm1BaElsZnl3NGxJcEVsSHdrblFubkVLSkNOd2FfbnlRMGhPNTRCQnlVbjBuOFAwTWh0ZGRHYnFKRUotcWNtLVE1dUo5aVRrRkRhNVVLVkdlazZCOElndExzMzhQSmRlUnhjblEtMHpLZU9Ld1NBeEtzeUJNOF9ucFBORVM1d2o5ZE5MYUpacEo5dE95QlJBdWZoMA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T05:02:49Z"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+      "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-17T04:55:17Z"
+    },
+    {
+      "title": "Trump vetoes law requiring release of more Epstein files minutes before deadline",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-17T04:53:54Z"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill at the last minute",
+      "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T04:42:32Z"
+    },
+    {
+      "title": "Law requiring release of Epstein files takes effect at midnight without Trump action - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczBzc3ljMm0wR3drM2tlSG9Nc0ZNS0NjU1N4REY5WUZsZDVmSHdzTTMzdmJyaDRVVFlRbG5ZaEJyN1JDV1Y4ZThoVDFwcGRDTThsd1BhaVR1SWxuOGhkY2FYWG5yTTkxbGJ3Nm95dkhHQXdsdkZaWUg3aENyTzF2RkViR2Q4ZmhZcC11ZkxZS1FNTC1rYUhyZk9xWnJuR1AyWmV3a3ZaWDVXV2J6Z3ZfUjg5eUt5RURWMGN5ag?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T04:00:42Z"
+    },
+    {
+      "title": "US Senate passes Chinese car ban through at least 2042 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T03:48:25Z"
+    },
+    {
+      "title": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
+      "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T03:44:04Z"
     },
     {
       "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T00:18:08Z"
+      "published_at": "2026-12-17T02:49:36Z"
+    },
+    {
+      "title": "Trump administration change allows guns inside US national parks facilities",
+      "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T02:20:44Z"
+    },
+    {
+      "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+      "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T01:57:39Z"
+    },
+    {
+      "title": "Dominica's Skerrit wins re-election, extending 22-year rule - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT181T2ZsZ1NydHFPVUhKYzdJMzNQTWZKVHYzZEpvU0l5LW53cFU0aEFSbHZubFJoeG9ublQxX09yTUktck4tNUNDSHdOZEhhUzVNRVRibEpQSmlqWlNvc0lXUm1kU2cxMi00YzhUeTNERERSX1hmRzVTVk94OXluV3lNMll6RkxDbnVObE95UWZOVUh5b0FiQkVDdElvQzdvSzhuaUx4Rk9nbzdqeFR0MHlB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T01:55:32Z"
+    },
+    {
+      "title": "US Senate confirms two more Trump judges as Republican control nears end - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2RFeG9pSHR2M0xQYjlMdV9qYVduQTFES2dHcmpNMTlmR3pVeHM3ZFp3TGV6QVlPZTFvWXlVR09ENU9KeXU1Q1EzcFVtUHdueWcwdHh0M05JSXNHbnhDZVVRNktBZ0xOX1Nhb0ZjT1RyRXdXa2UzV0g3WlBSakxSZ1BoSTEyMjB4S3oxNUx4OXNZeVZkU2dYTXkzcnk1dlotSG4yeHpwU2o4dVRYSTQ5YlVxMDViMDNybnlzOUNlZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T01:51:32Z"
+    },
+    {
+      "title": "Texas federal judge may deserve impeachment for abandoning post, judicial council says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVURsN1hvNm45elByREdkUVo1ODVOc1drUXA5ejJBR3U0ZXpPU2lOZGp3a0ZzeXpKUUkwekVuMENmN3FER21jdzZtMm9Meldma0d2TWZnLS1RRXlpZFZnYzJpdTlxbGNEZjdfclZudW1XNkFGYzNXLXdaMEJDMG5tTm9vbW5UY1lHTjcyYXB2MU9sQXg2Y01fMHFPdmtJX0twZmRObFROU0swUWNCcTVGT2M5b0ZMa1ZpY0ROT21CRmJHcWZlVV9SUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T01:50:38Z"
+    },
+    {
+      "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2k0bElBaG1qdURKcmI1MTBLTUVTSjRJNWo5RE9kVWlwWGlsLUhkYno4WmF4T1lJb0dZaHZicFQyckRnOXlBVElHSUhvZm5tQWRXOUJQUFNXcUxLM3ZHenNOQ0dIeTA3a3A3bm9Hc1VrYktfYTlrbzhUeVppVUFtamRCV1d4LWRiVlR5ZWMtbjJXRFRYTzR6Y0NpbzNuR1ppcHVVbGtwYWVaZnhpNldxX1owSQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T01:47:13Z"
+    },
+    {
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T01:36:33Z"
+    },
+    {
+      "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+      "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T00:41:58Z"
+    },
+    {
+      "title": "Trump administration backs Fervo geothermal project with $4.8 billion loan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUhwZnhRMzVnX256VUVGenJ4d2tINGJZLXhaUGhETGRSV0pEUnNxZU1ONGJKVnpzSVFIb1BYRTJMZl9XU2c1UG13dXV0VE1xU2lZdU1JYmlqTjIyV3NwQnF1TFppZllZVnRfYnY0bFdIR0VfTjRUd0ltYmthQkJxY2JrRThsU3BIZzNRblY4RlJ1U0dFbDhtQmtCcTBnTVM2VDlSdmpqTFJCNFJQVUlUc2xMa2l0Zw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T00:20:21Z"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T00:18:13Z"
     },
     {
       "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
@@ -174,126 +306,6 @@
       "url": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
       "source": "THE HILL",
       "published_at": "2026-12-17T00:00:52Z"
-    },
-    {
-      "title": "What's in the farm bill Congress is racing to pass before the year ends",
-      "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T23:40:35Z"
-    },
-    {
-      "title": "Top Oversight Democrat claims Trump ‘is profiting’ from G20 summit",
-      "url": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T23:30:56Z"
-    },
-    {
-      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-16T23:20:51Z"
-    },
-    {
-      "title": "Lutnick takes defiant tone as he prepares to face Senate",
-      "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T23:05:55Z"
-    },
-    {
-      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-      "source": "NPR",
-      "published_at": "2026-12-16T22:57:06Z"
-    },
-    {
-      "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-      "source": "NPR",
-      "published_at": "2026-12-16T22:52:15Z"
-    },
-    {
-      "title": "Democrats gear up for confrontation with Trump over pardons, corruption - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE5XbWhVekt2VUJSeE0wVXd6QkQ2UVN5TjFjbjR4TzNsTnBwdzZOUzhtNDZkdFFYczJNMjA3NFNBX1hZQ3BjeXk2TU90cUNqX3BkVlNfZjhMREhnSXg2bE5HQ28wbTdHVkxCM3MzR2VxY0tYaTlEd1poc2pKQ0RNWXRSNkZnU1QxS3c4bGhSbmFFVXM4SVBBNzhQTUlrclowbFVNX2NycVNfN1dCWEVpYzJFRm1qcC02amtr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T22:48:34Z"
-    },
-    {
-      "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-16T22:44:23Z"
-    },
-    {
-      "title": "Trump to end protected status for Sudan despite war, humanitarian crisis",
-      "url": "https://thehill.com/policy/international/6286180-trump-dhs-sudan-tps/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T22:23:20Z"
-    },
-    {
-      "title": "Trump approval drops to all-time low in new poll",
-      "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T22:23:10Z"
-    },
-    {
-      "title": "Markey sends letters to companies asking for details on tariff refunds",
-      "url": "https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T22:19:54Z"
-    },
-    {
-      "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc21vRlViWGxneEJ2clRKbkduaF9FQTZUVndONlc0QldObVQwZ3d0dlBNaW1VSGlaTld0XzFQSUZzdkFWdUdhcTFWa3ZPV2E1cllsallzczJ4V1N5WmM1YkJWRHhVc2ljcllJWVRObU5UbXlrUWw0cWo0RlIwTmN5QUkwVGd0eC1USHpaUjI3QlBhVkdmNDZsbmlLazlrOUpacUN1RnBQZVVER3JPUTZ4YU8xQUFibHlYTHc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T22:09:14Z"
-    },
-    {
-      "title": "Trump's Medicaid cuts stripped many legal immigrants of benefits. Here's how one family is navigating changes",
-      "url": "https://www.pbs.org/newshour/nation/trumps-medicaid-cuts-stripped-many-legal-immigrants-of-benefits-heres-how-one-family-is-navigating-changes",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T22:02:12Z"
-    },
-    {
-      "title": "US Supreme Court to weigh New Jersey gun magazine restrictions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2F5SmRNR0RzVEJBQVJQMENzeWs2N1RSWkV6YklrUldOUUl2VjJmRTRZVmZQb0Q3cGRGMXd6bVJuRG5JVVpYQnZNbXFpTHJvTWlRUnc2QVlmZTV6QlUwWGNFd3dRRnJnY0pNa1FyWnZjeWFjUkktX1dNUHlIVWdNazYxLXdrTXdMTHJWNnFQbEljOHdqZTRuRnJsY1M1S0ZCeXhKZy1mVQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T22:01:37Z"
-    },
-    {
-      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-      "source": "NPR",
-      "published_at": "2026-12-16T21:52:47Z"
-    },
-    {
-      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
-      "url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T21:52:28Z"
-    },
-    {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-16T21:50:42Z"
-    },
-    {
-      "title": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-      "url": "https://apnews.com/article/supreme-court-alabama-redistricting-racial-discrimination-trump-6246d85e46c6ff8df1fe5deda7e641f6?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T21:35:31Z"
-    },
-    {
-      "title": "Dozens of House lawmakers push for joint AI committee with Senate",
-      "url": "https://thehill.com/policy/technology/6285363-house-democrats-push-ai-committee/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T21:19:22Z"
-    },
-    {
-      "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
-      "url": "https://www.pbs.org/newshour/politics/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T21:10:54Z"
     }
   ]
 }
