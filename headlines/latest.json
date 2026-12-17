@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:50:09.645766Z",
+  "generated_at": "2026-12-17T00:51:25.558209Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,12 +14,39 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T17:35:37Z",
-      "source_count": 2,
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+      "source": "NPR",
+      "published_at": "2026-12-16T21:52:47Z",
+      "source_count": 6,
       "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5"
+        },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+      "url": "https://apnews.com/article/supreme-court-alabama-redistricting-racial-discrimination-trump-6246d85e46c6ff8df1fe5deda7e641f6?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-16T21:35:31Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5"
+        },
         {
           "source": "THE HILL",
           "url": "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/"
@@ -29,26 +56,82 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-16T16:54:50Z",
-      "source_count": 5,
+      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+      "url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-16T21:52:28Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/alaska-senate-race-sullivan-peltola-733b94cf93644e9832c1ef62f940566c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
+      "url": "https://www.pbs.org/newshour/politics/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-16T21:10:54Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6284169-ncpc-trump-promenade-vote/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "AP report: New York attorney general is investigating Nvidia",
+      "url": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-16T20:48:01Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/nvidia-letitia-james-new-york-0720a353a39226fcd6b64a12102681c8?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump administration extends ObamaCare open enrollment deadline",
+      "url": "https://thehill.com/policy/healthcare/6285646-trump-extends-obamacare-deadline/",
+      "source": "THE HILL",
+      "published_at": "2026-12-16T19:49:22Z",
+      "source_count": 2,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXBvTTRUdWVBSVg2TzB2VHNOZXdZMzZyQTduMGxwQWxZaUE1Z3RGZ1ZaeTNXeDM0R2xHeXpxeGdRZm1nbHhtOFJKaEpiX3FmYXJubjVjTjRuSEpqX2lDQUlkcUZoNDVGclYzbEdZakxmQkNEZEp2c0gwdEExcWVuWWVJdnotTnNOdEY4NERPUWZFVWwtVXN3VXhsT0xpRHNrYmRBUXpEMzhZdGdrVmh4czlkMnRMejA?oc=5"
         }
       ],
-      "priority_score": 9,
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-16T19:26:16Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
@@ -65,212 +148,152 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "The New York attorney general is investigating Nvidia, a source tells AP",
-      "url": "https://apnews.com/article/nvidia-letitia-james-new-york-0720a353a39226fcd6b64a12102681c8?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T18:12:26Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
-      "url": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T17:19:56Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-christmas-trip-maralago-golf-528df4f85e9a1775124f48e6120fe65c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says",
-      "url": "https://thehill.com/homenews/administration/6284736-trump-xi-chip-exports-dinner/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T16:00:07Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US House passes revised college sports overhaul, sends it back to Senate - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDdUYVRmVEEzTVRoYXdWNFgxRnB0UXUxWG9SQU5qZUFDbDhpMkxDTURnWlp0c25fYzlGSy1rTzFLWnB1elFrbi1scXNyT1hCdnBLNzlVTUdUSU5sUnNLMzdkWVFjdHhsbFIzWjkyQ0luVm9KMk1mbWE0VTF6bnVCZ2xnRUIyY3U2eG8ybXB5Qlh5RHBIYkNFODlBQ3BxVXpxbUdzY3ZDV0hBR2VfN1dHOQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T02:17:39Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T00:18:13Z"
+    },
+    {
       "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-16T18:45:20Z"
+      "published_at": "2026-12-17T00:18:08Z"
     },
     {
-      "title": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker",
-      "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker",
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T00:15:25Z"
+    },
+    {
+      "title": "Tafoya claims she rejected Trump’s offer to campaign with her during midterms",
+      "url": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T00:00:52Z"
+    },
+    {
+      "title": "What's in the farm bill Congress is racing to pass before the year ends",
+      "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T18:35:26Z"
+      "published_at": "2026-12-16T23:40:35Z"
     },
     {
-      "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+      "title": "Top Oversight Democrat claims Trump ‘is profiting’ from G20 summit",
+      "url": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/",
+      "source": "THE HILL",
+      "published_at": "2026-12-16T23:30:56Z"
+    },
+    {
+      "title": "National Park Service announces visitors can now carry firearms in public federal buildings",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-16T18:35:03Z"
+      "published_at": "2026-12-16T23:20:51Z"
     },
     {
-      "title": "The New York attorney general is investigating Nvidia, a source tells AP",
-      "url": "https://apnews.com/article/nvidia-letitia-james-new-york-0720a353a39226fcd6b64a12102681c8?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T18:12:26Z"
-    },
-    {
-      "title": "New York attorney general opens probe into Nvidia scandal",
-      "url": "https://thehill.com/homenews/state-watch/6285220-new-york-investigation-nvidia-jensen-huang/",
+      "title": "Lutnick takes defiant tone as he prepares to face Senate",
+      "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
       "source": "THE HILL",
-      "published_at": "2026-12-16T18:12:04Z"
+      "published_at": "2026-12-16T23:05:55Z"
     },
     {
-      "title": "Tim Walz rails against Trump for halting FEMA aid to Minnesota",
-      "url": "https://thehill.com/opinion/lindseys-lens/6285269-trump-halts-minnesota-fema-aid/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T17:50:40Z"
+      "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+      "source": "NPR",
+      "published_at": "2026-12-16T22:57:06Z"
     },
     {
-      "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmNHbjNyQmFrUWF3VHpzX1g0VkR0eHhuWHlRaVc5S0lPMXpvX3R4N0hCV0RJLVRqVERzdlFHY2llN2gxVWZqeXdac0ZwT1RhR0k2dTB2TlZiTFFTcWxoaXplVVB5bkd3eTR3b1UyWk9Yb1NHY1RzdFBOLWtmaFFjQVlLS1JNYjVLM3BFZ0V6ZHFvU2Z3QzFZd0ZCX0pqOHB4YzJNT0ZqLXNKM0Z0V2tJeS1CZGIyRTJvZWVN?oc=5",
+      "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+      "source": "NPR",
+      "published_at": "2026-12-16T22:52:15Z"
+    },
+    {
+      "title": "Democrats gear up for confrontation with Trump over pardons, corruption - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUE5XbWhVekt2VUJSeE0wVXd6QkQ2UVN5TjFjbjR4TzNsTnBwdzZOUzhtNDZkdFFYczJNMjA3NFNBX1hZQ3BjeXk2TU90cUNqX3BkVlNfZjhMREhnSXg2bE5HQ28wbTdHVkxCM3MzR2VxY0tYaTlEd1poc2pKQ0RNWXRSNkZnU1QxS3c4bGhSbmFFVXM4SVBBNzhQTUlrclowbFVNX2NycVNfN1dCWEVpYzJFRm1qcC02amtr?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T17:37:09Z"
+      "published_at": "2026-12-16T22:48:34Z"
     },
     {
-      "title": "Minnesota waits to see if the immigration officer charged in Alex Pretti's death turns himself in",
-      "url": "https://apnews.com/article/immigration-minnesota-alex-pretti-shooting-ochoa-2a70a338427a301266a969fabf0edb7a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T17:36:54Z"
+      "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-16T22:44:23Z"
     },
     {
-      "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T17:35:37Z"
-    },
-    {
-      "title": "Iran’s real challenge is not military defeat. It’s the return of the state",
-      "url": "https://thehill.com/opinion/international/6283727-iranian-influence-lebanon-iraq/",
+      "title": "Trump to end protected status for Sudan despite war, humanitarian crisis",
+      "url": "https://thehill.com/policy/international/6286180-trump-dhs-sudan-tps/",
       "source": "THE HILL",
-      "published_at": "2026-12-16T17:30:00Z"
+      "published_at": "2026-12-16T22:23:20Z"
     },
     {
-      "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
-      "url": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+      "title": "Trump approval drops to all-time low in new poll",
+      "url": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+      "source": "THE HILL",
+      "published_at": "2026-12-16T22:23:10Z"
+    },
+    {
+      "title": "Markey sends letters to companies asking for details on tariff refunds",
+      "url": "https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds/",
+      "source": "THE HILL",
+      "published_at": "2026-12-16T22:19:54Z"
+    },
+    {
+      "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc21vRlViWGxneEJ2clRKbkduaF9FQTZUVndONlc0QldObVQwZ3d0dlBNaW1VSGlaTld0XzFQSUZzdkFWdUdhcTFWa3ZPV2E1cllsallzczJ4V1N5WmM1YkJWRHhVc2ljcllJWVRObU5UbXlrUWw0cWo0RlIwTmN5QUkwVGd0eC1USHpaUjI3QlBhVkdmNDZsbmlLazlrOUpacUN1RnBQZVVER3JPUTZ4YU8xQUFibHlYTHc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-16T22:09:14Z"
+    },
+    {
+      "title": "Trump's Medicaid cuts stripped many legal immigrants of benefits. Here's how one family is navigating changes",
+      "url": "https://www.pbs.org/newshour/nation/trumps-medicaid-cuts-stripped-many-legal-immigrants-of-benefits-heres-how-one-family-is-navigating-changes",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-16T17:19:56Z"
-    },
-    {
-      "title": "The Trump administration says AI so far is changing jobs, not eliminating them, in a new tracker",
-      "url": "https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T17:17:05Z"
-    },
-    {
-      "title": "Senate Democrats introduce ban on ICE electric shock glove use",
-      "url": "https://thehill.com/homenews/senate/6284984-booker-padilla-ice-electric-glove-bill/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T17:15:53Z"
-    },
-    {
-      "title": "The Latest: Trump gives Xi VIP treatment at G20, with little substance showing from their meetings",
-      "url": "https://apnews.com/article/trump-g20-xi-ai-milei-putin-zelenskyy-3ebbfc0c52330da83ab6a9a2298fa724?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T17:15:49Z"
-    },
-    {
-      "title": "‘South Park’ restores show’s original name after changing to ‘South America’ in dig at Trump",
-      "url": "https://thehill.com/blogs/in-the-know/6285049-south-park-south-america-comedy-central-skydance-trump/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T17:10:56Z"
-    },
-    {
-      "title": "Live updates: House fast-tracks NDAA, FISA extension; McCarthy, Sullivan testify on China",
-      "url": "https://thehill.com/homenews/administration/6283770-live-updates-trump-house-ndaa-fisa/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T17:09:02Z"
-    },
-    {
-      "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
-      "url": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T17:08:19Z"
-    },
-    {
-      "title": "The right way to rein in Trump’s tariffs",
-      "url": "https://thehill.com/opinion/international/6282836-trump-proposes-new-tariffs/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T17:00:00Z"
-    },
-    {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-16T16:54:50Z"
-    },
-    {
-      "title": "Air Force officer gets first conscientious objector discharge in Iran war",
-      "url": "https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war/",
-      "source": "THE HILL",
-      "published_at": "2026-12-16T16:52:35Z"
-    },
-    {
-      "title": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case",
-      "url": "https://apnews.com/article/supreme-court-guns-second-amendment-assault-weapons-1bc1113327231d9a64bbbe87ebee5260?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T16:49:13Z"
-    },
-    {
-      "title": "Israel says one of its artillery shells mistakenly hit a UN facility, and other Mideast news",
-      "url": "https://apnews.com/article/iran-houthi-hormuz-saudi-december-16-2026-2b4e04d7bce759427ffc5a71d3d3d979?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-16T16:47:39Z"
+      "published_at": "2026-12-16T22:02:12Z"
     },
     {
       "title": "US Supreme Court to weigh New Jersey gun magazine restrictions - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2F5SmRNR0RzVEJBQVJQMENzeWs2N1RSWkV6YklrUldOUUl2VjJmRTRZVmZQb0Q3cGRGMXd6bVJuRG5JVVpYQnZNbXFpTHJvTWlRUnc2QVlmZTV6QlUwWGNFd3dRRnJnY0pNa1FyWnZjeWFjUkktX1dNUHlIVWdNazYxLXdrTXdMTHJWNnFQbEljOHdqZTRuRnJsY1M1S0ZCeXhKZy1mVQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-16T16:45:32Z"
+      "published_at": "2026-12-16T22:01:37Z"
     },
     {
-      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
       "source": "NPR",
-      "published_at": "2026-12-16T16:45:02Z"
+      "published_at": "2026-12-16T21:52:47Z"
+    },
+    {
+      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+      "url": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-16T21:52:28Z"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-16T21:50:42Z"
+    },
+    {
+      "title": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+      "url": "https://apnews.com/article/supreme-court-alabama-redistricting-racial-discrimination-trump-6246d85e46c6ff8df1fe5deda7e641f6?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-16T21:35:31Z"
+    },
+    {
+      "title": "Dozens of House lawmakers push for joint AI committee with Senate",
+      "url": "https://thehill.com/policy/technology/6285363-house-democrats-push-ai-committee/",
+      "source": "THE HILL",
+      "published_at": "2026-12-16T21:19:22Z"
+    },
+    {
+      "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
+      "url": "https://www.pbs.org/newshour/politics/federal-panel-moves-to-exempt-trumps-plan-for-lincoln-memorial-promenade-from-its-authority",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-16T21:10:54Z"
     }
   ]
 }
