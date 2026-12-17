@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:12:17.636991Z",
+  "generated_at": "2026-12-17T19:14:44.051331Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,16 +14,99 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Watch live: House seeks to override Trump’s veto on second Epstein files bill",
-      "url": "https://thehill.com/homenews/house/6287035-watch-live-house-epstein-files-transparency-act-2-trump-veto-override-vote/",
+      "title": "Live updates: Senate joins House in override of Trump’s Epstein bill veto; Lutnick clashes with Senate panel",
+      "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T13:55:15Z",
-      "source_count": 3,
+      "published_at": "2026-12-17T19:05:54Z",
+      "source_count": 4,
       "other_sources": [
         {
           "source": "THE GUARDIAN",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
         },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "source": "NPR",
+      "published_at": "2026-12-17T19:04:18Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/"
+        },
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
+      "url": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T18:19:16Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/senate/6288068-watch-live-senate-vote-donald-trump-veto-jeffrey-epstein-files-bill/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Here's what's next for Trump after the House overrides his Epstein veto",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T17:48:48Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/house/6287646-house-overrides-trump-veto-epstein-files-bill/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Lutnick expects indictment of key figure in Nvidia scandal, faces fiery Senate criticism - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T17:19:16Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "These are the 5 House Republicans who backed Trump’s veto of the Epstein bill",
+      "url": "https://thehill.com/homenews/house/6288144-trump-epstein-bill-veto-override-5-republicans-opposed/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T17:02:22Z",
+      "source_count": 2,
+      "other_sources": [
         {
           "source": "BBC NEWS",
           "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
@@ -33,10 +116,25 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Republicans knock ‘terrible’ Trump Epstein bill veto",
-      "url": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/",
+      "title": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T16:32:31Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Read: Trump Epstein Files Transparency Act II veto statement",
+      "url": "https://thehill.com/homenews/administration/6287043-read-donald-trump-veto-epstein-files-transparency-act-2/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T13:36:44Z",
+      "published_at": "2026-12-17T13:24:21Z",
       "source_count": 2,
       "other_sources": [
         {
@@ -46,205 +144,152 @@
       ],
       "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump vetoes Epstein files bill at the last minute",
-      "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T14:08:00Z",
-      "source_count": 4,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-epstein-records-release-congress-14fa6bd167f3d963478b39b570112299?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Watch live: Lutnick faces Senate grilling over US chip exports",
-      "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T13:57:38Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-      "source": "NPR",
-      "published_at": "2026-12-17T10:00:00Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Trump vetoes Epstein files bill at the last minute",
-      "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T14:08:00Z"
-    },
-    {
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-17T14:05:07Z"
-    },
-    {
-      "title": "Live updates: GOP set to override Trump veto on Epstein bill; Lutnick faces Senate Banking buzzsaw",
+      "title": "Live updates: Senate joins House in override of Trump’s Epstein bill veto; Lutnick clashes with Senate panel",
       "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T14:01:02Z"
+      "published_at": "2026-12-17T19:05:54Z"
     },
     {
-      "title": "Watch live: Lutnick faces Senate grilling over US chip exports",
-      "url": "https://thehill.com/homenews/senate/6287036-watch-live-howard-lutnick-senate-banking-committee-nvidia-megaspeed-us-export-controls-chip-scandal/",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "source": "NPR",
+      "published_at": "2026-12-17T19:04:18Z"
+    },
+    {
+      "title": "Senate overrides Trump veto of Epstein bill, making it law",
+      "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T13:57:38Z"
+      "published_at": "2026-12-17T19:02:22Z"
     },
     {
-      "title": "Watch live: House seeks to override Trump’s veto on second Epstein files bill",
-      "url": "https://thehill.com/homenews/house/6287035-watch-live-house-epstein-files-transparency-act-2-trump-veto-override-vote/",
+      "title": "Jeffries sends warning after Epstein vote: ‘Big lesson’ for Trump and his veto threats",
+      "url": "https://thehill.com/homenews/house/6288599-jeffries-warns-trump-veto-threats/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T13:55:15Z"
+      "published_at": "2026-12-17T19:01:52Z"
     },
     {
-      "title": "Trump says he will veto Epstein bill ‘again and again’ as House moves toward override vote – live",
+      "title": "Senate voting to override Trump’s veto of Epstein bill after House measure passes – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T13:54:42Z"
+      "published_at": "2026-12-17T18:52:33Z"
     },
     {
-      "title": "Republicans knock ‘terrible’ Trump Epstein bill veto",
-      "url": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/",
+      "title": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
+      "url": "https://thehill.com/opinion/lindseys-lens/6288581-attorneys-general-ai-safety-lawsuit/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T13:36:44Z"
+      "published_at": "2026-12-17T18:46:47Z"
     },
     {
-      "title": "Read: Trump Epstein Files Transparency Act II veto statement",
-      "url": "https://thehill.com/homenews/administration/6287043-read-donald-trump-veto-epstein-files-transparency-act-2/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T13:24:21Z"
-    },
-    {
-      "title": "Trump: Historic Red Cross headquarters under consideration for ‘library museum’",
-      "url": "https://thehill.com/homenews/administration/6287034-donald-trump-american-red-cross-dc-headquarters-library-museum/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T13:19:26Z"
-    },
-    {
-      "title": "Why has the US neglected its elite Native American border security unit?",
-      "url": "https://thehill.com/opinion/immigration/6285896-shadow-wolves-improvement-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T13:00:00Z"
-    },
-    {
-      "title": "House to vote Thursday on Trump Epstein bill veto override",
-      "url": "https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T12:55:53Z"
-    },
-    {
-      "title": "Cotton calls on House to override Trump veto of Epstein bill",
-      "url": "https://thehill.com/homenews/senate/6286979-tom-cotton-donald-trump-epstein-veto-override/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T12:45:52Z"
-    },
-    {
-      "title": "Trump’s policy on chips has put short-term gain ahead of national security",
-      "url": "https://thehill.com/opinion/technology/6285679-trump-lutnick-ai-race-failure/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T12:30:00Z"
-    },
-    {
-      "title": "EXCLUSIVE: US Senate panel to seek testimony from Nvidia board chair, directors, aide says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T12:24:57Z"
-    },
-    {
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-      "source": "NPR",
-      "published_at": "2026-12-17T12:13:24Z"
-    },
-    {
-      "title": "The genius gap: how Donald Trump rewrites who counts as brilliant | Luba Kassova",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/genius-donald-trump-analysis-words-racist-sexism-women",
+      "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T12:00:38Z"
+      "published_at": "2026-12-17T18:46:28Z"
     },
     {
-      "title": "‘Takes two to tango’ — Trump keeps blaming Ukraine for getting invaded",
-      "url": "https://thehill.com/opinion/national-security/6285219-putin-invitation-g20-summit-florida/",
+      "title": "Trump proposes ‘Epstein Victims Bill of Rights’ after vetoing latest bill on files",
+      "url": "https://thehill.com/homenews/administration/6288541-trump-epstein-victims-bill-of-rights-files-veto-override/",
       "source": "THE HILL",
-      "published_at": "2026-12-17T12:00:00Z"
+      "published_at": "2026-12-17T18:42:00Z"
     },
     {
-      "title": "Lukashenko tells US: ask Putin if you want Ukraine to export grain via Belarus - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGk4dW9RemZBTjdqc2tKdDdHNUdhVjhnYXZCckdVUFNnR2JPdHJTYXlNbE9DM1E2RDh2TXg4ejJqZVVQT3o4V2ctSlZYV09ESWd5QWdjem9tWWVPZVFZUUQxcDlHUWhJMjYtMVNlRUh1eDZHN0hLQ19ZOFlRZm9GalJOS2E3N2NCa0x6MzZDUU52akNValVyNmVSM2ZuZEVteGgxblV3dEgtZ1FsNWJBNHZMSjVuR3RxMEF1bkppNms?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T11:53:09Z"
+      "title": "House adds voting day week of Christmas as GOP scrambles to pass bills",
+      "url": "https://thehill.com/homenews/house/6288545-house-scheduled-monday-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T18:39:29Z"
     },
     {
-      "title": "US Senate confirms three more Trump judges as Republican control nears end - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2RFeG9pSHR2M0xQYjlMdV9qYVduQTFES2dHcmpNMTlmR3pVeHM3ZFp3TGV6QVlPZTFvWXlVR09ENU9KeXU1Q1EzcFVtUHdueWcwdHh0M05JSXNHbnhDZVVRNktBZ0xOX1Nhb0ZjT1RyRXdXa2UzV0g3WlBSakxSZ1BoSTEyMjB4S3oxNUx4OXNZeVZkU2dYTXkzcnk1dlotSG4yeHpwU2o4dVRYSTQ5YlVxMDViMDNybnlzOUNlZw?oc=5",
+      "title": "Zelensky ready to step down if Russia agrees to end Ukraine war",
+      "url": "https://thehill.com/opinion/robbys-radar/6288548-putin-refuses-peace-dance/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T18:36:49Z"
+    },
+    {
+      "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T18:36:14Z"
+    },
+    {
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T18:26:09Z"
+    },
+    {
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "source": "NPR",
+      "published_at": "2026-12-17T18:25:13Z"
+    },
+    {
+      "title": "Epstein files showdown: Trump’s attempt to block release overruled – The Latest",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-17T18:22:22Z"
+    },
+    {
+      "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
+      "url": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T18:19:16Z"
+    },
+    {
+      "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-17T18:17:44Z"
+    },
+    {
+      "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T11:45:19Z"
+      "published_at": "2026-12-17T18:11:21Z"
+    },
+    {
+      "title": "EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFN3cE85bXc4dXFxdVFZeFF0bmxFbTdOTEJrNHZUZHJSQjJROFpKWERuazMwVnhCRVNHcDZ3ODNVTzJnUG5LdlRsWXVqaE5waGVsOTduUjlTdHc4M0pZWXphQzJqRHFWek5SWnNDc3hKSUdMQ2lXV3hCd05mbklueU5UQmRnQzlZcUFIV1d3VmxyY0dObWtMWWVtSzFjQVFxNmNZVmF6aFZXWUlPUWRGNkEyVnJTYkFEZDRYRWNZbndzdXJsZlk4bmxXOTg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T18:10:07Z"
+    },
+    {
+      "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-17T18:08:09Z"
+    },
+    {
+      "title": "Epstein files showdown: Trump’s attempt to block release overruled – The Latest",
+      "url": "https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-17T18:04:49Z"
+    },
+    {
+      "title": "Why can’t Congress manage to pass its annual military spending bill – and what happens next?",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/ndaa-military-spending-congress-iran-war",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-17T18:02:49Z"
+    },
+    {
+      "title": "Trump to meet Israel’s new prime minister next week in Florida",
+      "url": "https://thehill.com/policy/international/6288367-trump-eisenkot-meeting-mar-a-lago/",
+      "source": "THE HILL",
+      "published_at": "2026-12-17T17:57:30Z"
     },
     {
       "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T11:24:39Z"
+      "published_at": "2026-12-17T17:51:37Z"
     },
     {
-      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T11:00:40Z"
-    },
-    {
-      "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T11:00:39Z"
-    },
-    {
-      "title": "Meet the man trying to fight Trump’s corruption – Stateside with Kai and Carter",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/16/meet-the-man-trying-to-fight-trumps-corruption-stateside-with-kai-and-carter",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-17T11:00:39Z"
-    },
-    {
-      "title": "GOP senators raise warnings with Trump over freezing of Minnesota aid",
-      "url": "https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T11:00:00Z"
+      "title": "Here's what's next for Trump after the House overrides his Epstein veto",
+      "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T17:48:48Z"
     }
   ]
 }
