@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T02:04:31.317874Z",
+  "generated_at": "2026-12-18T08:01:46.946260Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,61 +14,53 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-18T00:37:46Z",
-      "source_count": 4,
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-18T05:44:39Z",
+      "source_count": 6,
       "other_sources": [
         {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto"
+        },
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5"
         },
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/"
         }
       ],
       "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Explainer: Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:24:24Z",
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-18T02:51:37Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6287070-republican-criticism-donald-trump-veto-epstein-files-bill/"
+          "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/"
         }
       ],
       "priority_score": 9,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
+      "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:19:38Z",
-      "source_count": 4,
+      "published_at": "2026-12-18T01:09:45Z",
+      "source_count": 2,
       "other_sources": [
         {
-          "source": "THE HILL",
-          "url": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/"
-        },
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now"
         }
       ],
       "priority_score": 9,
@@ -84,6 +76,25 @@
         {
           "source": "PBS NEWSHOUR",
           "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+      "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-17T21:41:01Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/"
+        },
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video"
         }
       ],
       "priority_score": 9,
@@ -107,21 +118,6 @@
         {
           "source": "REUTERS VIA GOOGLE NEWS",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjl5S2ZKVThKckV0VzVfQ1pVc21hR2FhODdxRTRSY0liU3VZNWxRZm9LbDZEc0JWZjNkSWhUTF9NclRaZGhid052YlpHSldCelZqeVlmelozd3lDZkZ0MmllRVNHOGZpZDU2Z1NkN3NUb2dwQlUwdjRNY1RFNVFWRVNkR0tEZDU3bTM0SGk5dXlyN3F2?oc=5"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "In stunning rebuke to Trump, Epstein bill becomes law after Senate overrides veto",
-      "url": "https://thehill.com/homenews/senate/6288031-trump-epstein-files-bill-override/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T19:02:22Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video"
         }
       ],
       "priority_score": 9,
@@ -167,31 +163,103 @@
       "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-18T00:59:16Z"
+      "published_at": "2026-12-18T06:40:37Z"
+    },
+    {
+      "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T06:37:54Z"
+    },
+    {
+      "title": "A day of Republican defiance exposes the limits of Trump's power - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T06:16:37Z"
+    },
+    {
+      "title": "Luigi Mangione set to be sentenced on federal charges in killing of UnitedHealthcare CEO",
+      "url": "https://apnews.com/article/mangione-thompson-unitedhealthcare-ceo-killing-ee1e853f43af4cd3f3f21c3b84447299?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-18T06:01:06Z"
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-18T05:44:39Z"
+    },
+    {
+      "title": "Chinese battery company CATL sues US over military designation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T05:09:55Z"
+    },
+    {
+      "title": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+      "url": "https://apnews.com/article/trump-epstein-veto-embarrassment-nvidia-7648c0393a30265e0c6651bf985632c0?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-18T05:07:23Z"
+    },
+    {
+      "title": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+      "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-18T05:05:05Z"
+    },
+    {
+      "title": "G20, US-Israel relations and the insurrection clause: your questions answered – podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/18/g20-us-israel-relations-and-the-insurrection-clause-your-questions-answered-podcast",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-18T05:00:02Z"
+    },
+    {
+      "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+      "url": "https://apnews.com/article/saudi-arabia-houthi-yemen-iran-hormuz-december-17-2026-fe52ff71767eec4d6bbf1ddc672993aa?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-18T04:59:37Z"
+    },
+    {
+      "title": "After Congress defied Trump, what happens now with the Epstein files?",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-18T04:21:17Z"
+    },
+    {
+      "title": "US military says strike killed three in Caribbean - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T03:26:48Z"
+    },
+    {
+      "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T02:57:22Z"
+    },
+    {
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-18T02:51:37Z"
+    },
+    {
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-18T02:38:57Z"
+    },
+    {
+      "title": "Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T01:09:45Z"
     },
     {
       "title": "Hemp businesses to pay the price for federal ban",
       "url": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/",
       "source": "THE HILL",
       "published_at": "2026-12-18T00:46:14Z"
-    },
-    {
-      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-      "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-18T00:44:03Z"
-    },
-    {
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-18T00:42:48Z"
-    },
-    {
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-18T00:37:46Z"
     },
     {
       "title": "Texas Republican calls for firing of Pentagon’s No. 3 official",
@@ -206,34 +274,16 @@
       "published_at": "2026-12-18T00:10:34Z"
     },
     {
-      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-18T00:03:30Z"
-    },
-    {
       "title": "State Department takes systems offline over potential data breach: Report",
       "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
       "source": "THE HILL",
       "published_at": "2026-12-18T00:01:21Z"
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-17T23:57:19Z"
-    },
-    {
       "title": "Congress pushes back against Trump, overriding his Epstein files veto",
       "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-17T23:55:41Z"
-    },
-    {
-      "title": "A day of Republican defiance exposes the limits of Trump's power - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:52:12Z"
     },
     {
       "title": "Epstein survivor on Trump's veto and the fight to make files public",
@@ -252,60 +302,6 @@
       "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-17T23:40:52Z"
-    },
-    {
-      "title": "US says Trump quote on Taiwan attributed to him by China is inaccurate - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:38:24Z"
-    },
-    {
-      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:36:09Z"
-    },
-    {
-      "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-17T23:30:33Z"
-    },
-    {
-      "title": "Explainer: Congress overrode Trump’s veto of Epstein transparency bill. Now what? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGdqclZzcWZWejBhMjNzdU84U3dnQWxyMC1FSHp1Ym1TTnYwVDc2eWtrUFcwN2lBLXQ2eldMaFJMTDNFWU1BdTI0OUhwZElKeFp0UWpVcWRQaEUxZER6V0p0c1ZVV2pqRmJpaDdSWDlHbFFHNGhYaWI4Z21mM2ZWZmtUUUtZOFdzbU4xVFQtWmJIdGNwY1AxSjFGTGVEOTN3eERVamVZTGo2eEMzRVpNQWo5MnVnR3Nh?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:24:24Z"
-    },
-    {
-      "title": "US House votes to approve Chinese car ban, sends to Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:23:27Z"
-    },
-    {
-      "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
-      "url": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T23:20:04Z"
-    },
-    {
-      "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-17T23:19:38Z"
-    },
-    {
-      "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
-      "url": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-17T23:10:32Z"
-    },
-    {
-      "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
-      "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-17T22:58:07Z"
     }
   ]
 }
