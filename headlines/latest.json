@@ -1,19 +1,63 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:43:22.552321Z",
+  "generated_at": "2026-12-19T21:59:19.851345Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
+    "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "BBC NEWS: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
+    {
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+      "url": "https://apnews.com/article/transgender-affirming-care-ohio-dewine-15dacf30564599fa7816653d9aace18c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T21:36:25Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+      "source": "NPR",
+      "published_at": "2026-12-19T12:37:24Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+      "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T21:06:04Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
       "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
@@ -24,6 +68,21 @@
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/national-guard-trump-governors-troops-dc-democrats-30c7a325fb87aa19f5a645d10d3b366e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T16:55:54Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
         }
       ],
       "priority_score": 5,
@@ -47,10 +106,82 @@
   ],
   "headlines": [
     {
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+      "url": "https://apnews.com/article/transgender-affirming-care-ohio-dewine-15dacf30564599fa7816653d9aace18c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T21:36:25Z"
+    },
+    {
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T21:35:03Z"
+    },
+    {
+      "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+      "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T21:06:04Z"
+    },
+    {
+      "title": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T21:05:51Z"
+    },
+    {
+      "title": "Thune calls Heritage Foundation president ‘ill-informed,’ ‘irrelevant’ after criticism",
+      "url": "https://thehill.com/homenews/senate/6292790-thune-heritage-foundation-roberts-criticism-irrelevant/",
+      "source": "THE HILL",
+      "published_at": "2026-12-19T20:53:32Z"
+    },
+    {
+      "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as ‘mistake’",
+      "url": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
+      "source": "THE HILL",
+      "published_at": "2026-12-19T20:37:33Z"
+    },
+    {
+      "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T20:21:06Z"
+    },
+    {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T19:26:20Z"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-19T19:12:38Z"
+    },
+    {
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T19:12:24Z"
+    },
+    {
+      "title": "Trump’s economically foolish immigration policies are hurting America",
+      "url": "https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/",
+      "source": "THE HILL",
+      "published_at": "2026-12-19T19:00:00Z"
+    },
+    {
       "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
       "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
       "source": "THE HILL",
       "published_at": "2026-12-19T18:27:04Z"
+    },
+    {
+      "title": "Ohio Supreme Court upholds ban on gender-transition drugs for minors - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T17:47:52Z"
     },
     {
       "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
@@ -77,10 +208,22 @@
       "published_at": "2026-12-19T17:00:00Z"
     },
     {
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-19T16:55:54Z"
+    },
+    {
       "title": "Scott asks Trump departments to preserve records related to Nvidia, Megaspeed",
       "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/",
       "source": "THE HILL",
       "published_at": "2026-12-19T16:41:35Z"
+    },
+    {
+      "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T16:38:36Z"
     },
     {
       "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
@@ -105,90 +248,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-19T15:58:27Z"
-    },
-    {
-      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-19T15:55:16Z"
-    },
-    {
-      "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T15:53:20Z"
-    },
-    {
-      "title": "Shaheen condemns State Department’s over $6 billion weapons sale to Israel",
-      "url": "https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/",
-      "source": "THE HILL",
-      "published_at": "2026-12-19T15:45:56Z"
-    },
-    {
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T15:26:28Z"
-    },
-    {
-      "title": "Vance tests 2028 message with young conservatives after Republican midterm losses - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T15:24:58Z"
-    },
-    {
-      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T14:12:24Z"
-    },
-    {
-      "title": "Live updates: Senate works past planned adjournment with Protect College Sports Act, FISA pending",
-      "url": "https://thehill.com/homenews/senate/6292455-live-senate-voting-bills-trump-tpusa/",
-      "source": "THE HILL",
-      "published_at": "2026-12-19T14:00:00Z"
-    },
-    {
-      "title": "Vance is taking center stage at the Turning Point conference as he considers a run for president",
-      "url": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-19T13:52:23Z"
-    },
-    {
-      "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T13:33:45Z"
-    },
-    {
-      "title": "Scallops are in. Sharks are out. Why Trump can’t stop talking about the water",
-      "url": "https://apnews.com/article/trump-oceans-sharks-scallops-windmills-fish-seafood-8eb380d280ee36b05b5cae2c8a012f12?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-19T13:24:43Z"
-    },
-    {
-      "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3ZwUENHMXE3U1pOM1k5RDdtaW1RZ3dPNUsyeFd5bXdtQlVrQ0VJS25GaW5wQlNRMTh2WjZKN2dBUFhzSGtRYTRJSVBLSDJ1YUtxZUR3NEx4eUMzWS1WNjljb1RiMFR4eXRBa0s1N05QdDRPUXRhdVBDb2k3dGc3VGhZWGhUTXYwX1VEdXNaR3haT1AxUjhQTUZQY3Z4TTNLNlo4SGtaWEFKd0lEdExuUDFxSGlQdHVUSGQ0M0ItU19wYlBWRkE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T13:14:37Z"
-    },
-    {
-      "title": "Trump's DC National Guard mission is poised to rely on fewer Republican-run states for troops",
-      "url": "https://apnews.com/article/national-guard-trump-governors-troops-dc-democrats-30c7a325fb87aa19f5a645d10d3b366e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-19T13:12:27Z"
-    },
-    {
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T13:12:12Z"
-    },
-    {
-      "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
-      "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-19T13:00:36Z"
     }
   ]
 }
