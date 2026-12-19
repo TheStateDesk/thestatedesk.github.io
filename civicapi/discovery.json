@@ -1,6 +1,6 @@
 {
   "attemptedRaces": 505,
-  "checkedAt": "2026-12-19T14:34:29.209086Z",
+  "checkedAt": "2026-12-19T18:46:22.272003Z",
   "discovery": {
     "found": 505,
     "lookups": 1,
@@ -163,39 +163,13 @@
       "payloadType": "dict",
       "positiveCandidateTotals": true,
       "providerTimestamp": "2026-11-24T17:44:09.892Z",
-      "responseMs": 104
+      "responseMs": 318
     },
     "MI-SENATE": {
-      "candidateRows": 13,
-      "connected": true,
-      "fields": [
-        "election_name",
-        "election_type",
-        "election_scope",
-        "election_date",
-        "country",
-        "province",
-        "district",
-        "municipality",
-        "polls_open",
-        "polls_close",
-        "is_disputed",
-        "has_map",
-        "registered_voters",
-        "percent_reporting",
-        "test_data",
-        "last_updated",
-        "called_at",
-        "round",
-        "maps",
-        "candidates",
-        "region_results"
-      ],
-      "identityMatches": true,
-      "payloadType": "dict",
-      "positiveCandidateTotals": true,
-      "providerTimestamp": "2026-11-24T17:44:41.141Z",
-      "responseMs": 121
+      "connected": false,
+      "detail": "The read operation timed out",
+      "failure": "TimeoutError",
+      "responseMs": 15012
     },
     "networkReachable": true,
     "statusEndpoint": {
@@ -204,7 +178,7 @@
         "status"
       ],
       "payloadType": "dict",
-      "responseMs": 102
+      "responseMs": 27
     }
   },
   "publishedRaces": 499,
