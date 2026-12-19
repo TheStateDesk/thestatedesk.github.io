@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T23:32:22.944021Z",
+  "generated_at": "2026-12-19T02:32:37.561349Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,22 +14,48 @@
   "source_warnings": [],
   "priority": [
     {
+      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-19T02:02:48Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
       "published_at": "2026-12-18T16:43:38Z",
-      "source_count": 3,
+      "source_count": 2,
       "other_sources": [
         {
           "source": "NPR",
           "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
-        },
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5"
         }
       ],
       "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump threatens to pull troops from South Korea unless Seoul pays more - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T23:14:52Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
@@ -80,10 +106,76 @@
   ],
   "headlines": [
     {
+      "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-19T02:02:48Z"
+    },
+    {
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-19T01:17:07Z"
+    },
+    {
+      "title": "‘Skinny NDAA’ gains traction, but key senators demand vote on full $1.15T defense bill",
+      "url": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
+      "source": "THE HILL",
+      "published_at": "2026-12-19T00:46:49Z"
+    },
+    {
+      "title": "DOJ lawyer who defended Trump policies wins Senate confirmation for judgeship - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSXFickZUTWJoek8yT0RXVVJWZHZ4aFRYMnkwemhYU29KOHZNRWxCMjR6V19UZ21FemNLWVhMQjh0U1JPX19URlgyZEZjZHVlSXRYaVQ4Rm80cGZja1FMT0FPLTlJd1FycXNLWUNoOGxmMlFOX3pLdWJBOExNLTlLZTd6YXAwbVpLX3lGOWhYaDYwTVdyN0VlNjJkSmw5d09KOFREc1loQUF0WGhYbVBJR3c4U1V4U2VoNjlpUTliRzBZQUI4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-19T00:26:54Z"
+    },
+    {
+      "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+      "url": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-18T23:42:52Z"
+    },
+    {
+      "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+      "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-18T23:35:14Z"
+    },
+    {
+      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T23:27:40Z"
+    },
+    {
+      "title": "Oklahoma attorney general sues Blanche over Epstein files’ release",
+      "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+      "source": "THE HILL",
+      "published_at": "2026-12-18T23:23:13Z"
+    },
+    {
+      "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T23:15:03Z"
+    },
+    {
+      "title": "Trump threatens to pull troops from South Korea unless Seoul pays more - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T23:14:52Z"
+    },
+    {
       "title": "The Nvidia scandal is coming for the Trump administration",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
       "source": "NPR",
       "published_at": "2026-12-18T23:07:39Z"
+    },
+    {
+      "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T22:59:17Z"
     },
     {
       "title": "Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters",
@@ -96,12 +188,6 @@
       "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-18T22:43:46Z"
-    },
-    {
-      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-18T22:38:29Z"
     },
     {
       "title": "US Justice Department watchdog to probe whether it can police its lawyers - Reuters",
@@ -134,6 +220,12 @@
       "published_at": "2026-12-18T22:12:04Z"
     },
     {
+      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-18T22:05:35Z"
+    },
+    {
       "title": "Trump economic adviser: Lutnick ‘spoke truthfully for himself’",
       "url": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
       "source": "THE HILL",
@@ -152,76 +244,10 @@
       "published_at": "2026-12-18T21:31:11Z"
     },
     {
-      "title": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+      "title": "US biofuels industry scores major win as Senate passes farm bill with year-round E15 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFhvYnR5SFBtR2VjQkItSTVQd3VWbW02UlE3dEVEd0dJZ3U4MjkxekFrQUQ2akxwWXNqbnIxSm53Z2JGSlZwQmtFeVF5MGlEdm5UZGRLZG5tZ0g4U2stTmFmOFh5NTFXU04yVElIel9fMDNBOVRNQ1Vhd1lsWUxmN0xDbk8yY0pMSjFyT3RVVEVVYnRvdWFSYlRERnlUTHBPQ3NaczdhWlZfeC1hQW9fMlZlTFUxVmdGcmxUaFpQSEVyS0RTd0htVw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-18T21:18:18Z"
-    },
-    {
-      "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
-      "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-18T21:17:51Z"
-    },
-    {
-      "title": "Live updates: Senate aims to move flurry of legislation, nominations",
-      "url": "https://thehill.com/homenews/administration/6289766-live-trump-epstein-veto-senate-votes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T21:03:09Z"
-    },
-    {
-      "title": "GOP senator says he has votes to defeat Trump nominee who criticized McConnell over Jan. 6",
-      "url": "https://thehill.com/homenews/senate/6291716-tillis-gathers-votes-defeat-morris/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T21:02:54Z"
-    },
-    {
-      "title": "Court blocks Trump administration plan to house migrants at Guantánamo",
-      "url": "https://thehill.com/regulation/court-battles/6291710-trump-administration-detention-block/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T20:49:54Z"
-    },
-    {
-      "title": "Latest US military boat strike kills 3 in Caribbean",
-      "url": "https://thehill.com/policy/defense/6291697-us-military-caribbean-strike/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T20:45:06Z"
-    },
-    {
-      "title": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
-      "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T19:57:49Z"
-    },
-    {
-      "title": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm9yMHdBOGtieUgyQlZNNUNidDR0RVZ1Q2lBdHdOeXRWQ244WnJNWXk1VXF0dHFBakRzSjk3LUFWc3EwNnphaWk3aTFMWWc2QTg1UXYxd2UxZmFXMWhIdkpEQlVhcUxIdmVYYlRGcTlBTFZVQUtBcl9NT28zSHJ5T1dNQXJtMC1fcnNuT21mTTdCUkstZjB5Rkx1QmpwNnZEcnlpTm1GM1lZdkRxRmt0NnlUODNXWm9mb25Z?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-18T19:57:21Z"
-    },
-    {
-      "title": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-18T19:49:38Z"
-    },
-    {
-      "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-      "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-18T19:23:08Z"
-    },
-    {
-      "title": "Los Angeles container port set to break volume record after US-China trade truce - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZDhDNXN0bThNd0huYURmRXZJNS1BeXIxMUxoZHR5cFZuMWFLWjdkZlJYTFRPM2tNbWotcDRnbjBFVTJacGJhSy1XTklVYlR5ajdpVUg1eXZFYnlCSFVxNzVPQ1lUTnhlMTJ6VjlPSEpWQ1VzYk1QRnhnbDJoZ3ZxNURXSm1WaTNWRVhHRVVjWkpXdDdwMUdpVS1MQlZZdkRSSlNsV2VGNThrRmVSR1ZlOElsOTFLZlZjZ1dzVjI5d1RxX2IwaUZzeUN2Z1VYWk40eng1NQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-18T19:11:30Z"
-    },
-    {
-      "title": "Trump administration loosens truck pollution rules",
-      "url": "https://thehill.com/policy/energy-environment/6291023-trump-epa-truck-pollution-rules/",
-      "source": "THE HILL",
-      "published_at": "2026-12-18T19:09:54Z"
+      "published_at": "2026-12-18T21:24:06Z"
     }
   ]
 }
