@@ -1,19 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T11:58:16.892481Z",
+  "generated_at": "2026-12-20T17:09:51.941970Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "BBC NEWS",
+    "PBS NEWSHOUR",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "PBS NEWSHOUR: no recent politics items"
+    "BBC NEWS: no recent politics items"
   ],
   "priority": [
+    {
+      "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
+      "url": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T16:41:46Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/fisa-surveillance-extension-senate-approval-1f4e0091cf103a67c1c2ab66eb9794d5?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+      "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T16:24:49Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-20T16:10:12Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T15:54:12Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
@@ -28,171 +88,152 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T05:09:23Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
+      "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T17:02:06Z"
+    },
+    {
       "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T11:18:06Z"
+      "published_at": "2026-12-20T16:56:44Z"
     },
     {
-      "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJwaUJjNmpmQVVfU3FweXlYcFlyS25RLUEzYkZ3Ml9NTUZxUDBhOGxRZ2tIYlBBQ05JMTZhWTFzTkJiZDVwQ3RYTFMydVZXelBlVU9zYkp6UXJ5VktTLV9HT29uUWYxUVJfdUtvMGdKVF9jMUdkWFVnZUJDN2NQLTBGMXFidUlDZ0hEaWZjbTZ0Y21JRzRYay0ybkxaVU5hSkhzS1psOF9LQXM4RDNqczBhZkU4M1hjcWljRQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T11:10:49Z"
+      "title": "U.S. spy powers set for temporary extension as Congress gives final approval",
+      "url": "https://www.pbs.org/newshour/politics/u-s-spy-powers-set-for-temporary-extension-as-congress-gives-final-approval",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T16:41:46Z"
     },
     {
-      "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T11:08:21Z"
+      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+      "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T16:24:49Z"
     },
     {
-      "title": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
-      "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+      "title": "Johnson says Trump family financials ‘hasn’t been my lane’",
+      "url": "https://thehill.com/homenews/house/6293322-johnson-dodges-trump-corruption-claims/",
       "source": "THE HILL",
-      "published_at": "2026-12-20T11:00:00Z"
+      "published_at": "2026-12-20T16:10:37Z"
     },
     {
-      "title": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
-      "url": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T11:00:00Z"
-    },
-    {
-      "title": "US vice-president JD Vance challenges heckler during Turning Point speech – video",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/20/us-vice-president-jd-vance-challenges-heckler-during-turning-point-speech-video",
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-20T10:27:04Z"
+      "published_at": "2026-12-20T16:10:12Z"
     },
     {
-      "title": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+      "title": "Two killed in vehicle explosion near Iran's capital - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T10:17:48Z"
+      "published_at": "2026-12-20T16:08:03Z"
     },
     {
-      "title": "4 million Americans have no vote in Congress. Who represents them?",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "title": "'A red line': Israel's new leader Eisenkot condemns violent protests - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1OWMyLXgyV2ZmWGhhYWtzd1Y4SVhaeU10WmZZUE5RcUpJZXNVQWkzdHVpM0hwOHJ4WU16TUttYl9vQnZCeFJERmU2Q3JZa1JoR1BzdEx3ckhUY091RXlBODlhX2l4cXc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T16:07:30Z"
+    },
+    {
+      "title": "Defense bill fails to advance despite a six-decade streak of passage in Congress",
+      "url": "https://www.pbs.org/newshour/politics/defense-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T16:04:28Z"
+    },
+    {
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-20T15:54:12Z"
+    },
+    {
+      "title": "Pakistan says four nationals killed in Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T15:47:30Z"
+    },
+    {
+      "title": "Schiff says Cipollone was 'in the loop' in Ukraine pressure scheme - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6dUZLZFRQU2N3SGs4MktSMTZ5SE80R2Zrc19FV3FiLVhrNkVHSFk4NEpQVncxdXpIeDZOejhYTm5jR2lIaHdyTUhOc1ZpLXBydG5USjVXcXlhbkw5?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T15:42:13Z"
+    },
+    {
+      "title": "Live updates: Lame-duck winds down after early Senate votes",
+      "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-20T15:39:05Z"
+    },
+    {
+      "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-20T15:33:41Z"
+    },
+    {
+      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T15:28:57Z"
+    },
+    {
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
       "source": "NPR",
-      "published_at": "2026-12-20T10:00:00Z"
+      "published_at": "2026-12-20T15:23:20Z"
     },
     {
-      "title": "China records first shipment of gallium to the US since 2023 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWVJeHZ2MmZFc21UZmpoQXd3WlpYdFlfZ2ZyNWIxNlVrQmF2aVQzb2VOZmdPTTM3RURGb2RBUUd2UWdTSWYtV1F2RkcxbXA2TmR3VHJHVG1RbzRIZklnVloxLWlheXphWkpMQnhFLThweVlkT2lDRjJmejVabVR1cXNMX0p3d2diYnFkY0FsRWpTSnpRT1JoM05VZ2RlVzNwNTVwZWtUVTRQdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T09:25:43Z"
-    },
-    {
-      "title": "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T09:17:17Z"
-    },
-    {
-      "title": "Iran's parliament approves Hamid Bovard as oil minister - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T08:41:44Z"
-    },
-    {
-      "title": "Senate sinks $1.15 trillion defense bill",
-      "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+      "title": "Trump submits report on election fraud",
+      "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
       "source": "THE HILL",
-      "published_at": "2026-12-20T08:38:03Z"
+      "published_at": "2026-12-20T14:56:31Z"
     },
     {
-      "title": "Senate passes bipartisan health care package",
-      "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T08:19:38Z"
-    },
-    {
-      "title": "Senate passes short-term FISA renewal measures",
-      "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T08:15:19Z"
-    },
-    {
-      "title": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
+      "title": "US Senate fails to vote on Trump's EEOC pick - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxkNXg0UlZfMzEycWNiUUZsVXFybmR4THRTVjhReWR5bTR6TlBreTliX2JDWHMyQnJya0J2Tzl2R3Fqeno1aGdlMjd6bmFnMHdEMmRKN094YkJ2RFRwQnI5dTVqLVptNlgxemVZSHZnYVhKT1VRc2FidGU0TGlrR2MzWHpONmZRRG1JNTNwTk9faDlu?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T08:01:14Z"
+      "published_at": "2026-12-20T14:54:14Z"
     },
     {
-      "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T07:23:34Z"
-    },
-    {
-      "title": "US Senate sends college sports overhaul to Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T06:55:04Z"
-    },
-    {
-      "title": "Senate passes landmark college sports bill, sending it to Trump",
-      "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+      "title": "Senate passes resolution banning sexual relationships between senators, staff",
+      "url": "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/",
       "source": "THE HILL",
-      "published_at": "2026-12-20T06:48:14Z"
+      "published_at": "2026-12-20T14:40:03Z"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "source": "NPR",
-      "published_at": "2026-12-20T06:27:11Z"
-    },
-    {
-      "title": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "title": "PODCAST: Israel protests, JD Vance heckled and tequila waste - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUNocXdiNzVxdElOSnEwVlQ3cXpUWXJuWmxNYS1Fc2JWZC1rMV8tWVBRSW5hVjVNbGFubENSMzVLSlRBODcwdFJaeFN0aXlwbzUzbEdKWGpVeldNa05BaGM2Tnl1bmtNaXNxY0djZTNFU2Q2Q2lfUFlSTmZTaWxDT09HMzhmMnFnZEtCSE9STTB5TXRIVkE?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T05:09:23Z"
+      "published_at": "2026-12-20T14:34:48Z"
     },
     {
-      "title": "Senate confirms final Trump district court judge of 119th Congress",
-      "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T03:54:27Z"
-    },
-    {
-      "title": "Melania Trump fires back at Massie over Epstein files insinuation",
-      "url": "https://thehill.com/homenews/administration/6292931-melania-trump-massie-epstein-files/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T00:34:13Z"
-    },
-    {
-      "title": "Sunday shows preview: Congress blows past holiday exit date; Veto override rattles Trump",
-      "url": "https://thehill.com/homenews/sunday-talk-shows/6292911-sunday-shows-trump-epstein-congress-votes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T00:12:45Z"
-    },
-    {
-      "title": "Fidelity Global Government Bond Climate Aware UCITS - Inc ETF (FFGG.DE) | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtUHFHNlZGSmxtOFkzVXFhaDdwUjE2QnQxUEtQdWxCeGdBRTFmWGZueThWNV9oQnEzeXRTams0TVZuQlpxMnlMOW9OeDlFU2ZPQmpST3QzSDhmczZrbGQxRkxjdEVGZWFYU3JfSQ?oc=5",
+      "title": "US Senate bans sexual relations between members and staff - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-19T23:27:21Z"
+      "published_at": "2026-12-20T14:25:16Z"
+    },
+    {
+      "title": "House Judiciary weighing Trump impeachment after Mueller - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TTFdVeUtTbUFPUWtkRnB0czFrZFp3YlNBNE1aNmtzclpGRS1KSFZwbEZweF9JWVAxLUQtNFJRVnVsMzk2eHpvZm9WMGdSTktia0dzVUwzYWVyekVh?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T14:25:16Z"
+    },
+    {
+      "title": "Trump ruffles feathers before UK visit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JSHRYcmVncTg0MGhtNmtRM1oxSWZ3M21uSDV4eVlOUUVaT3dkbU4yLTIwUFJ5cUY2ZW9vdXp5dlFpVHd5amJtWTRNX0p3RlEwQTZsNndUVmJXZXZp?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T14:25:16Z"
+    },
+    {
+      "title": "Israel protests, JD Vance heckled and tequila waste - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQi02dlBkbGEtY1BjNElsZTZxSnp0WDZhS0p4U0x5MUlDaGpyc2JBVjJKQlhET3E0amJESzF2VUdQNXg4Rl9la2dBSDQwRE5STXZ3R3Q3R2VMYm16VkxrWHQxcWZrVVpJc0pNdVV2b3V1VHRnSkRlZV95Q3gyV1FCWnBpYXgwdXEwQ3J3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T14:24:00Z"
     }
   ]
 }
