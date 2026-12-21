@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:20:07.800221Z",
+  "generated_at": "2026-12-21T06:09:29.536483Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,18 +14,18 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T18:43:18Z",
+      "published_at": "2026-12-21T01:55:30Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
         }
       ],
-      "priority_score": 8,
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
@@ -74,21 +74,6 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-      "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-20T16:24:49Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
       "title": "Defense bill fails to advance despite a 6-decade streak of passage in Congress",
       "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
@@ -121,6 +106,120 @@
   ],
   "headlines": [
     {
+      "title": "Medicare will soon count the nursing home falls that end in the hospital, reported or not",
+      "url": "https://thehill.com/opinion/healthcare/6293926-cms-to-update-nursing-home-falls/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T05:30:00Z"
+    },
+    {
+      "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T04:37:43Z"
+    },
+    {
+      "title": "Trump calls lame-duck period one of history’s ‘most productive Legislative Sessions’",
+      "url": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T03:57:05Z"
+    },
+    {
+      "title": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T03:25:13Z"
+    },
+    {
+      "title": "Election mail to be handled 'on time' -USPS chief - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqekE1bGVwQTRuQllRaU56MmZOc3FFVTF1NGZyV1ZXQmJoTmdCQzJrczVfM19mcm9ha3NYVy15TjVaNmNneUlIN0Zibi1LY0hIZzlNWGNycEhlM1g1?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T03:20:21Z"
+    },
+    {
+      "title": "'It's over': Schumer says McConnell told GOP to accept results - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Pd2FNeXVjSVhEQU5nbWo1OXU5ZU1RNXJqLVR0UkhxRnVRYmgyVF9ZODE0N1daRmE1NUhEYmdSZTh3QlVyd2NQQzA3V09fMy1jejQtc0t1dERpZ0Z5?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T03:20:21Z"
+    },
+    {
+      "title": "'Takes courage' to speak up as Meghan did -White House - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QSGJuSTN6bk9ZekQtZzI4enRzVWdjVzJ6akJIZ1puUGRGWFlmXzZvcWExSTNnOVZQczFqVzdHWGpWTG9PTVd5cV92Sk1henZoa3BRQkJ6S1FWU0dv?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T03:20:21Z"
+    },
+    {
+      "title": "GOP rep on potential US operations in Cuba: ‘I’ll leave that to Marco Rubio’",
+      "url": "https://thehill.com/homenews/house/6293911-mike-haridopolos-cuba-marco-rubio/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T02:42:21Z"
+    },
+    {
+      "title": "US Senate rejects Trump's FTC pick as departing Republicans join Democrats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T02:32:29Z"
+    },
+    {
+      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T02:19:54Z"
+    },
+    {
+      "title": "US Senate bans sexual relations between members and staff - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:57:25Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:55:30Z"
+    },
+    {
+      "title": "China holds lending benchmarks in December for 19th successive month - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:52:49Z"
+    },
+    {
+      "title": "RFK Jr. has no plan to run for US president in 2028, signals support for Vance, WSJ says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzN3MWF3WVZaVmY3TFhBVzM2UmRXM29Uak01czhJSnpSdFZoajJvajk1UEg1MlpPS3ZoeUZrX0JQRUFyWWtSa0l5NkN1cjN4b01hdkx2Z00zUGgxUnEwUEN6UDAxWC1vWVNQV2RyV3VKMmh4eXdhSUZpNUlPYWxsQ1QxbXRZWFdaTEhzNzBXNFFPTldYNVRPRUtLYWNSZWVSQ1M4N1M5X3lXNkw5M2hwaUcya0N5cjQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:17:37Z"
+    },
+    {
+      "title": "Democrats make last-ditch plea to convict Trump in Senate trial - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Cd3NEZTh0Mlp0OEhmMEtJcllOT0J1SWxtSG5JeWxfUldWTlFlaFZPUXhGYjJWdDJDcVpJREJpMDdrekt6YUUtMV9aZmJMMm1KNUN2MmIzUHRfbnRM?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:01:27Z"
+    },
+    {
+      "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T01:00:31Z"
+    },
+    {
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T00:19:42Z"
+    },
+    {
+      "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T00:16:26Z"
+    },
+    {
+      "title": "US Senate sends college sports overhaul to Trump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-20T23:26:51Z"
+    },
+    {
       "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
       "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
       "source": "THE HILL",
@@ -139,12 +238,6 @@
       "published_at": "2026-12-20T22:51:03Z"
     },
     {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T22:33:00Z"
-    },
-    {
       "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
       "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
       "source": "NPR",
@@ -155,114 +248,6 @@
       "url": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
       "source": "THE HILL",
       "published_at": "2026-12-20T22:00:00Z"
-    },
-    {
-      "title": "Air traffic controllers demand end to shutdown 'today!' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ob2FoN0NYWXBQakpwd0padWxRNXE1WmRFUWNNcENKMExFT2ZXc3lTOC1kMVFmdkhqN0pZU1pPZ09FUklkNjU5OTlFOTRLS1MtaVdaRzFOa082YTdr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T21:52:50Z"
-    },
-    {
-      "title": "Senate confirms Trump’s pick as surgeon general after nearly two-year vacancy",
-      "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T21:35:59Z"
-    },
-    {
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-20T21:03:37Z"
-    },
-    {
-      "title": "These 7 senators voted to sink Trump nominee who attacked McConnell",
-      "url": "https://thehill.com/homenews/senate/6293650-seven-senators-sink-trump-nominee-who-attacked-mcconnell/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T20:44:53Z"
-    },
-    {
-      "title": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T20:31:45Z"
-    },
-    {
-      "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJwaUJjNmpmQVVfU3FweXlYcFlyS25RLUEzYkZ3Ml9NTUZxUDBhOGxRZ2tIYlBBQ05JMTZhWTFzTkJiZDVwQ3RYTFMydVZXelBlVU9zYkp6UXJ5VktTLV9HT29uUWYxUVJfdUtvMGdKVF9jMUdkWFVnZUJDN2NQLTBGMXFidUlDZ0hEaWZjbTZ0Y21JRzRYay0ybkxaVU5hSkhzS1psOF9LQXM4RDNqczBhZkU4M1hjcWljRQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T20:29:51Z"
-    },
-    {
-      "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-20T20:29:16Z"
-    },
-    {
-      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T20:11:10Z"
-    },
-    {
-      "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
-      "url": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T20:10:18Z"
-    },
-    {
-      "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights",
-      "url": "https://www.pbs.org/newshour/politics/senate-declines-to-vote-on-trump-nominee-who-stirred-controversy-over-pregnancy-rights",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-20T20:00:22Z"
-    },
-    {
-      "title": "Some young US conservatives want a harder line on immigration - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lRDZlS2J2ZENmQjEwczNZVDJ5Um9jdXFEMzZoZHNSaHJ2UmFhZm14VmlvWmt0NUE3WWdtS1JDcHliaUpfbGwxRlE4NDV3MVJSRWhjNDlsV2JiaHQzUXdjTjZjRDVSYWM?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T19:57:04Z"
-    },
-    {
-      "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T19:55:10Z"
-    },
-    {
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-20T19:53:31Z"
-    },
-    {
-      "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-20T19:52:11Z"
-    },
-    {
-      "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T19:05:22Z"
-    },
-    {
-      "title": "Scott says he’s unsure Lutnick gave ‘the whole truth’ in Senate Banking testimony",
-      "url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
-      "source": "THE HILL",
-      "published_at": "2026-12-20T19:01:07Z"
-    },
-    {
-      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T18:43:18Z"
-    },
-    {
-      "title": "Nvidia to help develop research centre with Israel's Sheba medical center - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-20T18:34:09Z"
     }
   ]
 }
