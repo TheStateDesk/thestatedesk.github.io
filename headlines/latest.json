@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:02:46.480231Z",
+  "generated_at": "2026-12-21T22:55:57.134131Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -8,36 +8,43 @@
     "THE GUARDIAN",
     "PBS NEWSHOUR",
     "BBC NEWS",
-    "AP VIA FLIPBOARD (UNOFFICIAL)",
-    "REUTERS VIA GOOGLE NEWS"
+    "AP VIA FLIPBOARD (UNOFFICIAL)"
   ],
   "source_warnings": [],
   "priority": [
     {
-      "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T15:47:38Z",
-      "source_count": 2,
+      "title": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate",
+      "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T19:02:27Z",
+      "source_count": 4,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/campaign/6294307-klobuchar-appoints-morrison-senate/"
+          "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/"
+        },
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/senate-klobuchar-morrison-4b46baf00e89d047188cf4fd82796270?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "US Senate bans sexual relationships between senators and staffers",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T15:44:12Z",
+      "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+      "url": "https://apnews.com/article/israel-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-21T17:25:10Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5"
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump"
         }
       ],
       "priority_score": 5,
@@ -57,182 +64,152 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T13:57:40Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/6294208-hochul-endorses-ocasio-cortez-senate/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T12:57:22Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
-      "url": "https://www.pbs.org/newshour/politics/john-mcentee-used-to-carry-trumps-bags-can-he-ride-a-social-media-wave-into-a-campaign-of-his-own",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T15:59:03Z"
-    },
-    {
-      "title": "Who is John McEntee, former Trump aide generating 2028 buzz?",
-      "url": "https://thehill.com/homenews/campaign/6294226-john-mcentee-tpusa-2028-white-house/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T15:54:30Z"
-    },
-    {
-      "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T15:47:38Z"
-    },
-    {
-      "title": "US Senate bans sexual relationships between senators and staffers",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/senate-sexual-relationship-ban",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T15:44:12Z"
-    },
-    {
-      "title": "AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T15:42:49Z"
-    },
-    {
-      "title": "Trump: Democrats gave Iran ‘hope certificate’ by blocking NDAA",
-      "url": "https://thehill.com/homenews/administration/6294746-trump-criticizes-senate-ndaa-failure/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T15:34:21Z"
-    },
-    {
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-21T15:23:05Z"
+      "published_at": "2026-12-21T22:52:24Z"
     },
     {
-      "title": "Trump adviser Alex Bruesewitz joins White House",
-      "url": "https://thehill.com/homenews/administration/6294623-alex-bruesewitz-trump-white-house/",
+      "title": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
+      "url": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/",
       "source": "THE HILL",
-      "published_at": "2026-12-21T15:15:39Z"
+      "published_at": "2026-12-21T22:45:14Z"
     },
     {
-      "title": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T15:07:17Z"
-    },
-    {
-      "title": "Zelensky says incoming EU aid will fully fund Ukraine’s 2026 defense budget",
-      "url": "https://thehill.com/policy/international/6294505-eu-funds-ukraine-military-budget/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T14:59:49Z"
-    },
-    {
-      "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T14:53:47Z"
-    },
-    {
-      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-      "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T14:46:14Z"
-    },
-    {
-      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T14:45:43Z"
-    },
-    {
-      "title": "Democrats can seek major shifts after midterm wins",
-      "url": "https://thehill.com/opinion/campaign/6293101-democrats-midterm-victories-ai-regulation/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T14:30:00Z"
-    },
-    {
-      "title": "Israel's Eisenkot heads to Florida to rebuild U.S. support at high-stakes meeting with Trump",
-      "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T14:27:40Z"
-    },
-    {
-      "title": "Klobuchar picks Morrison for her Senate seat",
-      "url": "https://thehill.com/homenews/campaign/6294307-klobuchar-appoints-morrison-senate/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T14:20:12Z"
-    },
-    {
-      "title": "California’s supreme court must play by the rules on Newsom’s clemencies",
-      "url": "https://thehill.com/opinion/judiciary/6289910-newsom-universal-commutation-legal-battle/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T14:00:00Z"
-    },
-    {
-      "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T13:57:40Z"
+      "published_at": "2026-12-21T22:42:38Z"
     },
     {
-      "title": "Hochul endorses Ocasio-Cortez Senate bid",
-      "url": "https://thehill.com/homenews/6294208-hochul-endorses-ocasio-cortez-senate/",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "source": "NPR",
+      "published_at": "2026-12-21T22:29:58Z"
+    },
+    {
+      "title": "Trump Accounts reach $13B in deposits after Elon Musk SpaceX gift, says Bessent",
+      "url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
       "source": "THE HILL",
-      "published_at": "2026-12-21T13:55:52Z"
+      "published_at": "2026-12-21T22:25:50Z"
     },
     {
-      "title": "Malaysia PM says coalition government 'solid', can see out full term - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T13:48:56Z"
-    },
-    {
-      "title": "Top Democrat insists Trump needs approval ahead of any Cuba operation",
-      "url": "https://thehill.com/homenews/senate/6294168-democrat-jack-reed-donald-trump-cuba-operation-pushback/",
+      "title": "Andrews keeps some Graham staffers on her Senate payroll",
+      "url": "https://thehill.com/homenews/senate/6295708-annie-andrews-graham-senate-staff/",
       "source": "THE HILL",
-      "published_at": "2026-12-21T13:40:38Z"
+      "published_at": "2026-12-21T22:14:14Z"
     },
     {
-      "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-21T13:30:13Z"
-    },
-    {
-      "title": "Incoming House Republican challenges Massie to boxing match over Melania Trump remarks",
-      "url": "https://thehill.com/homenews/house/6294089-anthony-constantino-thomas-massie-melania-trump-epstein-files/",
+      "title": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+      "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
       "source": "THE HILL",
-      "published_at": "2026-12-21T13:28:39Z"
+      "published_at": "2026-12-21T21:59:48Z"
     },
     {
-      "title": "Massie jabs Trump over veto override",
-      "url": "https://thehill.com/homenews/house/6294055-thomas-massie-donald-trump-jeffrey-epstein-files-veto-override/",
+      "title": "Two political journalists on what the next year could hold for President Trump",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump",
+      "source": "NPR",
+      "published_at": "2026-12-21T21:57:12Z"
+    },
+    {
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T21:56:24Z"
+    },
+    {
+      "title": "Federal judge blocks Trump administration changes to family planning grants",
+      "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
       "source": "THE HILL",
-      "published_at": "2026-12-21T12:58:00Z"
+      "published_at": "2026-12-21T21:55:22Z"
+    },
+    {
+      "title": "House passes chip export bills, sending to Trump’s desk",
+      "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T21:53:47Z"
+    },
+    {
+      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T21:34:35Z"
+    },
+    {
+      "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T21:27:51Z"
+    },
+    {
+      "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6B arms sale to Israel",
+      "url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T21:21:52Z"
+    },
+    {
+      "title": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
+      "url": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T21:13:03Z"
+    },
+    {
+      "title": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
+      "url": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T20:45:56Z"
+    },
+    {
+      "title": "House passes bill banning prediction market wagers on death, military operations",
+      "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T20:15:11Z"
+    },
+    {
+      "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
+      "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T20:10:34Z"
+    },
+    {
+      "title": "New MERS cases in China prompt WHO investigation",
+      "url": "https://thehill.com/policy/healthcare/6295403-middle-east-respiratory-syndrome-china-world-health-organization-case/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T19:49:59Z"
+    },
+    {
+      "title": "Spencer Pratt blames ‘old guard’ for GOP midterm losses",
+      "url": "https://thehill.com/homenews/campaign/6295235-spencer-pratt-tpusa-speech/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T19:14:51Z"
+    },
+    {
+      "title": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case",
+      "url": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T19:07:27Z"
+    },
+    {
+      "title": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate",
+      "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T19:02:27Z"
+    },
+    {
+      "title": "Trump admin proposes paying some married parents to stay home",
+      "url": "https://thehill.com/homenews/administration/6295253-vance-push-stay-at-home-pay/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T18:41:24Z"
+    },
+    {
+      "title": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
+      "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T18:21:24Z"
     }
   ]
 }
