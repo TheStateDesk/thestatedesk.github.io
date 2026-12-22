@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:55:57.134131Z",
+  "generated_at": "2026-12-22T03:47:53.637093Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -8,16 +8,47 @@
     "THE GUARDIAN",
     "PBS NEWSHOUR",
     "BBC NEWS",
-    "AP VIA FLIPBOARD (UNOFFICIAL)"
+    "AP VIA FLIPBOARD (UNOFFICIAL)",
+    "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [],
   "priority": [
+    {
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T23:33:40Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-22T03:30:59Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate",
       "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-21T19:02:27Z",
-      "source_count": 4,
+      "source_count": 3,
       "other_sources": [
         {
           "source": "THE HILL",
@@ -26,10 +57,6 @@
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/senate-klobuchar-morrison-4b46baf00e89d047188cf4fd82796270?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        },
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement"
         }
       ],
       "priority_score": 5,
@@ -49,41 +76,116 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about U.S. policy",
-      "url": "https://www.pbs.org/newshour/politics/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-u-s-policy",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T14:46:14Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/china-taiwan-trump-us-chips-ai-6208cd3c5ac556eafe80899f51643451?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
+      "title": "Trump shares photo of White House ballroom column construction",
+      "url": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T03:33:36Z"
+    },
+    {
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-22T03:30:59Z"
+    },
+    {
+      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T03:24:47Z"
+    },
+    {
+      "title": "Trump administration moves to sell Red Cross headquarters to president’s library foundation: Report",
+      "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T02:48:35Z"
+    },
+    {
+      "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T02:42:32Z"
+    },
+    {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-21T22:52:24Z"
+      "published_at": "2026-12-22T01:35:15Z"
+    },
+    {
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T00:59:17Z"
+    },
+    {
+      "title": "Fiji set to vote on new government on February 3 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T00:57:00Z"
+    },
+    {
+      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T00:42:20Z"
+    },
+    {
+      "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T00:30:12Z"
+    },
+    {
+      "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T00:15:15Z"
+    },
+    {
+      "title": "GOP worried Trump will keep Hegseth in place with Dem Senate",
+      "url": "https://thehill.com/homenews/6296076-gop-worried-trump-keeps-hegseth/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T00:13:22Z"
+    },
+    {
+      "title": "Houston mayor pushes back as DOJ sues city over immigration enforcement",
+      "url": "https://www.pbs.org/newshour/show/houston-mayor-pushes-back-as-doj-sues-city-over-immigration-enforcement",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T23:40:00Z"
+    },
+    {
+      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-21T23:33:40Z"
+    },
+    {
+      "title": "Mike Johnson reflects on legacy as House Speaker and GOP's midterm losses",
+      "url": "https://www.pbs.org/newshour/show/mike-johnson-reflects-on-legacy-as-house-speaker-and-gops-midterm-losses",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T23:30:46Z"
+    },
+    {
+      "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-21T23:05:28Z"
+    },
+    {
+      "title": "Boebert resigns immediately from Congress",
+      "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-12-21T22:52:04Z"
     },
     {
       "title": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
       "url": "https://thehill.com/policy/energy-environment/6295849-trump-burgum-interior-park-service-fish-and-wildlife-osmre/",
       "source": "THE HILL",
       "published_at": "2026-12-21T22:45:14Z"
-    },
-    {
-      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T22:42:38Z"
     },
     {
       "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
@@ -116,100 +218,10 @@
       "published_at": "2026-12-21T21:57:12Z"
     },
     {
-      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T21:56:24Z"
-    },
-    {
-      "title": "Federal judge blocks Trump administration changes to family planning grants",
-      "url": "https://thehill.com/policy/healthcare/6295732-judge-blocks-trump-title-x-restrictions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T21:55:22Z"
-    },
-    {
-      "title": "House passes chip export bills, sending to Trump’s desk",
-      "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T21:53:47Z"
-    },
-    {
-      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T21:34:35Z"
-    },
-    {
-      "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T21:27:51Z"
-    },
-    {
-      "title": "Slotkin accuses Trump of sidestepping congressional oversight on $6B arms sale to Israel",
-      "url": "https://thehill.com/policy/defense/6295679-slotkin-opposes-trump-arms-sales/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T21:21:52Z"
-    },
-    {
-      "title": "White House says proposed health insurance rule could cut small-business premiums by 16 percent",
-      "url": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T21:13:03Z"
-    },
-    {
-      "title": "Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba",
-      "url": "https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T20:45:56Z"
-    },
-    {
-      "title": "House passes bill banning prediction market wagers on death, military operations",
-      "url": "https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T20:15:11Z"
-    },
-    {
-      "title": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-      "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T20:10:34Z"
-    },
-    {
-      "title": "New MERS cases in China prompt WHO investigation",
-      "url": "https://thehill.com/policy/healthcare/6295403-middle-east-respiratory-syndrome-china-world-health-organization-case/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T19:49:59Z"
-    },
-    {
-      "title": "Spencer Pratt blames ‘old guard’ for GOP midterm losses",
-      "url": "https://thehill.com/homenews/campaign/6295235-spencer-pratt-tpusa-speech/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T19:14:51Z"
-    },
-    {
-      "title": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case",
-      "url": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T19:07:27Z"
-    },
-    {
-      "title": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate",
-      "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T19:02:27Z"
-    },
-    {
-      "title": "Trump admin proposes paying some married parents to stay home",
-      "url": "https://thehill.com/homenews/administration/6295253-vance-push-stay-at-home-pay/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T18:41:24Z"
-    },
-    {
-      "title": "5 things to know about Kelly Morrison, Klobuchar’s pick for Senate",
-      "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/",
-      "source": "THE HILL",
-      "published_at": "2026-12-21T18:21:24Z"
+      "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-21T21:57:01Z"
     }
   ]
 }
