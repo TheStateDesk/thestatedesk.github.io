@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:20:04.483800Z",
+  "generated_at": "2026-12-22T18:12:12.556787Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,45 +14,88 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-      "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-21T23:33:40Z",
-      "source_count": 2,
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-22T18:10:32Z",
+      "source_count": 4,
       "other_sources": [
         {
           "source": "THE HILL",
-          "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-      "url": "https://apnews.com/article/us-latin-america-china-rubio-visa-revocations-d07918131159a310632bc87cfeb375f2?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T10:30:06Z",
-      "source_count": 2,
-      "other_sources": [
+          "url": "https://thehill.com/homenews/administration/6297563-trump-defends-red-cross-sale/"
+        },
         {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests"
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T10:24:22Z",
-      "source_count": 2,
+      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T17:57:57Z",
+      "source_count": 4,
       "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6296838-gsa-white-house-meeting-scheduled/"
+        },
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump, Eisenkot to discuss Gaza, Iran",
+      "url": "https://thehill.com/homenews/6297562-trump-eisenkot-to-discuss-gaza-iran/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:36:29Z",
+      "source_count": 4,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
+        },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks"
+        },
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+      "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-22T16:38:06Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5"
+        },
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -72,167 +115,152 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Minnesota Gov.-elect Klobuchar names Rep. Kelly Morrison to replace her in the Senate",
-      "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-21T19:02:27Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/senate/6295199-kelly-morrison-senate-appointment/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-      "url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-22T11:00:02Z"
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-22T18:10:32Z"
     },
     {
-      "title": "Has JD Vance blown his chance to be president? - Stateside with Kai and Carter",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/22/has-jd-vance-blown-his-chance-to-be-president-stateside-with-kai-and-carter",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-22T11:00:02Z"
-    },
-    {
-      "title": "The Memo: High stakes on both sides as Trump, Eisenkot meet",
-      "url": "https://thehill.com/homenews/administration/6296041-trump-eisenkot-mar-a-lago/",
+      "title": "Trump task force says tools already in place to protect against AI threats",
+      "url": "https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/",
       "source": "THE HILL",
-      "published_at": "2026-12-22T11:00:00Z"
+      "published_at": "2026-12-22T18:06:17Z"
     },
     {
-      "title": "Ex-Trump body man John McEntee stirs 2028 trouble for Vance, Rubio",
-      "url": "https://thehill.com/homenews/campaign/6295768-formertrumpaidejohnmcenteeatfest/",
+      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T17:57:57Z"
+    },
+    {
+      "title": "Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet",
+      "url": "https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/",
       "source": "THE HILL",
-      "published_at": "2026-12-22T11:00:00Z"
+      "published_at": "2026-12-22T17:55:40Z"
     },
     {
-      "title": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-      "url": "https://apnews.com/article/us-latin-america-china-rubio-visa-revocations-d07918131159a310632bc87cfeb375f2?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T10:30:06Z"
+      "title": "Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate",
+      "url": "https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:47:44Z"
+    },
+    {
+      "title": "Trump defends Red Cross building deal amid fierce backlash",
+      "url": "https://thehill.com/homenews/administration/6297563-trump-defends-red-cross-sale/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:36:56Z"
+    },
+    {
+      "title": "Trump, Eisenkot to discuss Gaza, Iran",
+      "url": "https://thehill.com/homenews/6297562-trump-eisenkot-to-discuss-gaza-iran/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:36:29Z"
+    },
+    {
+      "title": "Trump announces sale of Red Cross HQ in Washington to his library foundation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T17:29:05Z"
+    },
+    {
+      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-22T17:18:34Z"
+    },
+    {
+      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T17:11:27Z"
+    },
+    {
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-22T17:09:34Z"
+    },
+    {
+      "title": "GOP’s McCaul predicts military actions against Cuba ‘in the near future’",
+      "url": "https://thehill.com/homenews/house/6297417-mccaul-predicts-cuba-military-action/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:05:13Z"
+    },
+    {
+      "title": "Trump administration launches tool for changing last name after marriage",
+      "url": "https://thehill.com/homenews/administration/6295214-trump-administration-name-changing-tool-married-gsa-ssa/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:03:29Z"
+    },
+    {
+      "title": "What the next Congress needs to know about Nvidia’s chip sales",
+      "url": "https://thehill.com/opinion/national-security/6296203-ai-chip-export-control-reform/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T17:00:00Z"
     },
     {
       "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T10:24:22Z"
+      "published_at": "2026-12-22T16:53:23Z"
     },
     {
-      "title": "This factory tried to bring back ‘Made in America.’ Trump’s immigration crackdown hurt it",
-      "url": "https://apnews.com/article/immigration-economy-trump-ice-29bace5474754f1480123d5f1ca589a3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T10:00:08Z"
-    },
-    {
-      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-      "source": "NPR",
-      "published_at": "2026-12-22T10:00:00Z"
-    },
-    {
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "title": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T09:57:19Z"
+      "published_at": "2026-12-22T16:51:12Z"
     },
     {
-      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T09:52:46Z"
-    },
-    {
-      "title": "Raskin accuses Trump of again violating Constitution by hosting G20 at Doral resort",
-      "url": "https://thehill.com/homenews/house/6295822-raskin-accuses-trump-g20-scam/",
+      "title": "Growing bloc of House Republicans urges Congress to return to pass NDAA",
+      "url": "https://thehill.com/policy/defense/6297228-house-republicans-congress-recess-ndaa/",
       "source": "THE HILL",
-      "published_at": "2026-12-22T09:45:00Z"
+      "published_at": "2026-12-22T16:42:16Z"
     },
     {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T09:24:52Z"
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+      "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-22T16:38:06Z"
     },
     {
-      "title": "ASML to continue expansion plans despite new US bill on China sales - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T09:14:56Z"
+      "title": "Congress actually did something during the lame-duck session",
+      "url": "https://thehill.com/opinion/congress-blog/6296115-congress-actually-did-something/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T16:30:00Z"
     },
     {
-      "title": "Amid Senegal debt drama, firebrand Sonko reprises role of government critic - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWXBTMkl2WFBlcmwxenRfWGhqRVBsU2diZ1FmbGJ2WTY2bG5tbFFVUHNWQklnZ29DV2VyLXRtMXRRbUswYzFiLXRkay1BT3NLejhVV3NDUUxqNDBMdDQxRG1JNnlRaTFRcXdXWko5di1IZnNPTTNOQ1g4eDN6VzlTdk5VMFc0YjZmZ2ZEMmstX0JJcHBpdHZuOXhIMWVIdG96WW1LSnpSbVZIOU9xOHB4QjZmbUNJT0dYQm9pSw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T09:02:18Z"
+      "title": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T16:29:28Z"
     },
     {
-      "title": "Greenland wants prosperity payoff from US and Danish military buildup - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXBha2xIcWc0NFV3eHF5ZXpHd2JqbUpOV3B3OEdwU3NuS19SdmNJQS1hVk8xQ2FIWmI4M1NORFN0MVpIV2l4Q2hBTHBGaWxOWVNjWHJ2S3ZHZ2NLU1kwQmx3REV2Z00xUVdGSEZsT3hYbW1lU1NaektRYjdKTENMZDRiYzM1YVMyTHFSUHA2UWVta01hMWhldnlyNXJyT1JmbGd6N2lpTDN3OGpQdXc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T08:35:53Z"
+      "title": "Trump and Israel's Eisenkot will meet to discuss Iran, Gaza and Syria in first face-to-face talks",
+      "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-22T16:24:44Z"
     },
     {
-      "title": "Italy's opposition agrees common platform to challenge Meloni in 2027 election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T08:17:01Z"
+      "title": "Trump says ‘nobody is coming in’ from Mexico. In fact, immigration courts on the border are overwhelmed",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/us-immigration-courts-federal-prosecutions",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-22T16:22:12Z"
     },
     {
-      "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-      "url": "https://apnews.com/article/eisenkot-trump-gaza-florida-december-22-2026-f4588a3c3f08d6a562619f0c82bbe310?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T07:57:55Z"
+      "title": "Sheinbaum warns Trump on Cuba: ‘Interventions never lead to anything good’",
+      "url": "https://thehill.com/policy/international/6297062-claudia-sheinbaum-mexico-us-cuba-internvention-trump-administration/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T16:19:45Z"
     },
     {
-      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-      "source": "NPR",
-      "published_at": "2026-12-22T07:19:02Z"
-    },
-    {
-      "title": "COMMENTARY: Critical minerals are still China's trump card with Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTS1ENWRpWm1fUHlfQkZNaHV5UHZZWkxEdnJHY1pieTJOZko4dWRkQVJFVVNZZTlYX0wwSUpVRk1ZSlV4b3lIWHV3TTY1aFMyUkxaQl9vSEVkRkRGZFZqSkl1X3l2WUl1T2tfZUJNb2JhSFRNR21xNXhZZlY5TFo2dHlFaE5aemE1WlhRQkxDclNTXzhPNVExS0JRNk9VWmVwclU1OXc5NTVtbjRTX2hQOGNzN1lyQmlVQy05ckt3VUlhMlE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T07:01:53Z"
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-22T06:54:51Z"
-    },
-    {
-      "title": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-      "url": "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T06:51:51Z"
-    },
-    {
-      "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T06:00:44Z"
-    },
-    {
-      "title": "Red Cross says it will meet with White House following report its headquarters will be sold",
-      "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-22T05:43:30Z"
-    },
-    {
-      "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-22T05:35:48Z"
+      "title": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
+      "url": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
+      "source": "THE HILL",
+      "published_at": "2026-12-22T16:17:21Z"
     }
   ]
 }
