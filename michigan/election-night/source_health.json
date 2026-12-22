@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T07:56:29.179575+00:00",
+  "checkedAt": "2026-12-22T20:01:09.538335+00:00",
   "purpose": "Public connectivity only; no automatic county return ingestion",
   "localCounties": {
     "status": "ready",
@@ -45,15 +45,15 @@
     "statewide_replay": {
       "label": "Open America · 2024 API replay",
       "url": "https://openamerica.io/elections/results.json?year=2024&office=Senate",
-      "status": "reachable",
-      "note": "Historical API contract responds; 2026 Michigan coverage unconfirmed · browser CORS allowed",
+      "status": "unavailable",
+      "note": "Network connection/timeout: The read operation timed out",
       "role": "replay"
     },
     "statewide_current": {
       "label": "Open America · 2026 Senate API contract",
       "url": "https://openamerica.io/elections/results.json?year=2026&office=Senate",
-      "status": "reachable",
-      "note": "2026 API contract responds; this is not evidence of Michigan vote reporting · browser CORS allowed",
+      "status": "unavailable",
+      "note": "Network connection/timeout: The read operation timed out",
       "role": "current"
     }
   }
