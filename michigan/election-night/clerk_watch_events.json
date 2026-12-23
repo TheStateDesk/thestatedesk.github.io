@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:51:13.653053+00:00",
+  "updatedAt": "2026-12-23T07:17:20.313100+00:00",
   "events": [
-    {
-      "at": "2026-11-11T20:12:50.893844+00:00",
-      "county": "Oceana",
-      "kind": "new_result_links",
-      "newLinks": [
-        {
-          "title": "Unofficial Statement of Votes Cast \u2013 November 3, 2026",
-          "url": "https://oceana.mi.us/wp-content/uploads/2026/11/Unofficial-Statement-of-Votes-Cast-November-3-2026-13.pdf"
-        }
-      ],
-      "sourceUrl": "https://oceana.mi.us/",
-      "notice": "Source change is not an election return"
-    },
-    {
-      "at": "2026-11-11T20:12:50.893844+00:00",
-      "county": "Schoolcraft",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://www.schoolcraftcounty.net/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-12T08:22:51.538958+00:00",
       "county": "Livingston",
@@ -1297,6 +1276,22 @@
       "kind": "page_modified",
       "newLinks": [],
       "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-23T07:17:20.313100+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-23T07:17:20.313100+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
       "notice": "Source change is not an election return"
     }
   ]
