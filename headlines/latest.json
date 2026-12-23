@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:49:44.225693Z",
+  "generated_at": "2026-12-23T22:48:16.975458Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,15 +14,83 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Trump eyes Red Cross building for White House complex: What to know",
-      "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:59:52Z",
+      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-23T22:34:28Z",
+      "source_count": 4,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5"
+        },
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T22:24:08Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T20:58:03Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T19:36:15Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/mlb-lockout-8be4ccb9c1f3d5640628f6dce1890853?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+      "url": "https://www.pbs.org/newshour/politics/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T18:42:37Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -31,148 +99,148 @@
   ],
   "headlines": [
     {
-      "title": "‘2027 can’t come soon enough’: Senate Democrats are eager to take on Trump’s agenda in new Congress – live",
+      "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
       "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-23T17:18:47Z"
+      "published_at": "2026-12-23T22:34:28Z"
     },
     {
-      "title": "Trumps pose for official White House Christmas portrait",
-      "url": "https://thehill.com/blogs/in-the-know/6299662-trump-melania-christmas-portrait/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T17:03:36Z"
-    },
-    {
-      "title": "Republican Party ‘no longer the party of Donald Trump’: Stephen A. Smith",
-      "url": "https://thehill.com/homenews/administration/6299640-smith-calls-gop-mess/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T16:59:43Z"
-    },
-    {
-      "title": "Navarro: Tariffs will be Trump’s ‘greatest legacy’",
-      "url": "https://thehill.com/homenews/administration/6299597-navarro-trump-tariffs-legacy/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T16:53:24Z"
-    },
-    {
-      "title": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T16:47:05Z"
-    },
-    {
-      "title": "Vance needs to ‘really break’ from Trump for path to presidency: Grisham",
-      "url": "https://thehill.com/homenews/campaign/6299574-stephanie-grisham-jd-vance-donald-trump-2028-ambitions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T16:37:03Z"
-    },
-    {
-      "title": "Focus: Europe bets on factory know-how in AI robot race against US, China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T16:13:27Z"
-    },
-    {
-      "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVRlVEx1MUZybzJuOFdhRFR0bThKTkZCY0JOd0RoNUNkbnpGclprcWRiOTk1TnVtdzdXY3d0Z0FVU05uNVZqZnJuNHM2b1hGWHBxODZ2cVZKU01ZTW55aU1WNWV2SVJBYnQyNTBPV0kyTmVKZ2IwYl9UVnNjRnpTanFMZFBpWThVQk51R3dFT2JyRi1kaTg3aVJTMHQ2c0JJZDZtb2xhZ0wwRHpsZDdjTVBGVUJCTm8xSmFtUWM3TVpIN2pSdWxkRnIydw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T16:02:14Z"
-    },
-    {
-      "title": "Former pro-MAGA UFC star calls for Trump impeachment",
-      "url": "https://thehill.com/policy/sports-gaming/6299487-ufc-strickland-calls-trump-impeachment/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T15:54:54Z"
-    },
-    {
-      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T15:54:17Z"
-    },
-    {
-      "title": "Rand Paul highlights $2 trillion in government waste in annual ‘Festivus’ report",
-      "url": "https://thehill.com/homenews/senate/6299414-rand-rand-paul-festivus-report/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T15:48:39Z"
-    },
-    {
-      "title": "Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
-      "url": "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T15:30:00Z"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-23T15:26:37Z"
-    },
-    {
-      "title": "Our immigration system is stuck in the past. Congress should give it a reboot",
-      "url": "https://thehill.com/opinion/immigration/6297491-skilled-immigrant-pipeline-growth/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T15:00:00Z"
-    },
-    {
-      "title": "Trump eyes Red Cross building for White House complex: What to know",
-      "url": "https://thehill.com/homenews/administration/6299079-donald-trump-american-red-cross-dc-hq-sale-explainer/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:59:52Z"
-    },
-    {
-      "title": "Nonprofits sue IRS, Treasury Department over restricting immigrants’ access to tax credits",
-      "url": "https://thehill.com/regulation/court-battles/6299190-nonprofits-sue-irs-tax-credits-immigrants/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:55:29Z"
-    },
-    {
-      "title": "Trump remembers Clint Eastwood: ‘The coolest of them all’",
-      "url": "https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:51:30Z"
-    },
-    {
-      "title": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T14:36:35Z"
-    },
-    {
-      "title": "Trump wants to hide his defamatory statements behind the US government",
-      "url": "https://thehill.com/opinion/white-house/6292321-trump-carroll-supreme-court-appeal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:30:00Z"
-    },
-    {
-      "title": "Senate Republican warns Trump on Cuba: No ‘imminent threat’",
-      "url": "https://thehill.com/homenews/senate/6298981-jerry-moran-senate-gop-trump-administration-cuba-threat/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T14:16:14Z"
-    },
-    {
-      "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T14:04:06Z"
-    },
-    {
-      "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
-      "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-23T14:00:15Z"
+      "published_at": "2026-12-23T22:24:08Z"
     },
     {
-      "title": "Trump confirms communications director pick",
-      "url": "https://thehill.com/homenews/administration/6298928-donald-trump-jarrod-agen-white-house-communications-director-pick/",
+      "title": "Manfred tells Congress MLB is losing money, defends proposed salary cap",
+      "url": "https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap/",
       "source": "THE HILL",
-      "published_at": "2026-12-23T13:57:08Z"
+      "published_at": "2026-12-23T22:22:18Z"
     },
     {
-      "title": "Live updates: Trump slated to sign farm bill, signals opposition to chip export controls",
+      "title": "Why experts say Trump's plan to pay stay-at-home parents is a 'zero-sum game'",
+      "url": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T22:20:05Z"
+    },
+    {
+      "title": "Trump signs farm bill, food stamp fraud executive order",
+      "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T22:17:29Z"
+    },
+    {
+      "title": "Trump caught in chip fight",
+      "url": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T22:13:56Z"
+    },
+    {
+      "title": "US ambassador to Belgium threatens country: ‘Do not test me and President Trump’",
+      "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T22:12:29Z"
+    },
+    {
+      "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
       "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
       "source": "THE HILL",
-      "published_at": "2026-12-23T13:52:08Z"
+      "published_at": "2026-12-23T22:00:15Z"
+    },
+    {
+      "title": "Bessent announces extension of US-China trade deal",
+      "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T21:55:20Z"
+    },
+    {
+      "title": "US and China agree on 6-month extension of Busan trade pact - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T21:51:56Z"
+    },
+    {
+      "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+      "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-23T21:41:42Z"
+    },
+    {
+      "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T21:25:31Z"
+    },
+    {
+      "title": "Trump administration appeals ruling blocking strict Medicaid work rules for ‘medically frail’",
+      "url": "https://thehill.com/policy/healthcare/6300332-trump-appeals-medicaid-work-rule/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T21:22:53Z"
+    },
+    {
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T21:19:49Z"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T20:58:03Z"
+    },
+    {
+      "title": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
+      "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T20:35:48Z"
+    },
+    {
+      "title": "Watch: Trump to sign $1.4 trillion farm bill into law",
+      "url": "https://thehill.com/homenews/administration/6299872-watch-live-donald-trump-farm-bill-signing-ceremony/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T20:30:00Z"
+    },
+    {
+      "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-23T20:20:57Z"
+    },
+    {
+      "title": "Majority believes Trump vetoed Epstein bill to protect himself, others: Poll",
+      "url": "https://thehill.com/homenews/administration/6300099-trump-epstein-files-disapproval/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T20:12:32Z"
+    },
+    {
+      "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+      "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-23T20:11:59Z"
+    },
+    {
+      "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T19:46:43Z"
+    },
+    {
+      "title": "300,000 immigrants on Medicare may lose coverage Feb. 1",
+      "url": "https://thehill.com/policy/healthcare/6299221-medicare-coverage-losses-trump-immigration-crackdown/",
+      "source": "THE HILL",
+      "published_at": "2026-12-23T19:45:43Z"
+    },
+    {
+      "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-23T19:36:15Z"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-23T19:28:27Z"
     }
   ]
 }
