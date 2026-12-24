@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T03:07:46.277082Z",
+  "generated_at": "2026-12-24T10:51:08.328457Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,10 +14,52 @@
   "source_warnings": [],
   "priority": [
     {
+      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:38:11Z",
+      "source_count": 6,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T06:16:12Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
       "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T02:43:02Z",
+      "published_at": "2026-12-24T05:25:09Z",
       "source_count": 2,
       "other_sources": [
         {
@@ -29,53 +71,15 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "US-China trade truce extended by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-24T00:39:29Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5"
-        },
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "SpaceX responsible for Ukraine Starlink restrictions",
-      "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:49:15Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5"
-        },
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-23T22:24:08Z",
+      "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T05:01:39Z",
       "source_count": 2,
       "other_sources": [
         {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released"
         }
       ],
       "priority_score": 5,
@@ -129,16 +133,118 @@
   ],
   "headlines": [
     {
+      "title": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:42:20Z"
+    },
+    {
+      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:38:11Z"
+    },
+    {
+      "title": "Christmas truce takes effect in war-weary Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:31:29Z"
+    },
+    {
+      "title": "EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFRVLTBXMUk1azRtd0xJdXZMZFhZb1lIaFFwUGxkb3M1UmM5YU9XVlFiZnlwUnFPMTlMVzRBcWZMNVlFOWlKMnhYY3MwMUx6cjlWdjVsVEZadU9mQzhDSmpUbmV4SE1aSld0T0FndHZSMGNnWVB6ekJzSWJtbUp2Tm5KTzhrVTVnVnNoX0lxY3V1NHZ3OGdWb0dEOW1HSHUtWFU3cDc1cFp1ZW9fd29sS1UxZTRYZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:20:21Z"
+    },
+    {
+      "title": "Oil falls as Trump rules out immediate Iran action - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T09:08:30Z"
+    },
+    {
+      "title": "US-China trade truce gives stocks Christmas lift - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T08:57:22Z"
+    },
+    {
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "source": "NPR",
+      "published_at": "2026-12-24T06:33:05Z"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T06:16:12Z"
+    },
+    {
       "title": "US judge temporarily blocks Trump effort to deport Somali refugees - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T02:43:02Z"
+      "published_at": "2026-12-24T05:25:09Z"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-24T05:02:56Z"
+    },
+    {
+      "title": "Venezuelan man shot by US immigration agent in Texas is released from federal custody - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzIzQk1UNWc1MzRpNGZST2k3YVczR1dWRWhEVE1QVTFPZzR3WXhWVnV3ZmRuTTFJODBVZEhnNTMyM0FTNHl2aWdDTHRDek1ySDFyeUlrWHRpMUlpbkRvUmRCa1ZvLVJPWEw2eFFuNUtwYWJBWEVEYks1SUxJZlM4dDZva2ZQeTg3cHZfaU4xdzhXNG9TOUNQX09OVnVUc1ZHSWVMNjBvd0U2aGtScFNuSWk2amlMM3M2TmlDUTlMVE05SkJzU2FGX3lR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T05:01:39Z"
+    },
+    {
+      "title": "US-China trade truce extended by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-24T04:50:47Z"
+    },
+    {
+      "title": "US, China trade truce lends Christmas lift to stocks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T04:48:52Z"
+    },
+    {
+      "title": "US judge dismisses lawsuit to block Trump's presidential library in Florida - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T04:45:44Z"
+    },
+    {
+      "title": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
+      "url": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T03:59:09Z"
     },
     {
       "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T01:04:45Z"
+      "published_at": "2026-12-24T03:28:37Z"
+    },
+    {
+      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T03:08:34Z"
+    },
+    {
+      "title": "Trump calls the Fed the ‘Biggest Problem’",
+      "url": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T02:56:22Z"
+    },
+    {
+      "title": "China says US violated WTO obligations in annual compliance report - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1JCVkQtVkdYSVFXOWRadVdtTWt1b0VDNUI3YUhoeUhEU3hXSFE4NWpBME8wQVdjMmwtaW9GTnFuemdHMlZleDQwQml0R2ZLYW9Xb04taUJpeHFDN1Z3QXNuWnlzRGEycTF6a1E1WUZhUl9TVmhVUFBiNlVPcWlUVXkxem5RUHBXMk14QlJ0RmtGV1g2MDN1MUVjR2FrUTRjM0RVOU0tQW1EMENXQThhQg?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T02:23:43Z"
     },
     {
       "title": "Venezuelan man shot by ICE in Texas released from federal custody",
@@ -153,28 +259,10 @@
       "published_at": "2026-12-24T00:48:59Z"
     },
     {
-      "title": "US-China trade truce extended by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-24T00:39:29Z"
-    },
-    {
-      "title": "US, China to extend trade truce for six months despite chip tensions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T00:17:14Z"
-    },
-    {
       "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-24T00:08:37Z"
-    },
-    {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T00:00:28Z"
     },
     {
       "title": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
@@ -187,90 +275,6 @@
       "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
       "source": "NPR",
       "published_at": "2026-12-23T23:36:02Z"
-    },
-    {
-      "title": "Moskowitz says Trump ‘trying to draw’ Democrats into early impeachment to unite GOP",
-      "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T23:35:18Z"
-    },
-    {
-      "title": "Pentagon deliberates Cuba military options as signs of action multiply",
-      "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T23:21:05Z"
-    },
-    {
-      "title": "SpaceX responsible for Ukraine Starlink restrictions",
-      "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:49:15Z"
-    },
-    {
-      "title": "US and China agree to extend trade truce for another six months",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-23T22:48:12Z"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-23T22:40:26Z"
-    },
-    {
-      "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-      "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-23T22:24:08Z"
-    },
-    {
-      "title": "Manfred tells Congress MLB is losing money, defends proposed salary cap",
-      "url": "https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:22:18Z"
-    },
-    {
-      "title": "Why experts say Trump's plan to pay stay-at-home parents is a 'zero-sum game'",
-      "url": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-23T22:20:05Z"
-    },
-    {
-      "title": "Trump signs farm bill, food stamp fraud executive order",
-      "url": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:17:29Z"
-    },
-    {
-      "title": "Trump caught in chip fight",
-      "url": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:13:56Z"
-    },
-    {
-      "title": "US ambassador to Belgium threatens country: ‘Do not test me and President Trump’",
-      "url": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:12:29Z"
-    },
-    {
-      "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
-      "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T22:00:15Z"
-    },
-    {
-      "title": "Bessent announces extension of US-China trade deal",
-      "url": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
-      "source": "THE HILL",
-      "published_at": "2026-12-23T21:55:20Z"
-    },
-    {
-      "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
-      "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-23T21:41:42Z"
     }
   ]
 }
