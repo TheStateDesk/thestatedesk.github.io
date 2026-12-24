@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-24T07:28:07.391456+00:00",
+  "updatedAt": "2026-12-24T19:32:27.848720+00:00",
   "events": [
-    {
-      "at": "2026-11-13T08:02:09.764911+00:00",
-      "county": "Livingston",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-13T08:02:09.764911+00:00",
       "county": "Oceana",
@@ -1292,6 +1284,14 @@
       "kind": "page_modified",
       "newLinks": [],
       "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-24T19:32:27.848720+00:00",
+      "county": "Livingston",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://milivcounty.gov/elections/election-results/",
       "notice": "Source change is not an election return"
     }
   ]
