@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T17:38:24.652483Z",
+  "generated_at": "2026-12-24T22:43:49.457747Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,10 +14,40 @@
   "source_warnings": [],
   "priority": [
     {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T21:50:57Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-24T21:14:30Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
       "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T17:06:59Z",
+      "published_at": "2026-12-24T18:42:23Z",
       "source_count": 3,
       "other_sources": [
         {
@@ -33,12 +63,16 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-24T15:06:36Z",
-      "source_count": 2,
+      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
+      "url": "https://apnews.com/article/trump-library-lawsuit-miami-cf0760e53fa3150ac2be33a0fef4d97f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-24T17:28:30Z",
+      "source_count": 3,
       "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
+        },
         {
           "source": "THE HILL",
           "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/"
@@ -50,148 +84,148 @@
   ],
   "headlines": [
     {
-      "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
-      "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T17:28:13Z"
-    },
-    {
-      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T17:06:59Z"
+      "published_at": "2026-12-24T21:50:57Z"
     },
     {
-      "title": "America pressured Ukraine to become nonnuclear. It cannot now walk away",
-      "url": "https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/",
+      "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
+      "url": "https://apnews.com/article/trump-endangered-species-act-doge-dcdd917434f10ae120f66641317e066a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-24T21:19:14Z"
+    },
+    {
+      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
+      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-24T21:14:30Z"
+    },
+    {
+      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+      "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-24T21:12:00Z"
+    },
+    {
+      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+      "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-24T21:07:14Z"
+    },
+    {
+      "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
+      "url": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
       "source": "THE HILL",
-      "published_at": "2026-12-24T17:00:00Z"
+      "published_at": "2026-12-24T20:56:22Z"
     },
     {
-      "title": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T16:55:01Z"
+      "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
+      "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T20:26:50Z"
     },
     {
-      "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-24T16:49:27Z"
+      "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+      "url": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T20:12:06Z"
     },
     {
-      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
+      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T16:37:45Z"
+      "published_at": "2026-12-24T20:01:53Z"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T16:14:48Z"
+      "published_at": "2026-12-24T19:52:37Z"
     },
     {
-      "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T15:52:35Z"
-    },
-    {
-      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T15:31:26Z"
-    },
-    {
-      "title": "UAE official ditches stake in Trump family crypto company: Report",
-      "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T15:30:19Z"
-    },
-    {
-      "title": "Ramaswamy loaned himself $65.4 million in Ohio governor’s race",
-      "url": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T15:21:30Z"
-    },
-    {
-      "title": "Trump orders EPA to finish 4 pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
-      "url": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T15:18:37Z"
-    },
-    {
-      "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-24T15:06:36Z"
-    },
-    {
-      "title": "AI is already fueling human trafficking — Congress must act",
-      "url": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T15:00:00Z"
+      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-24T19:51:30Z"
     },
     {
       "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T14:47:14Z"
+      "published_at": "2026-12-24T19:43:40Z"
     },
     {
-      "title": "Judge dismisses challenge to planned Trump library in Miami",
-      "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T14:25:12Z"
-    },
-    {
-      "title": "US-China trade truce extended by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-24T14:25:11Z"
-    },
-    {
-      "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-24T13:49:53Z"
-    },
-    {
-      "title": "Trump is repeating America’s oldest China mistake",
-      "url": "https://thehill.com/opinion/international/6294116-trump-china-policy-failure/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T13:00:00Z"
-    },
-    {
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
+      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T12:57:32Z"
+      "published_at": "2026-12-24T19:41:31Z"
     },
     {
-      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T12:51:53Z"
+      "published_at": "2026-12-24T19:36:17Z"
+    },
+    {
+      "title": "Pentagon names director of its new Office of Religious Affairs",
+      "url": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T19:33:30Z"
+    },
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T19:10:33Z"
+    },
+    {
+      "title": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers",
+      "url": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T19:05:29Z"
+    },
+    {
+      "title": "Comer wishes Trump had focused on Cuba before Iran",
+      "url": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T18:58:44Z"
     },
     {
       "title": "Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T12:48:26Z"
+      "published_at": "2026-12-24T18:44:52Z"
     },
     {
-      "title": "Senate Democrats question ‘sudden, secretive, and unprecedented’ Red Cross headquarters deal",
-      "url": "https://thehill.com/homenews/senate/6300975-senators-question-red-cross-headquarters-deal/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T12:41:42Z"
+      "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T18:42:25Z"
     },
     {
-      "title": "Netanyahu needs to stop sabotaging US-Israel relations",
-      "url": "https://thehill.com/opinion/international/6299961-eisencot-trump-iran-strategy/",
+      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T18:42:23Z"
+    },
+    {
+      "title": "Mullin: ‘What happens in Congress doesn’t make any difference to us’",
+      "url": "https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement/",
       "source": "THE HILL",
-      "published_at": "2026-12-24T12:30:00Z"
+      "published_at": "2026-12-24T18:34:45Z"
+    },
+    {
+      "title": "Trump says he will sign export control bill despite reservations",
+      "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T18:27:49Z"
+    },
+    {
+      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-24T18:08:52Z"
     }
   ]
 }
