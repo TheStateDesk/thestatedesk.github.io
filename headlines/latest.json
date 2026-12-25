@@ -1,9 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T22:43:49.457747Z",
+  "generated_at": "2026-12-25T02:58:20.941863Z",
   "sources_checked": 8,
   "sources_reporting": [
-    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
@@ -11,18 +10,35 @@
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [],
+  "source_warnings": [
+    "NPR: no recent politics items"
+  ],
   "priority": [
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T21:50:57Z",
+      "published_at": "2026-12-25T00:41:20Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+      "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T22:56:59Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "priority_score": 5,
@@ -38,25 +54,6 @@
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T18:42:23Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
         }
       ],
       "priority_score": 5,
@@ -84,10 +81,82 @@
   ],
   "headlines": [
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures - Reuters",
+      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T02:17:43Z"
+    },
+    {
+      "title": "Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’",
+      "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T02:05:23Z"
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T21:50:57Z"
+      "published_at": "2026-12-25T00:41:20Z"
+    },
+    {
+      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+      "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T00:38:42Z"
+    },
+    {
+      "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
+      "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T00:16:06Z"
+    },
+    {
+      "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T00:12:09Z"
+    },
+    {
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T00:08:18Z"
+    },
+    {
+      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T23:44:56Z"
+    },
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T23:41:37Z"
+    },
+    {
+      "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T23:41:23Z"
+    },
+    {
+      "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+      "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T23:07:26Z"
+    },
+    {
+      "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+      "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T22:56:59Z"
+    },
+    {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-24T22:55:49Z"
     },
     {
       "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
@@ -120,6 +189,12 @@
       "published_at": "2026-12-24T20:56:22Z"
     },
     {
+      "title": "US judge blocks Trump policy that removed migrant detainees' location data - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T20:44:47Z"
+    },
+    {
       "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
       "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
       "source": "THE HILL",
@@ -148,84 +223,6 @@
       "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-24T19:51:30Z"
-    },
-    {
-      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T19:43:40Z"
-    },
-    {
-      "title": "Wall Street higher, dollar dips as Trump to sign chip crackdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T19:41:31Z"
-    },
-    {
-      "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T19:36:17Z"
-    },
-    {
-      "title": "Pentagon names director of its new Office of Religious Affairs",
-      "url": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T19:33:30Z"
-    },
-    {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T19:10:33Z"
-    },
-    {
-      "title": "Jeffries speaks with Israel’s Eisenkot following criticism of weapons transfers",
-      "url": "https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T19:05:29Z"
-    },
-    {
-      "title": "Comer wishes Trump had focused on Cuba before Iran",
-      "url": "https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T18:58:44Z"
-    },
-    {
-      "title": "Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T18:44:52Z"
-    },
-    {
-      "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T18:42:25Z"
-    },
-    {
-      "title": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T18:42:23Z"
-    },
-    {
-      "title": "Mullin: ‘What happens in Congress doesn’t make any difference to us’",
-      "url": "https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T18:34:45Z"
-    },
-    {
-      "title": "Trump says he will sign export control bill despite reservations",
-      "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T18:27:49Z"
-    },
-    {
-      "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-24T18:08:52Z"
     }
   ]
 }
