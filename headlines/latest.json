@@ -1,74 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T10:12:47.604386Z",
+  "generated_at": "2026-12-25T17:21:00.809190Z",
   "sources_checked": 8,
   "sources_reporting": [
+    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
-    "BBC NEWS",
-    "AP VIA FLIPBOARD (UNOFFICIAL)",
-    "REUTERS VIA GOOGLE NEWS"
+    "AP VIA FLIPBOARD (UNOFFICIAL)"
   ],
   "source_warnings": [
-    "NPR: no recent politics items"
+    "BBC NEWS: no recent politics items"
   ],
   "priority": [
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T09:26:50Z",
+      "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+      "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T16:10:02Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
-      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T23:41:23Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeElYSkNwbzlDa0cwZWFWbTZZcEZCVzBLVEhvY3lnbVJpd1V6RDFqeHBHVWRVNEtMWVZnUUM2Z0xrTEJQOWJFaGQyRW5CcXQ3R1dqaFdiQnZSTlJRaGQ3VFhLLWdiR2c?oc=5"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
-      "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T22:56:59Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-24T21:14:30Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -77,46 +31,100 @@
   ],
   "headlines": [
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T09:26:50Z"
+      "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
+      "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-25T17:15:14Z"
     },
     {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T08:39:43Z"
+      "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
+      "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-25T16:28:32Z"
     },
     {
-      "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T07:30:52Z"
+      "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+      "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T16:10:02Z"
     },
     {
-      "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T06:09:28Z"
+      "title": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-25T14:57:39Z"
     },
     {
-      "title": "Detained former Ugandan military chief and opposition leader released - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T05:51:47Z"
+      "title": "Virginia’s former governor struck deal to have Confederate statues displayed again: Report",
+      "url": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T14:14:25Z"
     },
     {
-      "title": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0SVVDMEF5U1RScGZ6N005SzZqbjg5TjNjTndqdjlYNURWd09CcXBGT3Q3d2hoRUdlYklpeDQ0QkM0X2hyZmV5elNLV3BVMktCUm5PNS1UbVdDOFYwZzlFRzN3MGxRU00?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T04:04:46Z"
+      "title": "Congress can shut down the persecutor lobby",
+      "url": "https://thehill.com/opinion/international/6287148-ban-foreign-persecutor-lobbyists/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T14:00:00Z"
     },
     {
-      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T03:16:35Z"
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T13:49:40Z"
+    },
+    {
+      "title": "Merry Federal Holiday!",
+      "url": "https://thehill.com/opinion/congress-blog/religious-rights/6300339-christmas-secularization-pew-study/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T13:00:00Z"
+    },
+    {
+      "title": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+      "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T12:58:02Z"
+    },
+    {
+      "title": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
+      "url": "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T12:27:23Z"
+    },
+    {
+      "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+      "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-25T12:00:54Z"
+    },
+    {
+      "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
+      "url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T11:00:00Z"
+    },
+    {
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "source": "NPR",
+      "published_at": "2026-12-25T10:56:42Z"
+    },
+    {
+      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T09:30:23Z"
+    },
+    {
+      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+      "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T08:47:57Z"
+    },
+    {
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+      "url": "https://apnews.com/article/japan-defense-budget-drones-submarine-china-us-5587205315623281aa50101d5514ec9c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T08:27:51Z"
     },
     {
       "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
@@ -137,88 +145,16 @@
       "published_at": "2026-12-25T00:38:42Z"
     },
     {
-      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T00:32:37Z"
-    },
-    {
       "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
       "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
       "source": "THE HILL",
       "published_at": "2026-12-25T00:16:06Z"
     },
     {
-      "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T00:12:09Z"
-    },
-    {
       "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
       "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
       "source": "THE HILL",
       "published_at": "2026-12-24T23:41:23Z"
-    },
-    {
-      "title": "First American Government Obligations Fd;U (FGUXX.O) | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcjlWOWw3blg0SFRCQzF6RFJLam82Z0VYaVhYWjcxZkVRNVlHdUdTelBjN21HRjh1aDI0QVBQTzBvaGVKRWFMQ3NXRlNnRTJ5c3lYNkpYTF9sR0oyRTJQYk1Lc1VrOVB4MEZYOA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T23:37:50Z"
-    },
-    {
-      "title": "Trump says he plans to read chip export bill and sign it into law - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeElYSkNwbzlDa0cwZWFWbTZZcEZCVzBLVEhvY3lnbVJpd1V6RDFqeHBHVWRVNEtMWVZnUUM2Z0xrTEJQOWJFaGQyRW5CcXQ3R1dqaFdiQnZSTlJRaGQ3VFhLLWdiR2c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T23:27:45Z"
-    },
-    {
-      "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
-      "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T23:07:26Z"
-    },
-    {
-      "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
-      "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T22:56:59Z"
-    },
-    {
-      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-24T22:55:49Z"
-    },
-    {
-      "title": "US wildlife officials were left in the dark when Trump upended an endangered species law",
-      "url": "https://apnews.com/article/trump-endangered-species-act-doge-dcdd917434f10ae120f66641317e066a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-24T21:19:14Z"
-    },
-    {
-      "title": "U.S. military will support immigration enforcement with planes and National Guard troops, AP reports",
-      "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-24T21:14:30Z"
-    },
-    {
-      "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
-      "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-24T21:12:00Z"
-    },
-    {
-      "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-      "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-24T21:07:14Z"
-    },
-    {
-      "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-      "url": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T20:56:22Z"
     }
   ]
 }
