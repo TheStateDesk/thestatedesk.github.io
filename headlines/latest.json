@@ -1,18 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T17:21:00.809190Z",
+  "generated_at": "2026-12-25T22:08:21.985952Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
-    "AP VIA FLIPBOARD (UNOFFICIAL)"
+    "AP VIA FLIPBOARD (UNOFFICIAL)",
+    "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
     "BBC NEWS: no recent politics items"
   ],
   "priority": [
+    {
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T20:32:24Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
       "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
@@ -27,14 +43,95 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T12:30:34Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
+    {
+      "title": "Top House Democrat clashes with Justice Department over Epstein files",
+      "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T22:06:25Z"
+    },
+    {
+      "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T20:49:29Z"
+    },
+    {
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T20:32:24Z"
+    },
+    {
+      "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T20:18:51Z"
+    },
+    {
+      "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+      "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-25T19:49:19Z"
+    },
+    {
+      "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
+      "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T19:04:35Z"
+    },
+    {
+      "title": "Trump shares Christmas message on crime, midterm losses",
+      "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T18:11:20Z"
+    },
+    {
+      "title": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T18:00:42Z"
+    },
+    {
+      "title": "The 3 Trump projects at the center of a legal fight with DC",
+      "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T18:00:00Z"
+    },
+    {
+      "title": "This Christmas, remember children in Ukraine and in detention centers",
+      "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T18:00:00Z"
+    },
     {
       "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
       "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-25T17:15:14Z"
+    },
+    {
+      "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T17:15:02Z"
     },
     {
       "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
@@ -73,6 +170,12 @@
       "published_at": "2026-12-25T13:49:40Z"
     },
     {
+      "title": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T13:41:43Z"
+    },
+    {
       "title": "Merry Federal Holiday!",
       "url": "https://thehill.com/opinion/congress-blog/religious-rights/6300339-christmas-secularization-pew-study/",
       "source": "THE HILL",
@@ -85,7 +188,13 @@
       "published_at": "2026-12-25T12:58:02Z"
     },
     {
-      "title": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T12:30:34Z"
+    },
+    {
+      "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
       "url": "https://apnews.com/article/christmas-mideast-gaza-25-december-2026-3fca42eebe76f34017d905e028e1c84a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
       "published_at": "2026-12-25T12:27:23Z"
@@ -95,66 +204,6 @@
       "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
       "source": "THE GUARDIAN",
       "published_at": "2026-12-25T12:00:54Z"
-    },
-    {
-      "title": "Tom Cotton plays the long game as GOP looks beyond Trump",
-      "url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T11:00:00Z"
-    },
-    {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "source": "NPR",
-      "published_at": "2026-12-25T10:56:42Z"
-    },
-    {
-      "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-25T09:30:23Z"
-    },
-    {
-      "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-      "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-25T08:47:57Z"
-    },
-    {
-      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-      "url": "https://apnews.com/article/japan-defense-budget-drones-submarine-china-us-5587205315623281aa50101d5514ec9c?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-25T08:27:51Z"
-    },
-    {
-      "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
-      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T03:02:17Z"
-    },
-    {
-      "title": "Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’",
-      "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T02:05:23Z"
-    },
-    {
-      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-      "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T00:38:42Z"
-    },
-    {
-      "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
-      "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T00:16:06Z"
-    },
-    {
-      "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
-      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T23:41:23Z"
     }
   ]
 }
