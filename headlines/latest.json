@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:58:20.941863Z",
+  "generated_at": "2026-12-25T10:12:47.604386Z",
   "sources_checked": 8,
   "sources_reporting": [
     "THE HILL",
@@ -18,12 +18,27 @@
       "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T00:41:20Z",
+      "published_at": "2026-12-25T09:26:50Z",
       "source_count": 2,
       "other_sources": [
         {
           "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
           "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
+      "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+      "source": "THE HILL",
+      "published_at": "2026-12-24T23:41:23Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeElYSkNwbzlDa0cwZWFWbTZZcEZCVzBLVEhvY3lnbVJpd1V6RDFqeHBHVWRVNEtMWVZnUUM2Z0xrTEJQOWJFaGQyRW5CcXQ3R1dqaFdiQnZSTlJRaGQ3VFhLLWdiR2c?oc=5"
         }
       ],
       "priority_score": 5,
@@ -58,33 +73,56 @@
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower in Miami",
-      "url": "https://apnews.com/article/trump-library-lawsuit-miami-cf0760e53fa3150ac2be33a0fef4d97f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-24T17:28:30Z",
-      "source_count": 3,
-      "other_sources": [
-        {
-          "source": "THE GUARDIAN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
-        },
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
     }
   ],
   "headlines": [
     {
-      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T02:17:43Z"
+      "published_at": "2026-12-25T09:26:50Z"
+    },
+    {
+      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T08:39:43Z"
+    },
+    {
+      "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T07:30:52Z"
+    },
+    {
+      "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T06:09:28Z"
+    },
+    {
+      "title": "Detained former Ugandan military chief and opposition leader released - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T05:51:47Z"
+    },
+    {
+      "title": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0SVVDMEF5U1RScGZ6N005SzZqbjg5TjNjTndqdjlYNURWd09CcXBGT3Q3d2hoRUdlYklpeDQ0QkM0X2hyZmV5elNLV3BVMktCUm5PNS1UbVdDOFYwZzlFRzN3MGxRU00?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T04:04:46Z"
+    },
+    {
+      "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T03:16:35Z"
+    },
+    {
+      "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "source": "THE HILL",
+      "published_at": "2026-12-25T03:02:17Z"
     },
     {
       "title": "Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’",
@@ -93,16 +131,16 @@
       "published_at": "2026-12-25T02:05:23Z"
     },
     {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T00:41:20Z"
-    },
-    {
       "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
       "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
       "source": "THE HILL",
       "published_at": "2026-12-25T00:38:42Z"
+    },
+    {
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-25T00:32:37Z"
     },
     {
       "title": "Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe",
@@ -117,28 +155,22 @@
       "published_at": "2026-12-25T00:12:09Z"
     },
     {
-      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T00:08:18Z"
-    },
-    {
-      "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T23:44:56Z"
-    },
-    {
-      "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T23:41:37Z"
-    },
-    {
       "title": "Trump says he’ll sign chip export bill, but ‘details’ are up to him",
       "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
       "source": "THE HILL",
       "published_at": "2026-12-24T23:41:23Z"
+    },
+    {
+      "title": "First American Government Obligations Fd;U (FGUXX.O) | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkcjlWOWw3blg0SFRCQzF6RFJLam82Z0VYaVhYWjcxZkVRNVlHdUdTelBjN21HRjh1aDI0QVBQTzBvaGVKRWFMQ3NXRlNnRTJ5c3lYNkpYTF9sR0oyRTJQYk1Lc1VrOVB4MEZYOA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T23:37:50Z"
+    },
+    {
+      "title": "Trump says he plans to read chip export bill and sign it into law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DeElYSkNwbzlDa0cwZWFWbTZZcEZCVzBLVEhvY3lnbVJpd1V6RDFqeHBHVWRVNEtMWVZnUUM2Z0xrTEJQOWJFaGQyRW5CcXQ3R1dqaFdiQnZSTlJRaGQ3VFhLLWdiR2c?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-24T23:27:45Z"
     },
     {
       "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
@@ -187,42 +219,6 @@
       "url": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
       "source": "THE HILL",
       "published_at": "2026-12-24T20:56:22Z"
-    },
-    {
-      "title": "US judge blocks Trump policy that removed migrant detainees' location data - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T20:44:47Z"
-    },
-    {
-      "title": "Trump says US will ‘figure out’ in next few weeks whether to take military action against Cuba",
-      "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T20:26:50Z"
-    },
-    {
-      "title": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
-      "url": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
-      "source": "THE HILL",
-      "published_at": "2026-12-24T20:12:06Z"
-    },
-    {
-      "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T20:01:53Z"
-    },
-    {
-      "title": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1lVX0owRU91U1dwZDVOZ0RnTXg5anZDdnZGVjdrVTQxTXNiUExOaE5GNTQwZzhpUmZMbDhqMi00dmxnZU92dFg1OXJOMms5N2N2VXk1ZGRFaGFOVW1fQVhGS0RpSm1iWmZNN1V3VEc4NjZVZDJMWjJBSGZlTVBRRjlaYUhiNDI0OXBseENPSm1ISjd4Sld4aXRaRE41LU5fR09FR3FiYnhNZENheVNmdDFuSQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-24T19:52:37Z"
-    },
-    {
-      "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-24T19:51:30Z"
     }
   ]
 }
