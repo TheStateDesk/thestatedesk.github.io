@@ -1,14 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:18:32.728960+00:00",
+  "updatedAt": "2026-12-26T14:16:50.023024+00:00",
   "events": [
-    {
-      "at": "2026-11-14T07:37:35.913936+00:00",
-      "county": "Oceana",
-      "kind": "page_modified",
-      "newLinks": [],
-      "sourceUrl": "https://oceana.mi.us/",
-      "notice": "Source change is not an election return"
-    },
     {
       "at": "2026-11-14T18:45:03.222527+00:00",
       "county": "Oceana",
@@ -1274,6 +1266,14 @@
     },
     {
       "at": "2026-12-26T07:18:32.728960+00:00",
+      "county": "Oceana",
+      "kind": "page_modified",
+      "newLinks": [],
+      "sourceUrl": "https://oceana.mi.us/",
+      "notice": "Source change is not an election return"
+    },
+    {
+      "at": "2026-12-26T14:16:50.023024+00:00",
       "county": "Oceana",
       "kind": "page_modified",
       "newLinks": [],
