@@ -1,53 +1,127 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T08:59:18.938316Z",
+  "generated_at": "2026-12-26T15:37:56.606276Z",
   "sources_checked": 8,
   "sources_reporting": [
+    "NPR",
     "THE HILL",
+    "THE GUARDIAN",
     "PBS NEWSHOUR",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "NPR: no recent politics items",
-    "THE GUARDIAN: no recent politics items",
     "BBC NEWS: no recent politics items"
   ],
-  "priority": [
-    {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
-      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-25T23:57:42Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    }
-  ],
+  "priority": [],
   "headlines": [
     {
-      "title": "Congo Ebola death toll surpasses 7,000, government data shows - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+      "title": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDh2dEFuaFF0bzY3Ty1nVlpSZXFWZVd1Si1SRV9iUXFVbTFpS0lwZGpOTEw2cXdsS0FJUEpZanp3cFhRYktWQjdMOENndk9jMUw4STN1SThCVzktbC1qeFlmTnRJdjJhd0loN3VvLU5mekczYlJVSEtRRGl1TGlnS1EzTmJGRmwwSmFDYlZsdDdsVERjUGo0QVc3MzlicldOS3diNVpkTVA4TDk1Y2xTeE96OA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T08:49:44Z"
+      "published_at": "2026-12-26T15:25:40Z"
+    },
+    {
+      "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T15:02:27Z"
+    },
+    {
+      "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+      "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T14:58:04Z"
+    },
+    {
+      "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T14:52:34Z"
+    },
+    {
+      "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+      "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T14:24:21Z"
+    },
+    {
+      "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T14:13:39Z"
+    },
+    {
+      "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+      "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T14:00:00Z"
+    },
+    {
+      "title": "Higher energy prices hinge on a Supreme Court case",
+      "url": "https://thehill.com/opinion/energy-environment/6297759-higher-energy-prices-hinge-on-supreme-court-case/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T14:00:00Z"
+    },
+    {
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T13:46:20Z"
+    },
+    {
+      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T13:23:28Z"
+    },
+    {
+      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T13:18:25Z"
+    },
+    {
+      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+      "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T13:08:10Z"
+    },
+    {
+      "title": "A South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard",
+      "url": "https://apnews.com/article/south-sudan-helicopter-crash-military-christmas-juba-8d81d097a5812f5a2069399f34bc0d43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-26T12:51:02Z"
+    },
+    {
+      "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+      "source": "NPR",
+      "published_at": "2026-12-26T12:38:21Z"
+    },
+    {
+      "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+      "source": "NPR",
+      "published_at": "2026-12-26T12:38:18Z"
+    },
+    {
+      "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-26T12:00:21Z"
+    },
+    {
+      "title": "Trump and Federal Reserve set for confrontation in 2027",
+      "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T11:00:00Z"
     },
     {
       "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-26T07:25:15Z"
-    },
-    {
-      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T06:07:43Z"
     },
     {
       "title": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
@@ -84,96 +158,6 @@
       "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
       "source": "PBS NEWSHOUR",
       "published_at": "2026-12-25T23:35:53Z"
-    },
-    {
-      "title": "Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options",
-      "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T23:20:35Z"
-    },
-    {
-      "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
-      "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-25T22:09:10Z"
-    },
-    {
-      "title": "Top House Democrat clashes with Justice Department over Epstein files",
-      "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T22:06:25Z"
-    },
-    {
-      "title": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T21:20:09Z"
-    },
-    {
-      "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T20:49:29Z"
-    },
-    {
-      "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T20:18:51Z"
-    },
-    {
-      "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-      "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-25T19:49:19Z"
-    },
-    {
-      "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-      "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T19:04:35Z"
-    },
-    {
-      "title": "Trump shares Christmas message on crime, midterm losses",
-      "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T18:11:20Z"
-    },
-    {
-      "title": "This Christmas, remember children in Ukraine and in detention centers",
-      "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T18:00:00Z"
-    },
-    {
-      "title": "The 3 Trump projects at the center of a legal fight with DC",
-      "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T18:00:00Z"
-    },
-    {
-      "title": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
-      "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-25T17:15:14Z"
-    },
-    {
-      "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-25T17:15:02Z"
-    },
-    {
-      "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
-      "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-25T16:28:32Z"
-    },
-    {
-      "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-      "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-      "source": "THE HILL",
-      "published_at": "2026-12-25T16:10:02Z"
     }
   ]
 }
