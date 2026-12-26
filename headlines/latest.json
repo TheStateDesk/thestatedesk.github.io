@@ -1,20 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:02:38.414789Z",
+  "generated_at": "2026-12-26T23:32:36.993093Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
+    "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "BBC NEWS: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [],
   "headlines": [
+    {
+      "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T23:12:33Z"
+    },
+    {
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-26T22:47:40Z"
+    },
+    {
+      "title": "Cornyn launches a Substack as he prepares to exit Senate",
+      "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T22:00:15Z"
+    },
+    {
+      "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+      "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T22:00:00Z"
+    },
+    {
+      "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+      "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-12-26T21:36:10Z"
+    },
+    {
+      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T21:27:11Z"
+    },
+    {
+      "title": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T21:26:15Z"
+    },
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-26T21:21:45Z"
+    },
+    {
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-26T20:49:57Z"
+    },
+    {
+      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+      "url": "https://apnews.com/article/israel-strike-hezbollah-6258d868814cc80d84033723ce013083?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-26T19:59:02Z"
+    },
     {
       "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
       "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
@@ -22,7 +81,7 @@
       "published_at": "2026-12-26T19:39:27Z"
     },
     {
-      "title": "Israeli leader warns against 'immediate threat' as latest anti-government protest begins",
+      "title": "Israel's latest anti-government protest turns violent as new leader warns against incitement",
       "url": "https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
       "published_at": "2026-12-26T19:36:08Z"
@@ -64,12 +123,6 @@
       "published_at": "2026-12-26T16:45:01Z"
     },
     {
-      "title": "Goldman Sachs FS Government Fund;Service (FOSXX.O) | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTzl1em50Z0FNVG5lMTlpenJRMXltVnpSbi00NHMxTHlPUlY2VEw4UUh2ODJLcHlJYlVtaExrSW53ZUs1R3lfZk5reHhCaVk0YmZodVhpcWlldnJWeFJrWGlSQU5GWTZ5ajlMUg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T16:05:58Z"
-    },
-    {
       "title": "Gov. Sanders advocates for GOP to return to ‘conservative roots’ ahead of 2028",
       "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
       "source": "THE HILL",
@@ -104,60 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-26T14:52:34Z"
-    },
-    {
-      "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia's coldest city - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSlVPUGh5VFZyZExhMFRERG9hOXNEZ2QyaWJMTFNUbmFNcVpoZU9BVzlsQmc0YXYzbjJNOGgyQ0NLMDJjQmJ0RUloNWxaTzQ5Tk1ERmZxd3FvS0JfOTRXRW5EUmdFbV9ZUGE3UGVreXdpdUh3LWZVeHFzRk5Kd211aXFxbnVmM055QzZr?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T14:44:00Z"
-    },
-    {
-      "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
-      "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T14:24:21Z"
-    },
-    {
-      "title": "Higher energy prices hinge on a Supreme Court case",
-      "url": "https://thehill.com/opinion/energy-environment/6297759-higher-energy-prices-hinge-on-supreme-court-case/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T14:00:00Z"
-    },
-    {
-      "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
-      "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T14:00:00Z"
-    },
-    {
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T13:44:35Z"
-    },
-    {
-      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T13:23:28Z"
-    },
-    {
-      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T13:18:25Z"
-    },
-    {
-      "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
-      "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T13:08:10Z"
-    },
-    {
-      "title": "A South Sudan military helicopter crashes on Christmas Day, killing all 15 aboard",
-      "url": "https://apnews.com/article/south-sudan-helicopter-crash-military-christmas-juba-8d81d097a5812f5a2069399f34bc0d43?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-26T12:51:02Z"
     }
   ]
 }
