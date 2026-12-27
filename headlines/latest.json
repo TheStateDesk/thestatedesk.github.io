@@ -1,193 +1,163 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T10:01:37.103467Z",
+  "generated_at": "2026-12-27T16:53:40.790977Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "PBS NEWSHOUR",
     "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [],
-  "priority": [
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "source": "NPR",
-      "published_at": "2026-12-27T07:31:29Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "source": "NPR",
-      "published_at": "2026-12-27T04:25:20Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    }
+  "source_warnings": [
+    "PBS NEWSHOUR: no recent politics items"
   ],
+  "priority": [],
   "headlines": [
     {
-      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "title": "Israel's central bank governor to step down early in March after eight years - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T09:50:46Z"
+      "published_at": "2026-12-27T16:45:43Z"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T16:27:08Z"
+    },
+    {
+      "title": "China can now attack the US from space",
+      "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T16:00:00Z"
+    },
+    {
+      "title": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
+      "url": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T15:47:47Z"
+    },
+    {
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T15:41:07Z"
+    },
+    {
+      "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T15:05:16Z"
+    },
+    {
+      "title": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDh2dEFuaFF0bzY3Ty1nVlpSZXFWZVd1Si1SRV9iUXFVbTFpS0lwZGpOTEw2cXdsS0FJUEpZanp3cFhRYktWQjdMOENndk9jMUw4STN1SThCVzktbC1qeFlmTnRJdjJhd0loN3VvLU5mekczYlJVSEtRRGl1TGlnS1EzTmJGRmwwSmFDYlZsdDdsVERjUGo0QVc3MzlicldOS3diNVpkTVA4TDk1Y2xTeE96OA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T14:50:15Z"
+    },
+    {
+      "title": "PODCAST: Israel strikes Lebanon, Serbian elections, US data centers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXJJNDhnQ2VXd1dERTMzQXNEaGttS0d1aWh0aTkxQzB5UV9ia2gtb2phUDZZVEg0TmctUzg2Q0JFX0h5YmZhdkQwVDF0U0RmQkpiTWctcU1aRi01bzZWX0tiNW1sa2FKLTYyc2lfVmYzLU5FOVo2aHBvdmR1UG56dkZ1RUhaajBWNW1leE1WT3pLN3pCV0ZyeFNOcFVEVmlhVUxr?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T14:47:43Z"
     },
     {
       "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T09:41:36Z"
+      "published_at": "2026-12-27T14:37:21Z"
     },
     {
-      "title": "Congo Ebola cases top 14,000, government data show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+      "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T08:37:15Z"
+      "published_at": "2026-12-27T14:09:41Z"
     },
     {
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-27T08:33:11Z"
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "source": "NPR",
-      "published_at": "2026-12-27T07:31:29Z"
-    },
-    {
-      "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T07:27:12Z"
-    },
-    {
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-27T06:03:12Z"
-    },
-    {
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-      "source": "NPR",
-      "published_at": "2026-12-27T04:25:20Z"
-    },
-    {
-      "title": "US raises pressure on Cuba amid signs of possible military action",
-      "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+      "title": "Putin says he has ‘a certain chemistry’ with Trump",
+      "url": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
       "source": "THE HILL",
-      "published_at": "2026-12-27T03:34:16Z"
+      "published_at": "2026-12-27T14:08:46Z"
     },
     {
-      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+      "title": "China completes US trade barrier probes, holds back findings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T02:43:15Z"
+      "published_at": "2026-12-27T13:33:26Z"
     },
     {
-      "title": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T00:39:37Z"
-    },
-    {
-      "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
-      "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+      "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+      "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/",
       "source": "THE HILL",
-      "published_at": "2026-12-27T00:23:35Z"
+      "published_at": "2026-12-27T13:13:49Z"
     },
     {
-      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T13:11:22Z"
+    },
+    {
+      "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+      "source": "NPR",
+      "published_at": "2026-12-27T13:09:53Z"
+    },
+    {
+      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+      "source": "NPR",
+      "published_at": "2026-12-27T13:01:23Z"
+    },
+    {
+      "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T12:59:24Z"
+    },
+    {
+      "title": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
+      "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T12:54:56Z"
+    },
+    {
+      "title": "Israel kills Hezbollah commander in Lebanon, the first under Eisenkot - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55VDcwcTBGRHVyQ3BxUklSN3VYR0FDRXp4QkxpakRlUXBPZm93dUFZNDBnMmFaZHpLbzEwNl9TSDJTNURRRUNJYXV1SkR6SkJaWXJpNEpjRlRqWG94ck14SEhUaUluOGc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T12:34:51Z"
+    },
+    {
+      "title": "Texas Capital Government Money Market ETF (MMKT.N) | Stock Price & Latest News - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vYzdsZVJjaW9RR29XQXdkTTI5dFFLaTlsYVRzV2dwOHpGM0RPMXdyQlQ3dkdqdDZ6QWRzMG9HcnJvblBjQzZJWFJUYkdUdzlXQlhicnNtWW4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T12:13:06Z"
+    },
+    {
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T11:50:09Z"
+    },
+    {
+      "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-26T22:47:40Z"
+      "published_at": "2026-12-27T11:00:49Z"
     },
     {
-      "title": "Cornyn launches a Substack as he prepares to exit Senate",
-      "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+      "title": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus",
+      "url": "https://thehill.com/the-120/6298392-schumers-biggest-2027-headache-half-a-dozen-white-house-hopefuls-in-his-caucus/",
       "source": "THE HILL",
-      "published_at": "2026-12-26T22:00:15Z"
+      "published_at": "2026-12-27T11:00:00Z"
     },
     {
-      "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-      "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T22:00:00Z"
-    },
-    {
-      "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
-      "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T21:36:10Z"
-    },
-    {
-      "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T21:27:11Z"
-    },
-    {
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T20:49:57Z"
-    },
-    {
-      "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-      "url": "https://apnews.com/article/israel-strike-hezbollah-6258d868814cc80d84033723ce013083?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-26T19:59:02Z"
-    },
-    {
-      "title": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-      "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T19:39:27Z"
-    },
-    {
-      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "url": "https://apnews.com/article/israel-protest-eisenkot-netanyahu-arabs-800ad886efb36794abfc27de93e7c364?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-26T19:36:08Z"
-    },
-    {
-      "title": "Mackenzie Canadian Government Long Bond Index ETF (QLB.TO) | Stock Price & Latest News - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wa3ZWVmdsTng1MDVIMzRYVUJLMHJkRkRoSG10M2xoV01LQ3kzSV9IcUl1NGtkaDZtYm1IYlYwM1FTcTRGcjF1R1JmRXdkbUFzbmJDSnVpTUM1NWl0UC1IR21nME12alB6QVZJ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-26T19:00:10Z"
-    },
-    {
-      "title": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
-      "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-26T17:22:41Z"
-    },
-    {
-      "title": "Right and left should unite to defend Melania Trump against Massie’s smear",
-      "url": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/",
-      "source": "THE HILL",
-      "published_at": "2026-12-26T17:00:00Z"
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "source": "NPR",
+      "published_at": "2026-12-27T10:00:00Z"
     }
   ]
 }
