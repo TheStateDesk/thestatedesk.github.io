@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T08:48:06.405616Z",
+  "generated_at": "2026-12-28T19:57:04.458754Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,64 +14,19 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
-      "url": "https://apnews.com/article/bangladesh-sheikh-hasina-return-india-0792fda17e9416a24e32b97669751553?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-28T07:51:29Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Zd3ZxZTNlcnloekxIZnFmWjIxZFowU2JLWmMzOUxXYmE1X2tTYmUzWVpORjRFTmVPZEhQY2hPQjZaNmhqLUhObEk1V2x3VDVsR1EzajJMUVBsVGVuQ2hSeVBxZEdrQnc?oc=5"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T00:39:46Z",
+      "title": "What we know about the U.S. military strike on Cuba",
+      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-28T18:36:25Z",
       "source_count": 3,
       "other_sources": [
         {
           "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
-        }
-      ],
-      "priority_score": 9,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-28T08:35:41Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "Trump says he plans to ban US cash transfers to Somalia",
-      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-27T21:44:15Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/"
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5"
         }
       ],
       "priority_score": 5,
@@ -80,148 +35,148 @@
   ],
   "headlines": [
     {
-      "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+      "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
+      "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
       "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-28T08:35:41Z"
+      "published_at": "2026-12-28T19:47:25Z"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-28T08:29:23Z"
+      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T19:41:14Z"
     },
     {
-      "title": "Multiple people injured in traffic accident in Hangzhou, China, police say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T08:11:48Z"
-    },
-    {
-      "title": "Trump says US hit military targets in Cuba - Reuters",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T08:07:29Z"
+      "published_at": "2026-12-28T19:32:19Z"
     },
     {
-      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZzBYMWp2YkZsdVlwMjZINk1XYm9tMnIwcHVTbkVUTU8xVVBaRmZONm52NW1fdGNmT3JnNkY4MDVTdzJiRlFEX2Q4czZJMmtmMVl3VGtOX2l6RkNBb3Z4U0JtQ3A5NWs?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T07:56:36Z"
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "source": "NPR",
+      "published_at": "2026-12-28T19:30:58Z"
     },
     {
-      "title": "Trump says US has launched strikes on Cuba in a major escalation",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-28T07:53:24Z"
-    },
-    {
-      "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
-      "url": "https://apnews.com/article/bangladesh-sheikh-hasina-return-india-0792fda17e9416a24e32b97669751553?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-28T07:51:29Z"
-    },
-    {
-      "title": "US launches ‘precision strike’ against Cuba, Trump says",
-      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
       "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T07:45:11Z"
+      "published_at": "2026-12-28T19:30:29Z"
     },
     {
-      "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T07:40:03Z"
+      "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T19:21:55Z"
     },
     {
-      "title": "Ousted Bangladesh PM Sheikh Hasina arrives at India-Bangladesh border - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Zd3ZxZTNlcnloekxIZnFmWjIxZFowU2JLWmMzOUxXYmE1X2tTYmUzWVpORjRFTmVPZEhQY2hPQjZaNmhqLUhObEk1V2x3VDVsR1EzajJMUVBsVGVuQ2hSeVBxZEdrQnc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T07:38:26Z"
-    },
-    {
-      "title": "Malaysia's king says ministers to resume duties, government to stay until parliament dissolved - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T06:52:14Z"
-    },
-    {
-      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T05:59:22Z"
-    },
-    {
-      "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSnV5emxCVXdqck85Z3hOdS1tQ1g2TmVsRlY0N3RyZ05EUjhzekUyMV9zdmk3S19sSnotU0tod09jZHRFcHRsQzVrVWU1LWxCT3RjU3kyY0s2ZnFHcXM1NFM0Z2d1VHc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T05:37:30Z"
-    },
-    {
-      "title": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T05:36:14Z"
-    },
-    {
-      "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T05:31:43Z"
-    },
-    {
-      "title": "Serbia's Saicic wins presidential vote - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEXzFfYkRHZmtiSTJvYkFsMTNheXVUYlpRRXRvdV9IdUJnSUVPazhOSUtUbDdjMVZTejlGREJma2RqZTBnd2owUVpMU1lFN2dIb203OEU2Vmkxa0N3LUZqUFAwTjIyZ2M?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T04:55:53Z"
-    },
-    {
-      "title": "Trump calls Taiwan part of China in social media post - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T04:54:59Z"
-    },
-    {
-      "title": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
-      "url": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/",
+      "title": "Republican warns Cuba could spur Democratic push to ‘Defund the Military’",
+      "url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
       "source": "THE HILL",
-      "published_at": "2026-12-28T03:56:40Z"
+      "published_at": "2026-12-28T19:16:59Z"
     },
     {
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T03:37:25Z"
+      "title": "Live updates: Trump defends Cuba attack as Democrats vow action",
+      "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T18:48:00Z"
     },
     {
-      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T03:37:20Z"
+      "title": "Georgia Supreme Court pauses order overturning state House Democrat’s victory",
+      "url": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T18:40:30Z"
     },
     {
-      "title": "US court temporarily blocks border wall opposed by Native Americans - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhQaWU1TkJOSTVIc2NrYTJkbHMxRnhFeF9rbmFxUk14ajA2dVV1Uzc0ZGZhdjBENllxMWxMNnN0a1VfQzhvNVotUFI0R0IwNUxJbWRleFBSUGhiakxrY19IRzlOSmk5MmVnTjlSUldDTkRWYmNkUGJCQkRXejZBYVJMeWwyZzZYSk9SeUc0cWhjclhManVCTlpOSGpycWI4TndlS0huZUtrMHZBUHFVOUVRQWVpVGMyQTdIUA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T03:24:12Z"
+      "title": "US strikes Cuba: how far will Trump go? – podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/28/us-strikes-cuba-how-far-will-trump-go-podcast",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T18:38:15Z"
     },
     {
-      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T02:42:00Z"
+      "title": "What we know about the U.S. military strike on Cuba",
+      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-28T18:36:25Z"
     },
     {
-      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T02:28:57Z"
+      "published_at": "2026-12-28T18:32:42Z"
     },
     {
-      "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-28T18:31:32Z"
+    },
+    {
+      "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T02:20:01Z"
+      "published_at": "2026-12-28T18:30:05Z"
+    },
+    {
+      "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T18:29:42Z"
+    },
+    {
+      "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T18:25:07Z"
+    },
+    {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T18:20:10Z"
+    },
+    {
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-28T18:15:46Z"
+    },
+    {
+      "title": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+      "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T18:02:31Z"
+    },
+    {
+      "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnd5RTI2U1dmS05OQ01VdGlpYkxUcjRpcm4xZFJwT0w1NmdrRTFOOFpfVXd4UEpDSm1ycDQySHV4MVFmT1BORS16VjZ0NUJ4WTV6el83bkZPNHJKVG1XS0NFWjA2VHBCd1BiWUd1eUZfbmJoQ2pxRnJ3M280ZnZHcl9wTFppWDA2ekdKNkpEUU1Oa3ByRjlFLTdfWVI5WkF4b2NfNEhHbTlFQzR4ZkRDRHZQX2xhaXFxdThZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T17:59:03Z"
+    },
+    {
+      "title": "Trump signs major veteran benefits bill into law",
+      "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T17:49:02Z"
+    },
+    {
+      "title": "Trump says Fed a bigger enemy to US than China, Russia",
+      "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T17:42:39Z"
+    },
+    {
+      "title": "5 takeaways on Cuba strikes as Trump says ‘we’re not finished’",
+      "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T17:32:05Z"
+    },
+    {
+      "title": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T17:11:21Z"
     }
   ]
 }
