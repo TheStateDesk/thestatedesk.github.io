@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T21:21:24.697649Z",
+  "generated_at": "2026-12-28T01:34:38.473986Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -12,8 +12,171 @@
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [],
-  "priority": [],
+  "priority": [
+    {
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T00:39:46Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T00:43:58Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-27T21:44:15Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T21:11:15Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    }
+  ],
   "headlines": [
+    {
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T01:09:39Z"
+    },
+    {
+      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T00:49:54Z"
+    },
+    {
+      "title": "China completes US trade barrier probes, holds back findings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T00:47:43Z"
+    },
+    {
+      "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T00:43:58Z"
+    },
+    {
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T00:39:46Z"
+    },
+    {
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T00:34:38Z"
+    },
+    {
+      "title": "Cuban President Díaz-Canel says a US attack would be ‘unjustifiable’",
+      "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T00:26:05Z"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-27T22:57:46Z"
+    },
+    {
+      "title": "Trump says he will not sign chip export bill because it’s ‘not necessary’",
+      "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T22:55:46Z"
+    },
+    {
+      "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T22:13:28Z"
+    },
+    {
+      "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-27T22:11:32Z"
+    },
+    {
+      "title": "What are the Trump administration's goals with Cuba?",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+      "source": "NPR",
+      "published_at": "2026-12-27T22:01:22Z"
+    },
+    {
+      "title": "Democrats lay groundwork for investigating Trump from every angle",
+      "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T22:00:00Z"
+    },
+    {
+      "title": "Ocasio-Cortez warns military intervention in Cuba would result in ‘more suffering’",
+      "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T21:59:15Z"
+    },
+    {
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-27T21:47:29Z"
+    },
+    {
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-27T21:44:15Z"
+    },
+    {
+      "title": "Schmitt says US likely to stick with economic sanctions on Cuba",
+      "url": "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/",
+      "source": "THE HILL",
+      "published_at": "2026-12-27T21:21:32Z"
+    },
     {
       "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
       "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
@@ -27,16 +190,22 @@
       "published_at": "2026-12-27T21:11:21Z"
     },
     {
-      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "title": "Russian drone strikes on Ukraine's Kyiv kill one, four dead in other regions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T20:57:43Z"
+      "published_at": "2026-12-27T21:11:15Z"
     },
     {
-      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "title": "Serbia's Saicic set to win presidential vote - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T20:39:34Z"
+      "published_at": "2026-12-27T20:52:40Z"
+    },
+    {
+      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-27T20:49:32Z"
     },
     {
       "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
@@ -49,114 +218,6 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-27T20:18:44Z"
-    },
-    {
-      "title": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-      "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T20:14:41Z"
-    },
-    {
-      "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-      "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T20:04:57Z"
-    },
-    {
-      "title": "Trump targets Somali remittances in new national security move",
-      "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-27T20:01:16Z"
-    },
-    {
-      "title": "Israel central bank chief to step down nearly two years early - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T19:31:52Z"
-    },
-    {
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T19:30:24Z"
-    },
-    {
-      "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2JZNU1pS2t6NDczRmRJUlRBNEZKUUFTMjlTeEdSYWFZOE1MSXVpZ2d2Mkl4ZmtQVFpLRVRlLTBidUJxVm5CNndvNl9za1I1X1BxS204a2hYcmFXZ0RiVDhYV1BZVzlIQl96MEhlTjdWYy10cEFQR0Vhdk1tNTNkdnB0WFgyM3dabEYxdk9GM1Boc0F6dkZvWmVMS1IzVTcyaDBOZ2g1UkhpOTBRcHBHVTFBVUtBNVo0QUlWaDJDdEl6dzBNZVhXNm9rTQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T19:19:00Z"
-    },
-    {
-      "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHM5djViVjVxNmlZX1VwLU80dkpGZVg4RVBWVWRCay1SVUNKei1yRkcwbkhBdmJvZG9uNktXMDZESEhvQmJ5YUJRQVJ1QnAwVHVRM3VISG12UlBoTW91TGtpaVYwTFpmV3RtYmMtSTN1TmN2Ty1FeTFqZGVhVjJwRlZXZmVheE4yZWhXaXdmXzFxUXMyMW4tMXJQQ0luRTBaOXhUUmVadkZHVnBURlREV09ndXhfWU15ZFBWR3hTY3JIWEhtMVVtSEZFZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T19:19:00Z"
-    },
-    {
-      "title": "Ella Baron on Donald Trump and Cuba – cartoon",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/27/ella-baron-donald-trump-cuba-cartoon",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-27T18:13:06Z"
-    },
-    {
-      "title": "Make the White House Ballroom work for a living",
-      "url": "https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T18:00:00Z"
-    },
-    {
-      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T17:55:15Z"
-    },
-    {
-      "title": "Whitmer: Election of Democratic women governors shows US is ready for female executives",
-      "url": "https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T17:29:42Z"
-    },
-    {
-      "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
-      "url": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T17:11:25Z"
-    },
-    {
-      "title": "Future of US military assistance to Israel in doubt with Trump threats",
-      "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T17:00:00Z"
-    },
-    {
-      "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
-      "url": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T17:00:00Z"
-    },
-    {
-      "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
-      "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-27T16:55:38Z"
-    },
-    {
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T16:27:08Z"
-    },
-    {
-      "title": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-27T16:02:58Z"
-    },
-    {
-      "title": "China can now attack the US from space",
-      "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
-      "source": "THE HILL",
-      "published_at": "2026-12-27T16:00:00Z"
     }
   ]
 }
