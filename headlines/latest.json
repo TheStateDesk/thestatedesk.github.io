@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T19:57:04.458754Z",
+  "generated_at": "2026-12-29T02:53:11.949966Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,19 +14,90 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "What we know about the U.S. military strike on Cuba",
-      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-28T18:36:25Z",
-      "source_count": 3,
+      "title": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
+      "url": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T16:35:38Z",
+      "source_count": 2,
       "other_sources": [
         {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
-        },
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTZLbTBqelJrbGZRU1hrb0VDWUJDam54QnhEMmd2RC0tUEU1MlpMaVFtcEczQWgxX3Fzb05mRnBuMEQ4V2FLRHhNX05MOU5vd19CelVObGl4cDZzMGpMWkFWdll1dC1GemM2S3J3amRlU0lWXy05c2sybUVhLTZyT1BCZVZvaXc3RU52QnZQa1lBT1BWakFKZUZrbU9SVFptYVpiRkI1LUVoRHBuY0x0aWpsbkRPSE9xV1FUSE1wMmE?oc=5"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-29T02:51:30Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-29T02:42:06Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/house/6304451-khanna-calls-democrats-impeach-trump/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-29T01:41:10Z",
+      "source_count": 2,
+      "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-29T00:42:34Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Experts divided on Trump claims about Cuban drones",
+      "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T23:54:42Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE GUARDIAN",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
         }
       ],
       "priority_score": 5,
@@ -35,148 +106,148 @@
   ],
   "headlines": [
     {
-      "title": "Democrats vow to restrain Trump on Cuba once they take power in Congress",
-      "url": "https://www.pbs.org/newshour/politics/democrats-vow-to-restrain-trump-on-cuba-once-they-take-power-in-congress",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-28T19:47:25Z"
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2026-12-29T02:51:30Z"
     },
     {
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T19:41:14Z"
-    },
-    {
-      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T19:32:19Z"
+      "published_at": "2026-12-29T02:42:06Z"
     },
     {
-      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-      "source": "NPR",
-      "published_at": "2026-12-28T19:30:58Z"
-    },
-    {
-      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T19:30:29Z"
-    },
-    {
-      "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T19:21:55Z"
-    },
-    {
-      "title": "Republican warns Cuba could spur Democratic push to ‘Defund the Military’",
-      "url": "https://thehill.com/homenews/house/6304752-republican-warns-democrats-defense-funding-cuba/",
-      "source": "THE HILL",
-      "published_at": "2026-12-28T19:16:59Z"
-    },
-    {
-      "title": "Live updates: Trump defends Cuba attack as Democrats vow action",
-      "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/",
-      "source": "THE HILL",
-      "published_at": "2026-12-28T18:48:00Z"
-    },
-    {
-      "title": "Georgia Supreme Court pauses order overturning state House Democrat’s victory",
-      "url": "https://thehill.com/regulation/court-battles/6304697-house-election-residency-challenge/",
-      "source": "THE HILL",
-      "published_at": "2026-12-28T18:40:30Z"
-    },
-    {
-      "title": "US strikes Cuba: how far will Trump go? – podcast",
-      "url": "https://www.theguardian.com/politics/audio/2026/dec/28/us-strikes-cuba-how-far-will-trump-go-podcast",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T18:38:15Z"
-    },
-    {
-      "title": "What we know about the U.S. military strike on Cuba",
-      "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-28T18:36:25Z"
-    },
-    {
-      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+      "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T18:32:42Z"
+      "published_at": "2026-12-29T02:10:38Z"
     },
     {
-      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2026-12-28T18:31:32Z"
+      "published_at": "2026-12-29T01:41:10Z"
+    },
+    {
+      "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz",
+      "url": "https://thehill.com/policy/defense/6305194-us-military-destroys-iranian-sea-drone/",
+      "source": "THE HILL",
+      "published_at": "2026-12-29T00:45:52Z"
+    },
+    {
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-29T00:42:34Z"
+    },
+    {
+      "title": "Cuban president says country won’t be intimidated into talks with US - video",
+      "url": "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-29T00:09:02Z"
+    },
+    {
+      "title": "Experts divided on Trump claims about Cuban drones",
+      "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T23:54:42Z"
+    },
+    {
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T23:42:23Z"
+    },
+    {
+      "title": "Meet the new class of military veterans bringing their experience to Congress",
+      "url": "https://www.pbs.org/newshour/show/meet-the-new-class-of-military-veterans-bringing-their-experience-to-congress",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-28T23:35:40Z"
+    },
+    {
+      "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+      "url": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-cuba-strikes-and-trumps-foreign-policy-focus",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-28T23:30:39Z"
+    },
+    {
+      "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T23:18:11Z"
+    },
+    {
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-28T22:58:25Z"
+    },
+    {
+      "title": "Cuban president says US attacks constitute attempted ‘genocide’",
+      "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T22:44:01Z"
+    },
+    {
+      "title": "Trump seeks to ban remittances from US to Somalia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T22:32:27Z"
+    },
+    {
+      "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-28T22:23:23Z"
+    },
+    {
+      "title": "Trump made his case for Cuba strikes in press conference",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+      "source": "NPR",
+      "published_at": "2026-12-28T22:23:02Z"
+    },
+    {
+      "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "source": "NPR",
+      "published_at": "2026-12-28T21:56:21Z"
     },
     {
       "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T18:30:05Z"
+      "published_at": "2026-12-28T21:41:01Z"
     },
     {
-      "title": "The Guardian view on Trump and Cuba: this president is normalising rogue state behaviour | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/28/the-guardian-view-on-trump-and-cuba-this-president-is-normalising-rogue-state-behaviour",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T18:29:42Z"
+      "title": "Cruz, Cotton come out in support of Trump’s Cuba strikes",
+      "url": "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T21:29:56Z"
     },
     {
-      "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+      "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
+      "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
+      "source": "THE HILL",
+      "published_at": "2026-12-28T21:23:17Z"
+    },
+    {
+      "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T18:25:07Z"
+      "published_at": "2026-12-28T21:00:10Z"
     },
     {
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-28T18:20:10Z"
-    },
-    {
-      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-      "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-28T18:15:46Z"
-    },
-    {
-      "title": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
-      "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+      "title": "Reversing Medicaid cuts is first priority, Jeffries says",
+      "url": "https://thehill.com/homenews/house/6304881-jeffries-set-reverse-medicaid-cuts/",
       "source": "THE HILL",
-      "published_at": "2026-12-28T18:02:31Z"
+      "published_at": "2026-12-28T20:35:02Z"
     },
     {
-      "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnd5RTI2U1dmS05OQ01VdGlpYkxUcjRpcm4xZFJwT0w1NmdrRTFOOFpfVXd4UEpDSm1ycDQySHV4MVFmT1BORS16VjZ0NUJ4WTV6el83bkZPNHJKVG1XS0NFWjA2VHBCd1BiWUd1eUZfbmJoQ2pxRnJ3M280ZnZHcl9wTFppWDA2ekdKNkpEUU1Oa3ByRjlFLTdfWVI5WkF4b2NfNEhHbTlFQzR4ZkRDRHZQX2xhaXFxdThZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T17:59:03Z"
-    },
-    {
-      "title": "Trump signs major veteran benefits bill into law",
-      "url": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/",
+      "title": "GOP senator demands hearings on Cuba strikes immediately after recess",
+      "url": "https://thehill.com/homenews/senate/6304830-young-calls-cuba-strike-hearings/",
       "source": "THE HILL",
-      "published_at": "2026-12-28T17:49:02Z"
-    },
-    {
-      "title": "Trump says Fed a bigger enemy to US than China, Russia",
-      "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-      "source": "THE HILL",
-      "published_at": "2026-12-28T17:42:39Z"
-    },
-    {
-      "title": "5 takeaways on Cuba strikes as Trump says ‘we’re not finished’",
-      "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
-      "source": "THE HILL",
-      "published_at": "2026-12-28T17:32:05Z"
-    },
-    {
-      "title": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-28T17:11:21Z"
+      "published_at": "2026-12-28T20:16:25Z"
     }
   ]
 }
