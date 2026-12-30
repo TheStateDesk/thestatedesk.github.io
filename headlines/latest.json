@@ -1,19 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:06:11.424500Z",
+  "generated_at": "2026-12-30T14:59:58.197931Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
     "THE HILL",
     "THE GUARDIAN",
-    "PBS NEWSHOUR",
+    "BBC NEWS",
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [
-    "BBC NEWS: no recent politics items"
+    "PBS NEWSHOUR: no recent politics items"
   ],
   "priority": [
+    {
+      "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T13:00:09Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
@@ -47,148 +62,148 @@
   ],
   "headlines": [
     {
+      "title": "El-Sayed, Andrews joining Sanders on Senate health panel",
+      "url": "https://thehill.com/homenews/senate/6307530-el-sayed-andrews-join-help-committee/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T14:41:37Z"
+    },
+    {
+      "title": "Trump’s reform will ease Head Start’s bottleneck",
+      "url": "https://thehill.com/opinion/education/6282120-trumps-reform-will-ease-head-starts-bottleneck/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T14:30:00Z"
+    },
+    {
+      "title": "Live updates: Trump pushes for ‘free Cuba,’ says Rubio is in ‘good’ talks with officials",
+      "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T14:08:26Z"
+    },
+    {
+      "title": "Mark Kelly: Cuba strikes ‘like Iran all over again’",
+      "url": "https://thehill.com/homenews/senate/6307487-mark-kelly-donald-trump-intelligence-cuba-strikes-iran-war-comparison/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T14:02:00Z"
+    },
+    {
+      "title": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T13:17:43Z"
+    },
+    {
+      "title": "A new synthetic opioid is killing on Ohio’s streets. That is a problem for Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/cychlorphine-synthetic-opioid-drug-ohio-trump",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-30T13:00:21Z"
+    },
+    {
       "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T06:32:38Z"
+      "published_at": "2026-12-30T13:00:09Z"
     },
     {
-      "title": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+      "title": "The presidential popular vote ploy is going nowhere because it’s unconstitutional",
+      "url": "https://thehill.com/opinion/campaign/6282303-progressive-democrats-ellectoral-college-bypass/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T13:00:00Z"
+    },
+    {
+      "title": "Has Trump lost heaven’s mandate?",
+      "url": "https://thehill.com/opinion/white-house/6301551-has-trump-lost-heavens-mandate/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T13:00:00Z"
+    },
+    {
+      "title": "Panetta: Trump military actions ‘a message of weakness to the world’",
+      "url": "https://thehill.com/homenews/administration/6307436-leon-panetta-donald-trump-military-actions-fallout/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T12:55:05Z"
+    },
+    {
+      "title": "Israel to advance settlement expansion plans in the occupied West Bank - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T06:05:58Z"
+      "published_at": "2026-12-30T12:42:09Z"
     },
     {
-      "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T05:25:21Z"
-    },
-    {
-      "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-      "url": "https://apnews.com/article/syria-israel-us-tom-barrack-negotiations-security-agreement-d3ade8f379f8c27bacf8ed87565c2b9b?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-30T05:00:38Z"
-    },
-    {
-      "title": "China blames Taiwan for betraying its own interests over US chip bill - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T04:48:32Z"
-    },
-    {
-      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-      "url": "https://apnews.com/article/military-jets-collide-tucson-arizona-6a35443f1cb5f7b9892418469c336147?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-30T04:09:37Z"
-    },
-    {
-      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T04:00:51Z"
-    },
-    {
-      "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
+      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T03:48:50Z"
+      "published_at": "2026-12-30T12:30:30Z"
     },
     {
-      "title": "Elizabeth Holmes’s new legal team has past ties to Trump",
-      "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T03:39:52Z"
-    },
-    {
-      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
+      "title": "Russia pounds Ukraine on eve of US-backed New Year truce - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T02:56:31Z"
+      "published_at": "2026-12-30T12:28:56Z"
     },
     {
-      "title": "Haley criticizes President Trump for military strikes against Cuba",
-      "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T02:31:33Z"
-    },
-    {
-      "title": "Inside the Trump circle’s scramble for the spoils of Venezuela - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmVvdjlzVFNDMEluVHd1d0VvczFfLWNfdGxoRGFZTHNSemxXdndkUmxHc2hGdXUxQVNJWk1HQUExTWN0RUNfTnhYV1BuclhQV2txQXd3V3VxcFZybWxCOHFGdE1aQnF4MnlBQVpFY3hxazFxZ0hPczRPMUoyUG1ETVZ5Z0toQnMtazNBTWtLUGRVTXhZRV9zeXliZEN2WEU?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T02:23:39Z"
-    },
-    {
-      "title": "Trump says Rubio and Cuban government having “extremely good talks”",
-      "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T02:11:17Z"
-    },
-    {
-      "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "url": "https://apnews.com/article/trump-media-lawsuit-truth-social-access-68b02853967c3d9ce7179a49639e3c48?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-30T02:09:50Z"
-    },
-    {
-      "title": "Whitmer opts into Trump-backed scholarship tax credit",
-      "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T01:05:57Z"
-    },
-    {
-      "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-29T23:30:25Z"
-    },
-    {
-      "title": "Rosario Dawson urges ban of pesticide paraquat as Trump tells EPA to expedite review",
-      "url": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/",
-      "source": "THE HILL",
-      "published_at": "2026-12-29T23:12:25Z"
-    },
-    {
-      "title": "Judge says paid access to Trump's social media posts likely unconstitutional - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-29T23:07:56Z"
-    },
-    {
-      "title": "Trump holds Shield of the Americas meeting: What to know",
-      "url": "https://thehill.com/homenews/administration/6307030-trump-shield-americas-leaders-meet/",
-      "source": "THE HILL",
-      "published_at": "2026-12-29T23:07:39Z"
-    },
-    {
-      "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
-      "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-      "source": "THE HILL",
-      "published_at": "2026-12-29T23:05:16Z"
-    },
-    {
-      "title": "Cuba strikes raise questions for possible Rubio White House bid",
-      "url": "https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-29T22:49:58Z"
-    },
-    {
-      "title": "FAA loosens flight restrictions over Cuba following US military strikes",
-      "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
-      "source": "THE HILL",
-      "published_at": "2026-12-29T22:48:51Z"
-    },
-    {
-      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
       "source": "NPR",
-      "published_at": "2026-12-29T22:10:55Z"
+      "published_at": "2026-12-30T12:19:32Z"
     },
     {
-      "title": "Trump signs sweeping bipartisan health package into law",
-      "url": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
+      "title": "UN experts condemn US military strikes on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T12:03:14Z"
+    },
+    {
+      "title": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T12:00:03Z"
+    },
+    {
+      "title": "Why Trump’s search for an Iranian dealmaker keeps failing",
+      "url": "https://thehill.com/opinion/international/6282187-trump-iran-negotiation-failures/",
       "source": "THE HILL",
-      "published_at": "2026-12-29T22:09:15Z"
+      "published_at": "2026-12-30T12:00:00Z"
+    },
+    {
+      "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T11:51:31Z"
+    },
+    {
+      "title": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T11:10:20Z"
+    },
+    {
+      "title": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSnBQdlBvT0xnVzNOdjlESjBDcUxYRzl5cHBITFl2ZjAyYTQtcVRrOEMzOEUxNk15OEhHSjRXZmNWOUNwNXByRldWTVhEby04aGg5NG9PVURoR1RpM2cxQXozTERmVWZnX3hVdlN2dFlJM3JheDYtOHhvZDVyRnJTMWdWXy1GRUdXWlFXQTVtUkJrbXNFTWdNTXdlbXk1bFRnYllFRFY4dzZuSXZnd1JhdE9GSl9lWnZjSVpzbU5lS3dnaFdBamRaUHhKWFRvWXpKeEFPVw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T11:00:52Z"
+    },
+    {
+      "title": "Castor lays out Democrats’ healthcare agenda in new Congress",
+      "url": "https://thehill.com/policy/healthcare/6291654-castor-house-health-subcommittee-plans/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T11:00:00Z"
+    },
+    {
+      "title": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T10:23:23Z"
+    },
+    {
+      "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+      "url": "https://apnews.com/article/china-us-military-report-taiwan-pentagon-report-28b02624fff6da232ee2d16468519cfe?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-30T10:16:20Z"
+    },
+    {
+      "title": "How the social safety net has shrunk under Trump",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "source": "NPR",
+      "published_at": "2026-12-30T10:00:00Z"
     }
   ]
 }
