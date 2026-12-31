@@ -1,9 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T01:53:09.532212Z",
+  "generated_at": "2026-12-31T09:14:22.708255Z",
   "sources_checked": 8,
   "sources_reporting": [
-    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
@@ -11,8 +10,25 @@
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [],
+  "source_warnings": [
+    "NPR: no recent politics items"
+  ],
   "priority": [
+    {
+      "title": "Oil prices up over 4% after report that US is weighing new Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T08:32:08Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
       "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
@@ -54,6 +70,114 @@
   ],
   "headlines": [
     {
+      "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T08:55:57Z"
+    },
+    {
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T08:34:27Z"
+    },
+    {
+      "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T08:33:53Z"
+    },
+    {
+      "title": "Oil prices up over 4% after report that US is weighing new Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T08:32:08Z"
+    },
+    {
+      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T07:55:32Z"
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://apnews.com/article/russia-ukraine-war-ceasefire-prisoner-exchange-bd174b4676c52a669054ea42af13f14a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-31T07:45:03Z"
+    },
+    {
+      "title": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T07:38:56Z"
+    },
+    {
+      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T07:22:21Z"
+    },
+    {
+      "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-31T07:00:43Z"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T06:48:38Z"
+    },
+    {
+      "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T05:42:44Z"
+    },
+    {
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T05:21:38Z"
+    },
+    {
+      "title": "Is it all going to get worse for Trump? 2027 predictions – podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/31/is-it-all-going-to-get-worse-for-trump-2027-predictions-podcast",
+      "source": "THE GUARDIAN",
+      "published_at": "2026-12-31T05:00:43Z"
+    },
+    {
+      "title": "Trump signs order to end money transfers to Somalia from US - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T04:40:55Z"
+    },
+    {
+      "title": "Trump weighing resumption of major military strikes on Iran: Report",
+      "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-31T03:36:32Z"
+    },
+    {
+      "title": "China's factory slump persists in December as demand sags - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T03:24:05Z"
+    },
+    {
+      "title": "Malaysia's UMNO delays decision on remaining in government to January - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmIzQUZUQlpmZ2RjYzVWQjBqUFJieUstRVhVOEpncFlMV18xODJGa0FKWklQeFdZcUdnUi02dE5pRkxfNDg0NFlQeW5qcVVkQ19RMHlSeGY1NWJiWDR6aXRDbWRvMjZPVzlISUk2RFZscklOZ1VXV2tBd253dVdVVXVTY0JMTF9BRXZadGdudnlFNjFnM1oxRmFnQTE0anBWSVlZdno5VXpfNlhMQ1YyaVdpQms?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T02:11:42Z"
+    },
+    {
+      "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T01:11:12Z"
+    },
+    {
       "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTBmaUxLdVItaXd1YVpCRGRNTjlIWWlVREpIeTFkMk9LMXhMTlU0bTh4ZXpQcTlzN3ZLaWd4Z1lXMGFINmg1VjV4aUxodVpMTXNqN0ZrbXhsc1hOM0YzZldDQVhNaUFKcHY4OHpQNkpGdjA4V3VPdS1YTkpXQmg4c2R5R0E1YzhIRlhLRlpkVVhkZ0tla0dacWRUb1RTd1VPR3BKVjdmeWhET3gtZzY0NHJsSkdxMUhVb3FjbG95TlBReXhFenhn?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
@@ -66,10 +190,10 @@
       "published_at": "2026-12-31T00:47:30Z"
     },
     {
-      "title": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T00:03:40Z"
+      "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+      "url": "https://apnews.com/article/trump-dc-projects-planning-commission-meeting-8f9d35965a289b3a2301c496a3626b12?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-31T00:45:08Z"
     },
     {
       "title": "Some cargo, charter flights return to Havana after US military strikes - Reuters",
@@ -88,114 +212,6 @@
       "url": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/",
       "source": "THE HILL",
       "published_at": "2026-12-30T23:07:42Z"
-    },
-    {
-      "title": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments",
-      "url": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T23:01:22Z"
-    },
-    {
-      "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T22:57:15Z"
-    },
-    {
-      "title": "Federal Reserve meeting minutes point to more rate hikes",
-      "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T22:53:38Z"
-    },
-    {
-      "title": "‘This veto is a betrayal’: Boebert slams Trump on Colorado water pipeline",
-      "url": "https://thehill.com/policy/energy-environment/6308978-boebert-trump-veto-colorado-water-pipeline/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T22:50:39Z"
-    },
-    {
-      "title": "Trump’s drug czar: Military action against Mexican cartels ‘can come at any time’",
-      "url": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T22:43:15Z"
-    },
-    {
-      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-      "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2026-12-30T22:41:30Z"
-    },
-    {
-      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T22:33:13Z"
-    },
-    {
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T22:23:13Z"
-    },
-    {
-      "title": "Federal judge declines to block meeting with votes on Trump’s DC projects",
-      "url": "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T22:22:49Z"
-    },
-    {
-      "title": "Iranian state media carry video threatening Trump shooting - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T22:13:20Z"
-    },
-    {
-      "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
-      "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T21:47:15Z"
-    },
-    {
-      "title": "Democrats criticize DSA statement praising Cuban government",
-      "url": "https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T21:33:08Z"
-    },
-    {
-      "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as ‘alternative’ to US imperialism as Dems prepare to take majorities",
-      "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T21:12:07Z"
-    },
-    {
-      "title": "Tillis: Trump’s ‘wars of choice’ a ‘recipe for another disaster’ in 2028 election",
-      "url": "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T20:57:48Z"
-    },
-    {
-      "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T20:55:49Z"
-    },
-    {
-      "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
-      "url": "https://thehill.com/policy/energy-environment/6308733-trump-vetoes-boebert-colorado-water-bill-permitting-reform/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T20:54:55Z"
-    },
-    {
-      "title": "Melania Trump shares retraction notice of story quoting tennis legend",
-      "url": "https://thehill.com/homenews/administration/6308653-melania-trump-sportskeeda-retraction/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T20:44:12Z"
-    },
-    {
-      "title": "Jan. 6 report from House GOP says pipe bombs were ‘critical diversion,’ finds fault with FBI, Secret Service, DOD",
-      "url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T20:30:06Z"
     }
   ]
 }
