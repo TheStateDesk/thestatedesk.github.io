@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T21:12:56.197693Z",
+  "generated_at": "2026-12-31T01:53:09.532212Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -13,6 +13,25 @@
   ],
   "source_warnings": [],
   "priority": [
+    {
+      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+      "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-31T00:47:30Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        },
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
     {
       "title": "Trump designates site of Tulsa race massacre as a national monument",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
@@ -35,6 +54,114 @@
   ],
   "headlines": [
     {
+      "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTBmaUxLdVItaXd1YVpCRGRNTjlIWWlVREpIeTFkMk9LMXhMTlU0bTh4ZXpQcTlzN3ZLaWd4Z1lXMGFINmg1VjV4aUxodVpMTXNqN0ZrbXhsc1hOM0YzZldDQVhNaUFKcHY4OHpQNkpGdjA4V3VPdS1YTkpXQmg4c2R5R0E1YzhIRlhLRlpkVVhkZ0tla0dacWRUb1RTd1VPR3BKVjdmeWhET3gtZzY0NHJsSkdxMUhVb3FjbG95TlBReXhFenhn?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T00:59:43Z"
+    },
+    {
+      "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+      "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2026-12-31T00:47:30Z"
+    },
+    {
+      "title": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T00:03:40Z"
+    },
+    {
+      "title": "Some cargo, charter flights return to Havana after US military strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T23:57:08Z"
+    },
+    {
+      "title": "DeSantis says ‘the worst Democrat’ would win over ‘your favorite Republican’ if presidential election held now",
+      "url": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T23:40:13Z"
+    },
+    {
+      "title": "Trump reinstates Minnesota mining leases canceled by Biden",
+      "url": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T23:07:42Z"
+    },
+    {
+      "title": "Khanna calls out lack of ‘anti-war voices’ in Senate committee assignments",
+      "url": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T23:01:22Z"
+    },
+    {
+      "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
+      "url": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T22:57:15Z"
+    },
+    {
+      "title": "Federal Reserve meeting minutes point to more rate hikes",
+      "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T22:53:38Z"
+    },
+    {
+      "title": "‘This veto is a betrayal’: Boebert slams Trump on Colorado water pipeline",
+      "url": "https://thehill.com/policy/energy-environment/6308978-boebert-trump-veto-colorado-water-pipeline/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T22:50:39Z"
+    },
+    {
+      "title": "Trump’s drug czar: Military action against Mexican cartels ‘can come at any time’",
+      "url": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T22:43:15Z"
+    },
+    {
+      "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+      "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2026-12-30T22:41:30Z"
+    },
+    {
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T22:33:13Z"
+    },
+    {
+      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T22:23:13Z"
+    },
+    {
+      "title": "Federal judge declines to block meeting with votes on Trump’s DC projects",
+      "url": "https://thehill.com/regulation/court-battles/6308917-trump-construction-projects-ncpc-federal-judge-ruling/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T22:22:49Z"
+    },
+    {
+      "title": "Iranian state media carry video threatening Trump shooting - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T22:13:20Z"
+    },
+    {
+      "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
+      "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T21:47:15Z"
+    },
+    {
+      "title": "Democrats criticize DSA statement praising Cuban government",
+      "url": "https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise/",
+      "source": "THE HILL",
+      "published_at": "2026-12-30T21:33:08Z"
+    },
+    {
       "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as ‘alternative’ to US imperialism as Dems prepare to take majorities",
       "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
       "source": "THE HILL",
@@ -45,6 +172,12 @@
       "url": "https://thehill.com/homenews/senate/6308692-tillis-warns-trump-military-wars/",
       "source": "THE HILL",
       "published_at": "2026-12-30T20:57:48Z"
+    },
+    {
+      "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-30T20:55:49Z"
     },
     {
       "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
@@ -63,120 +196,6 @@
       "url": "https://thehill.com/homenews/house/6308657-jan-6-report-house-gop-pipe-bombs-fbi-secret-service-dod/",
       "source": "THE HILL",
       "published_at": "2026-12-30T20:30:06Z"
-    },
-    {
-      "title": "Somalia reacts with ‘deep concern’ to Trump’s ban on money transfers",
-      "url": "https://thehill.com/homenews/administration/6308623-somalia-objects-trump-remittance-ban/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T20:15:12Z"
-    },
-    {
-      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-      "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-30T20:07:28Z"
-    },
-    {
-      "title": "Trump formally informs Congress of Cuba strikes",
-      "url": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T19:34:09Z"
-    },
-    {
-      "title": "Former Trump attorney Alina Habba reveals pregnancy",
-      "url": "https://thehill.com/blogs/in-the-know/6308435-alina-habba-pregnancy-announcement/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T19:21:57Z"
-    },
-    {
-      "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T19:21:52Z"
-    },
-    {
-      "title": "Trump signs bill banning prediction market wagers on death, military actions",
-      "url": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T19:02:42Z"
-    },
-    {
-      "title": "Cargo, charter flights return to Havana after US military strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T18:53:50Z"
-    },
-    {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-30T18:49:24Z"
-    },
-    {
-      "title": "Trump designates site of Tulsa race massacre as a national monument",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-30T18:24:29Z"
-    },
-    {
-      "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T18:08:15Z"
-    },
-    {
-      "title": "How a new federal program could give you $1K in 2027",
-      "url": "https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T18:06:43Z"
-    },
-    {
-      "title": "House Democrat: Mainstream media on Trump’s side ‘for the most part’ on impeachment",
-      "url": "https://thehill.com/homenews/house/6308299-green-accuses-media-trump-impeachment/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T17:43:17Z"
-    },
-    {
-      "title": "Bessent says US helped ground commercial flight with Iranian military aboard",
-      "url": "https://thehill.com/policy/international/6308312-scott-bessent-irgc-flight-grounded-phuket/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T17:38:35Z"
-    },
-    {
-      "title": "As Democrats vow to investigate Trump, here's what Congress can and can't do",
-      "url": "https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2026-12-30T17:32:52Z"
-    },
-    {
-      "title": "Carville calls on Democrats to launch Trump impeachment proceedings ‘pronto’",
-      "url": "https://thehill.com/the-120/6308300-democrats-plan-trump-impeachment/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T17:29:26Z"
-    },
-    {
-      "title": "Top Senate Democrat targets Trump administration’s plan to sell Red Cross HQ",
-      "url": "https://thehill.com/homenews/senate/6307929-jeff-merkley-donald-trump-red-cross-hq-sale-criticism/",
-      "source": "THE HILL",
-      "published_at": "2026-12-30T17:22:50Z"
-    },
-    {
-      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T17:11:43Z"
-    },
-    {
-      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-30T17:00:47Z"
-    },
-    {
-      "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-30T16:48:18Z"
     }
   ]
 }
