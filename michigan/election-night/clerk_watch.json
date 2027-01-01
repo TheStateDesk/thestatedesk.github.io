@@ -1,24 +1,27 @@
 {
-  "checkedAt": "2026-12-31T20:33:35.327576+00:00",
+  "checkedAt": "2027-01-01T08:25:21.562281+00:00",
   "coverage": 83,
   "purpose": "Clerk webpage and report discovery only; NOT automatic precinct vote ingestion",
   "summary": {
-    "reachable": 76,
-    "indeterminate": 5,
+    "reachable": 77,
+    "indeterminate": 4,
     "unavailable": 2,
     "resultLinks": 20,
-    "changedCounties": 1,
+    "changedCounties": 4,
     "newReportLinks": 0
   },
   "changedCounties": [
-    "Oceana"
+    "Bay",
+    "Livingston",
+    "Oceana",
+    "Shiawassee"
   ],
   "counties": {
     "Alcona": {
       "county": "Alcona",
       "sourceUrl": "https://alconacountymi.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.820796+00:00",
+      "checkedAt": "2027-01-01T08:25:07.330509+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -26,13 +29,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://alconacountymi.com/",
-      "fingerprint": "4330aef3874a70b54c13"
+      "fingerprint": "8a9d44940aeac210dd41"
     },
     "Alger": {
       "county": "Alger",
       "sourceUrl": "https://www.algercounty.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.821342+00:00",
+      "checkedAt": "2027-01-01T08:25:07.331046+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -46,7 +49,7 @@
       "county": "Allegan",
       "sourceUrl": "https://www.allegancounty.org",
       "status": "indeterminate",
-      "checkedAt": "2026-12-31T20:33:21.821622+00:00",
+      "checkedAt": "2027-01-01T08:25:07.331281+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -58,7 +61,7 @@
       "county": "Alpena",
       "sourceUrl": "https://alpenacounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.821780+00:00",
+      "checkedAt": "2027-01-01T08:25:07.331497+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -66,13 +69,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://alpenacounty.org/",
-      "fingerprint": "051e0e517993ff14f1cf"
+      "fingerprint": "8a6edb19bbb8d0579825"
     },
     "Antrim": {
       "county": "Antrim",
       "sourceUrl": "https://www.antrimcounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.822040+00:00",
+      "checkedAt": "2027-01-01T08:25:07.331690+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -86,7 +89,7 @@
       "county": "Arenac",
       "sourceUrl": "https://www.arenaccountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.822311+00:00",
+      "checkedAt": "2027-01-01T08:25:07.331855+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -94,13 +97,13 @@
       "lastChanged": "2026-11-04T12:46:39.208095+00:00",
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.arenaccountymi.gov/",
-      "fingerprint": "1d18adac22338aa3c4a3"
+      "fingerprint": "e4d76be4e30ccb659ead"
     },
     "Baraga": {
       "county": "Baraga",
       "sourceUrl": "https://keweenawbay.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.822469+00:00",
+      "checkedAt": "2027-01-01T08:25:07.332016+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -108,13 +111,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://keweenawbay.org/",
-      "fingerprint": "7a62a925ae291c719b9b"
+      "fingerprint": "54a1167b379e98095db2"
     },
     "Barry": {
       "county": "Barry",
       "sourceUrl": "https://www.barrycounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.822939+00:00",
+      "checkedAt": "2027-01-01T08:25:07.332175+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -128,7 +131,7 @@
       "county": "Bay",
       "sourceUrl": "https://www.baycountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.824473+00:00",
+      "checkedAt": "2027-01-01T08:25:07.332431+00:00",
       "reportLinks": [
         {
           "title": "Potential November 2026 result report",
@@ -140,18 +143,18 @@
         }
       ],
       "newLinks": [],
-      "changed": false,
-      "changeKind": "none",
-      "lastChanged": "2026-12-23T23:44:07.137549+00:00",
+      "changed": true,
+      "changeKind": "page_modified",
+      "lastChanged": "2027-01-01T08:25:07.332431+00:00",
       "note": "2026 result links discovered; vote totals unverified",
       "inspectedUrl": "https://www.baycountymi.gov/departments/clerk/elections/election_results.php",
-      "fingerprint": "07517ee39f1b3739730b"
+      "fingerprint": "33d0e1ea017beac53846"
     },
     "Benzie": {
       "county": "Benzie",
       "sourceUrl": "https://www.benzieco.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:21.824727+00:00",
+      "checkedAt": "2027-01-01T08:25:07.332615+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -165,7 +168,7 @@
       "county": "Berrien",
       "sourceUrl": "https://www.berriencounty.org",
       "status": "indeterminate",
-      "checkedAt": "2026-12-31T20:33:22.026233+00:00",
+      "checkedAt": "2027-01-01T08:25:07.555565+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -177,7 +180,7 @@
       "county": "Branch",
       "sourceUrl": "https://www.countyofbranch.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.034088+00:00",
+      "checkedAt": "2027-01-01T08:25:07.614546+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -191,7 +194,7 @@
       "county": "Calhoun",
       "sourceUrl": "https://www.calhouncountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.040174+00:00",
+      "checkedAt": "2027-01-01T08:25:07.662385+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -205,7 +208,7 @@
       "county": "Cass",
       "sourceUrl": "https://www.casscountymi.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.120772+00:00",
+      "checkedAt": "2027-01-01T08:25:07.695814+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -213,13 +216,13 @@
       "lastChanged": "2026-11-02T22:20:56.949438+00:00",
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.casscountymi.org/",
-      "fingerprint": "f3c37262795b049309d5"
+      "fingerprint": "a93902c0b9b0ec5449ed"
     },
     "Charlevoix": {
       "county": "Charlevoix",
       "sourceUrl": "https://www.charlevoixcounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.193801+00:00",
+      "checkedAt": "2027-01-01T08:25:07.741881+00:00",
       "reportLinks": [
         {
           "title": "Statement of Votes Cast (Totals include Early Voting Numbers)",
@@ -238,7 +241,7 @@
       "county": "Cheboygan",
       "sourceUrl": "https://www.cheboygancounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.224740+00:00",
+      "checkedAt": "2027-01-01T08:25:07.744562+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -246,13 +249,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.cheboygancounty.net/",
-      "fingerprint": "0fbe37553239be3bfaa9"
+      "fingerprint": "53c75f8b0c6a10f98055"
     },
     "Chippewa": {
       "county": "Chippewa",
       "sourceUrl": "https://www.chippewacountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.230621+00:00",
+      "checkedAt": "2027-01-01T08:25:07.795979+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -260,13 +263,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.chippewacountymi.gov/",
-      "fingerprint": "b8bf13fc23097f359073"
+      "fingerprint": "88652addbd36b232fb94"
     },
     "Clare": {
       "county": "Clare",
       "sourceUrl": "https://www.clareclerkrod.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.383186+00:00",
+      "checkedAt": "2027-01-01T08:25:07.857761+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -280,7 +283,7 @@
       "county": "Clinton",
       "sourceUrl": "https://www.clinton-county.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.437667+00:00",
+      "checkedAt": "2027-01-01T08:25:07.872767+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -294,7 +297,7 @@
       "county": "Crawford",
       "sourceUrl": "https://www.crawfordco.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.463772+00:00",
+      "checkedAt": "2027-01-01T08:25:07.957289+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -302,13 +305,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://crawfordco.org/",
-      "fingerprint": "24f68316b98e89fd39af"
+      "fingerprint": "71b21ebecfa196625852"
     },
     "Delta": {
       "county": "Delta",
       "sourceUrl": "https://deltacountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.559737+00:00",
+      "checkedAt": "2027-01-01T08:25:07.958914+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -322,7 +325,7 @@
       "county": "Dickinson",
       "sourceUrl": "https://www.dickinsoncountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.564232+00:00",
+      "checkedAt": "2027-01-01T08:25:07.976205+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -336,7 +339,7 @@
       "county": "Eaton",
       "sourceUrl": "https://www.eatoncounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.602778+00:00",
+      "checkedAt": "2027-01-01T08:25:08.039828+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -344,13 +347,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.eatoncounty.org/",
-      "fingerprint": "c6e89484383ae45a8c8c"
+      "fingerprint": "e76dea03e49967f93a06"
     },
     "Emmet": {
       "county": "Emmet",
       "sourceUrl": "https://www.emmetcounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.683587+00:00",
+      "checkedAt": "2027-01-01T08:25:08.072049+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -364,7 +367,7 @@
       "county": "Genesee",
       "sourceUrl": "https://www.geneseecountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:22.697048+00:00",
+      "checkedAt": "2027-01-01T08:25:08.314378+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -378,7 +381,7 @@
       "county": "Gladwin",
       "sourceUrl": "https://gladwincounty-mi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.000746+00:00",
+      "checkedAt": "2027-01-01T08:25:08.441763+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -392,7 +395,7 @@
       "county": "Gogebic",
       "sourceUrl": "https://www.gogebic.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.010224+00:00",
+      "checkedAt": "2027-01-01T08:25:08.466092+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -406,7 +409,7 @@
       "county": "Grand Traverse",
       "sourceUrl": "https://www.gtcountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.055040+00:00",
+      "checkedAt": "2027-01-01T08:25:08.571050+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -414,13 +417,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.gtcountymi.gov/",
-      "fingerprint": "64c71aba39b6107f99dc"
+      "fingerprint": "3b092e34dad568801255"
     },
     "Gratiot": {
       "county": "Gratiot",
       "sourceUrl": "https://www.gratiotmi.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.155651+00:00",
+      "checkedAt": "2027-01-01T08:25:08.736580+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -428,13 +431,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.gratiotmi.com/",
-      "fingerprint": "683e538b6ca19bd163c2"
+      "fingerprint": "5630690f2d12a02ad588"
     },
     "Hillsdale": {
       "county": "Hillsdale",
       "sourceUrl": "https://www.hillsdalecounty.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.186458+00:00",
+      "checkedAt": "2027-01-01T08:25:08.750996+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -448,7 +451,7 @@
       "county": "Houghton",
       "sourceUrl": "https://www.houghtoncounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.315562+00:00",
+      "checkedAt": "2027-01-01T08:25:08.775673+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -462,7 +465,7 @@
       "county": "Huron",
       "sourceUrl": "https://www.co.huron.mi.us",
       "status": "unavailable",
-      "checkedAt": "2026-12-31T20:33:23.373560+00:00",
+      "checkedAt": "2027-01-01T08:25:08.945638+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -474,7 +477,7 @@
       "county": "Ingham",
       "sourceUrl": "https://clerk.ingham.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.389821+00:00",
+      "checkedAt": "2027-01-01T08:25:09.005919+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -488,7 +491,7 @@
       "county": "Ionia",
       "sourceUrl": "https://ioniacounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.423744+00:00",
+      "checkedAt": "2027-01-01T08:25:09.085965+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -496,13 +499,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://ioniacounty.org/",
-      "fingerprint": "1d638cd52fed90cfc160"
+      "fingerprint": "603116ad0694ac66802b"
     },
     "Iosco": {
       "county": "Iosco",
       "sourceUrl": "https://iosco.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.499342+00:00",
+      "checkedAt": "2027-01-01T08:25:09.111824+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -516,7 +519,7 @@
       "county": "Iron",
       "sourceUrl": "https://ironmi.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.607151+00:00",
+      "checkedAt": "2027-01-01T08:25:09.112392+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -524,13 +527,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://ironmi.com/",
-      "fingerprint": "ee29d7efa94d4eb6e0e2"
+      "fingerprint": "35bd79312391f7ba8ec3"
     },
     "Isabella": {
       "county": "Isabella",
       "sourceUrl": "https://www.isabellacounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.628339+00:00",
+      "checkedAt": "2027-01-01T08:25:09.172829+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -538,13 +541,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.isabellacounty.org/",
-      "fingerprint": "b177a8c5f92d8ba4f275"
+      "fingerprint": "209290d932c154018441"
     },
     "Jackson": {
       "county": "Jackson",
       "sourceUrl": "https://www.co.jackson.mi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.706479+00:00",
+      "checkedAt": "2027-01-01T08:25:09.215166+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -552,13 +555,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.mijackson.org/",
-      "fingerprint": "be49b18c932b4612442c"
+      "fingerprint": "883f2798ec60d6f99a5a"
     },
     "Kalamazoo": {
       "county": "Kalamazoo",
       "sourceUrl": "https://www.kalcounty.gov",
       "status": "indeterminate",
-      "checkedAt": "2026-12-31T20:33:23.717975+00:00",
+      "checkedAt": "2027-01-01T08:25:09.247738+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -570,7 +573,7 @@
       "county": "Kalkaska",
       "sourceUrl": "https://www.kalkaskacounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.770538+00:00",
+      "checkedAt": "2027-01-01T08:25:09.316837+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -584,7 +587,7 @@
       "county": "Kent",
       "sourceUrl": "https://app.enhancedvoting.com/results/public/kent-county-mi/elections/11032026_20261005115447",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.781401+00:00",
+      "checkedAt": "2027-01-01T08:25:09.367336+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -598,7 +601,7 @@
       "county": "Keweenaw",
       "sourceUrl": "https://keweenawcountyonline.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.813707+00:00",
+      "checkedAt": "2027-01-01T08:25:09.385237+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -606,13 +609,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://keweenawcountyonline.org/",
-      "fingerprint": "d28a4e3d0343e25470a9"
+      "fingerprint": "3b45de3b76ab2c435ee9"
     },
     "Lake": {
       "county": "Lake",
       "sourceUrl": "https://lakecountymi.gov/clerk/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.830941+00:00",
+      "checkedAt": "2027-01-01T08:25:09.440705+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -626,7 +629,7 @@
       "county": "Lapeer",
       "sourceUrl": "https://www.lapeercountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.839575+00:00",
+      "checkedAt": "2027-01-01T08:25:09.454178+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -634,13 +637,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.lapeercountymi.gov/",
-      "fingerprint": "1340a95b326f5a4c74bb"
+      "fingerprint": "e964e397130cf66aaf07"
     },
     "Leelanau": {
       "county": "Leelanau",
       "sourceUrl": "https://www.leelanau.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.875414+00:00",
+      "checkedAt": "2027-01-01T08:25:09.481599+00:00",
       "reportLinks": [
         {
           "title": "Official November 3, 2009 Special Election",
@@ -703,7 +706,7 @@
       "county": "Lenawee",
       "sourceUrl": "https://www.electionlenawee.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.884328+00:00",
+      "checkedAt": "2027-01-01T08:25:09.510282+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -717,7 +720,7 @@
       "county": "Livingston",
       "sourceUrl": "https://milivcounty.gov/elections/election-results/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.912574+00:00",
+      "checkedAt": "2027-01-01T08:25:09.549218+00:00",
       "reportLinks": [
         {
           "title": "Statement of Votes Cast Report",
@@ -725,18 +728,18 @@
         }
       ],
       "newLinks": [],
-      "changed": false,
-      "changeKind": "none",
-      "lastChanged": "2026-12-29T20:48:17.381908+00:00",
+      "changed": true,
+      "changeKind": "page_modified",
+      "lastChanged": "2027-01-01T08:25:09.549218+00:00",
       "note": "2026 result links discovered; vote totals unverified",
       "inspectedUrl": "https://milivcounty.gov/elections/election-results/",
-      "fingerprint": "4f263de7888b25c7a745"
+      "fingerprint": "0f446b80e277de56a0cb"
     },
     "Luce": {
       "county": "Luce",
       "sourceUrl": "https://www.lucecountymi.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:23.938157+00:00",
+      "checkedAt": "2027-01-01T08:25:09.582153+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -750,7 +753,7 @@
       "county": "Mackinac",
       "sourceUrl": "https://www.mackinaccounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.006984+00:00",
+      "checkedAt": "2027-01-01T08:25:09.671364+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -764,7 +767,7 @@
       "county": "Macomb",
       "sourceUrl": "https://www.macombgov.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.046060+00:00",
+      "checkedAt": "2027-01-01T08:25:09.714077+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -772,13 +775,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.macombgov.org/",
-      "fingerprint": "278b4ff56b1a09d5ae8c"
+      "fingerprint": "38d327908a77200c1a81"
     },
     "Manistee": {
       "county": "Manistee",
       "sourceUrl": "https://www.manisteecountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.082693+00:00",
+      "checkedAt": "2027-01-01T08:25:09.767807+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -786,13 +789,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.manisteecountymi.gov/",
-      "fingerprint": "ee7a064d464330a1f6ac"
+      "fingerprint": "7e7dd96ae7b606402d4a"
     },
     "Marquette": {
       "county": "Marquette",
       "sourceUrl": "https://www.co.marquette.mi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.091716+00:00",
+      "checkedAt": "2027-01-01T08:25:09.823835+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -806,7 +809,7 @@
       "county": "Mason",
       "sourceUrl": "https://www.masoncounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.147362+00:00",
+      "checkedAt": "2027-01-01T08:25:09.907189+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -814,13 +817,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.masoncounty.net/",
-      "fingerprint": "a7ab721657393d80e28b"
+      "fingerprint": "018857da80425315504d"
     },
     "Mecosta": {
       "county": "Mecosta",
       "sourceUrl": "https://www.mecostacounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.148802+00:00",
+      "checkedAt": "2027-01-01T08:25:09.929389+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -828,13 +831,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.mecostacounty.org/",
-      "fingerprint": "b7dbc7e4e6d6a7637f5c"
+      "fingerprint": "768722dee8565fb91e52"
     },
     "Menominee": {
       "county": "Menominee",
       "sourceUrl": "https://www.menomineecounty.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.169943+00:00",
+      "checkedAt": "2027-01-01T08:25:09.945415+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -842,13 +845,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.menomineecountymi.gov/",
-      "fingerprint": "04c3a94fe48d2a3644a8"
+      "fingerprint": "41a686ebbac82e770d61"
     },
     "Midland": {
       "county": "Midland",
       "sourceUrl": "https://midlandcountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.192911+00:00",
+      "checkedAt": "2027-01-01T08:25:09.955659+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -856,13 +859,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://midlandcountymi.gov/",
-      "fingerprint": "9843f96c7ab8ff6d90e1"
+      "fingerprint": "a0e78e69be196ba5899e"
     },
     "Missaukee": {
       "county": "Missaukee",
       "sourceUrl": "https://www.missaukee.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.201350+00:00",
+      "checkedAt": "2027-01-01T08:25:09.987593+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -876,7 +879,7 @@
       "county": "Monroe",
       "sourceUrl": "https://www.co.monroe.mi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.237186+00:00",
+      "checkedAt": "2027-01-01T08:25:10.083769+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -884,13 +887,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.co.monroe.mi.us/",
-      "fingerprint": "6d7e932e75ffde3f4e19"
+      "fingerprint": "ec21f899ba0b89a0b38b"
     },
     "Montcalm": {
       "county": "Montcalm",
       "sourceUrl": "https://www.montcalm.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.376305+00:00",
+      "checkedAt": "2027-01-01T08:25:10.094094+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -898,25 +901,27 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.montcalm.us/",
-      "fingerprint": "1a981f48c8f5ae82bf2f"
+      "fingerprint": "75b7f4d01723176e2ee9"
     },
     "Montmorency": {
       "county": "Montmorency",
-      "sourceUrl": "https://www.montcounty.org",
-      "status": "indeterminate",
-      "checkedAt": "2026-12-31T20:33:24.443964+00:00",
+      "sourceUrl": "https://www.montcounty.org/",
+      "status": "reachable",
+      "checkedAt": "2027-01-01T08:25:10.212313+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
       "changeKind": "none",
       "lastChanged": null,
-      "note": "HTTP 429; automated access may differ from a browser"
+      "note": "Public page responds; no qualifying 2026 result links exposed",
+      "inspectedUrl": "https://www.montcounty.org/election-information.html",
+      "fingerprint": "fff169aecb269876300b"
     },
     "Muskegon": {
       "county": "Muskegon",
       "sourceUrl": "https://co.muskegon.mi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.487139+00:00",
+      "checkedAt": "2027-01-01T08:25:10.292248+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -924,13 +929,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://co.muskegon.mi.us/",
-      "fingerprint": "3e698cf3e7e4b376f5cf"
+      "fingerprint": "cfa6857bb92ef05ed67e"
     },
     "Newaygo": {
       "county": "Newaygo",
       "sourceUrl": "https://www.newaygocountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.493303+00:00",
+      "checkedAt": "2027-01-01T08:25:10.327495+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -938,13 +943,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.newaygocountymi.gov/",
-      "fingerprint": "7a119352becec88c937b"
+      "fingerprint": "b7528d526b5abdb2b658"
     },
     "Oakland": {
       "county": "Oakland",
       "sourceUrl": "https://elections.oaklandcountymi.gov/government/clerk-register-of-deeds/elections-voting",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.528780+00:00",
+      "checkedAt": "2027-01-01T08:25:10.333999+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -958,7 +963,7 @@
       "county": "Oceana",
       "sourceUrl": "https://oceana.mi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.551175+00:00",
+      "checkedAt": "2027-01-01T08:25:10.435222+00:00",
       "reportLinks": [
         {
           "title": "Official Statement of Votes Cast – November 3, 2026",
@@ -968,16 +973,16 @@
       "newLinks": [],
       "changed": true,
       "changeKind": "page_modified",
-      "lastChanged": "2026-12-31T20:33:24.551175+00:00",
+      "lastChanged": "2027-01-01T08:25:10.435222+00:00",
       "note": "2026 result links discovered; vote totals unverified",
       "inspectedUrl": "https://oceana.mi.us/departments/county-clerk/elections/election-results/",
-      "fingerprint": "ca77628740ce3d971bef"
+      "fingerprint": "722c555d1ed90c73d006"
     },
     "Ogemaw": {
       "county": "Ogemaw",
       "sourceUrl": "https://www.ocmi.us/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.587526+00:00",
+      "checkedAt": "2027-01-01T08:25:10.536269+00:00",
       "reportLinks": [
         {
           "title": "November 3, 2026 Election Results",
@@ -996,7 +1001,7 @@
       "county": "Ontonagon",
       "sourceUrl": "https://ontonagoncounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.636792+00:00",
+      "checkedAt": "2027-01-01T08:25:10.629307+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1010,7 +1015,7 @@
       "county": "Osceola",
       "sourceUrl": "https://www.osceola-county.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.644443+00:00",
+      "checkedAt": "2027-01-01T08:25:10.653608+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1024,7 +1029,7 @@
       "county": "Oscoda",
       "sourceUrl": "https://www.oscodacountymi.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.661539+00:00",
+      "checkedAt": "2027-01-01T08:25:10.662977+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1032,13 +1037,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.oscodacountymi.com/",
-      "fingerprint": "ed685eb799ca4eb49590"
+      "fingerprint": "05082587e63b23e98f53"
     },
     "Otsego": {
       "county": "Otsego",
       "sourceUrl": "https://www.otsegocountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.709257+00:00",
+      "checkedAt": "2027-01-01T08:25:10.719521+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1046,13 +1051,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.otsegocountymi.gov/",
-      "fingerprint": "93717fd525fdb0d09a0d"
+      "fingerprint": "471663a38953f9e00a3d"
     },
     "Ottawa": {
       "county": "Ottawa",
       "sourceUrl": "https://miottawa.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.804959+00:00",
+      "checkedAt": "2027-01-01T08:25:10.739331+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1066,7 +1071,7 @@
       "county": "Presque Isle",
       "sourceUrl": "https://presqueislecounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.879052+00:00",
+      "checkedAt": "2027-01-01T08:25:10.814816+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1080,7 +1085,7 @@
       "county": "Roscommon",
       "sourceUrl": "https://www.roscommoncounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.887208+00:00",
+      "checkedAt": "2027-01-01T08:25:10.940803+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1088,13 +1093,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.roscommoncounty.net/",
-      "fingerprint": "5647fb607ffca0023782"
+      "fingerprint": "b831f01a6d95f2dfa074"
     },
     "Saginaw": {
       "county": "Saginaw",
       "sourceUrl": "https://www.saginawcounty.com/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.893327+00:00",
+      "checkedAt": "2027-01-01T08:25:11.002159+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1102,13 +1107,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://www.saginawcountymi.gov/",
-      "fingerprint": "ebf1bc90ebdb333cd7d6"
+      "fingerprint": "21ac67fad16bb8e294b0"
     },
     "Sanilac": {
       "county": "Sanilac",
       "sourceUrl": "https://www.sanilaccounty.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.922264+00:00",
+      "checkedAt": "2027-01-01T08:25:11.021127+00:00",
       "reportLinks": [
         {
           "title": "Election Results Learn More",
@@ -1127,7 +1132,7 @@
       "county": "Schoolcraft",
       "sourceUrl": "https://www.schoolcraftcounty.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.981765+00:00",
+      "checkedAt": "2027-01-01T08:25:11.032158+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1141,7 +1146,7 @@
       "county": "Shiawassee",
       "sourceUrl": "https://shiawassee.net/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:24.997870+00:00",
+      "checkedAt": "2027-01-01T08:25:11.114586+00:00",
       "reportLinks": [
         {
           "title": "November 2026 Statement of Votes Cast",
@@ -1149,18 +1154,18 @@
         }
       ],
       "newLinks": [],
-      "changed": false,
-      "changeKind": "none",
-      "lastChanged": "2026-11-13T20:29:55.195057+00:00",
+      "changed": true,
+      "changeKind": "page_modified",
+      "lastChanged": "2027-01-01T08:25:11.114586+00:00",
       "note": "2026 result links discovered; vote totals unverified",
       "inspectedUrl": "https://shiawassee.net/county-clerk/election-results/",
-      "fingerprint": "91f9a3f1e29ba67fcb4e"
+      "fingerprint": "73031bb70d6af417f3b0"
     },
     "St. Clair": {
       "county": "St. Clair",
       "sourceUrl": "https://stclaircountyclerk.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:25.048073+00:00",
+      "checkedAt": "2027-01-01T08:25:11.170802+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1168,13 +1173,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://stclaircountyclerk.org/",
-      "fingerprint": "442e12164021f8d2233c"
+      "fingerprint": "aa49cff384dd961a87a7"
     },
     "St. Joseph": {
       "county": "St. Joseph",
       "sourceUrl": "https://stjosephcountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:25.054754+00:00",
+      "checkedAt": "2027-01-01T08:25:11.267604+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1182,13 +1187,13 @@
       "lastChanged": null,
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://stjosephcountymi.gov/",
-      "fingerprint": "d9ac17434fde94144043"
+      "fingerprint": "5972fe7f610d27546275"
     },
     "Tuscola": {
       "county": "Tuscola",
       "sourceUrl": "https://www.tuscolacounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:25.241030+00:00",
+      "checkedAt": "2027-01-01T08:25:11.328922+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1202,7 +1207,7 @@
       "county": "Van Buren",
       "sourceUrl": "https://www.vanburencountymi.gov/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:25.247556+00:00",
+      "checkedAt": "2027-01-01T08:25:11.344748+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1210,13 +1215,13 @@
       "lastChanged": "2026-11-03T20:07:55.793501+00:00",
       "note": "Public page responds; no qualifying 2026 result links exposed",
       "inspectedUrl": "https://vanburencountymi.gov/",
-      "fingerprint": "608494772413ff524e5a"
+      "fingerprint": "f49607017be0649f9e92"
     },
     "Washtenaw": {
       "county": "Washtenaw",
       "sourceUrl": "https://www.washtenaw.org",
       "status": "indeterminate",
-      "checkedAt": "2026-12-31T20:33:25.282108+00:00",
+      "checkedAt": "2027-01-01T08:25:11.347536+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1228,7 +1233,7 @@
       "county": "Wayne",
       "sourceUrl": "https://www.waynecounty.com/elected/clerk/election-results.aspx",
       "status": "unavailable",
-      "checkedAt": "2026-12-31T20:33:25.295168+00:00",
+      "checkedAt": "2027-01-01T08:25:11.512707+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
@@ -1240,7 +1245,7 @@
       "county": "Wexford",
       "sourceUrl": "https://wexfordcounty.org/",
       "status": "reachable",
-      "checkedAt": "2026-12-31T20:33:25.358541+00:00",
+      "checkedAt": "2027-01-01T08:25:11.568176+00:00",
       "reportLinks": [],
       "newLinks": [],
       "changed": false,
