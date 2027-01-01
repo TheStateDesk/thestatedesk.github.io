@@ -1,8 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T22:48:30.086801Z",
+  "generated_at": "2027-01-01T03:42:50.855003Z",
   "sources_checked": 8,
   "sources_reporting": [
+    "NPR",
     "THE HILL",
     "THE GUARDIAN",
     "PBS NEWSHOUR",
@@ -10,9 +11,7 @@
     "AP VIA FLIPBOARD (UNOFFICIAL)",
     "REUTERS VIA GOOGLE NEWS"
   ],
-  "source_warnings": [
-    "NPR: no recent politics items"
-  ],
+  "source_warnings": [],
   "priority": [
     {
       "title": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
@@ -27,6 +26,36 @@
         }
       ],
       "priority_score": 7,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "DC planning commission approves Trump’s East Potomac Park golf course renovations",
+      "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T00:31:16Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T23:15:25Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/"
+        }
+      ],
+      "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
@@ -45,34 +74,15 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T19:33:54Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
       "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-31T19:21:24Z",
-      "source_count": 3,
+      "source_count": 2,
       "other_sources": [
         {
           "source": "PBS NEWSHOUR",
           "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision"
-        },
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/trump-aviation-safety-reforms-410c6a682ced69c37760077cb6135cde?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
@@ -98,15 +108,11 @@
       "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
       "source": "THE HILL",
       "published_at": "2026-12-31T16:58:38Z",
-      "source_count": 3,
+      "source_count": 2,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
-        },
-        {
-          "source": "BBC NEWS",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "priority_score": 5,
@@ -125,6 +131,108 @@
   ],
   "headlines": [
     {
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T02:59:49Z"
+    },
+    {
+      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T02:53:15Z"
+    },
+    {
+      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T02:16:00Z"
+    },
+    {
+      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T01:48:42Z"
+    },
+    {
+      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC NEWS",
+      "published_at": "2027-01-01T01:46:16Z"
+    },
+    {
+      "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
+      "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T01:35:29Z"
+    },
+    {
+      "title": "Cuban drones could reach Mar-a-Lago, Trump says",
+      "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T01:09:13Z"
+    },
+    {
+      "title": "Trump directs officials to use anti-communist law against those ‘involved’ with Cuban regime",
+      "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T00:33:32Z"
+    },
+    {
+      "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T00:31:24Z"
+    },
+    {
+      "title": "DC planning commission approves Trump’s East Potomac Park golf course renovations",
+      "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T00:31:16Z"
+    },
+    {
+      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T00:15:14Z"
+    },
+    {
+      "title": "Trump-backed golf course wins approval as allies rush to reshape Washington - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T00:08:58Z"
+    },
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR",
+      "published_at": "2026-12-31T23:16:36Z"
+    },
+    {
+      "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2026-12-31T23:15:25Z"
+    },
+    {
+      "title": "Bacon: ‘I think the president lives in a bubble’",
+      "url": "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
+      "source": "THE HILL",
+      "published_at": "2026-12-31T22:58:07Z"
+    },
+    {
+      "title": "Walz trading in governor’s mansion for Harvard classroom",
+      "url": "https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/",
+      "source": "THE HILL",
+      "published_at": "2026-12-31T22:57:15Z"
+    },
+    {
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR",
+      "published_at": "2026-12-31T22:52:55Z"
+    },
+    {
       "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
       "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
       "source": "THE HILL",
@@ -135,12 +243,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
       "published_at": "2026-12-31T22:09:32Z"
-    },
-    {
-      "title": "US raises tariff on Canadian passenger vehicles to 35% from 25% - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T22:05:44Z"
     },
     {
       "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
@@ -167,106 +269,10 @@
       "published_at": "2026-12-31T21:46:27Z"
     },
     {
-      "title": "Cuban military increases Havana presence days after Trump ordered strikes",
+      "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
       "url": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
       "published_at": "2026-12-31T21:35:37Z"
-    },
-    {
-      "title": "US judge rejects Trump administration bid to block Minnesota climate lawsuit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXk4N19Gc3BNcmtxcThTRU1xYTJXQnA2M0taeDVrbmFLVE1CdVdSa1ZMZ2lNMXI3Zk5XTE00ZGdZemQzZGdhUmZtLWxEaFFPN0xOWEtNYkRocXhDMVZJMS04MVhmMXJiUHVSWk5hSmU5OEFLY3NFN2lUSW9OUEN0N1FXdjNPc3Atb2pySDZqUUVJNHFRc0lPRWlSS1UyMTBNMXU5ZTZQYjYtbTZTVXQ4YVhQOVNWZWM5ZXVZSjVrZ2VnVktj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T21:34:21Z"
-    },
-    {
-      "title": "Stephen Miller says Trump’s domestic terrorism directive will be a priority in 2027",
-      "url": "https://thehill.com/homenews/administration/6310770-trump-directive-political-violence-2027-crackdown/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T21:33:14Z"
-    },
-    {
-      "title": "Scaramucci says wife ‘begged’ him not to work for Trump",
-      "url": "https://thehill.com/homenews/administration/6310804-scaramucci-wife-donald-trump-communications-director/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T21:29:29Z"
-    },
-    {
-      "title": "Trump's Washington makeover embroiled in New Year's Eve showdown - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T21:28:49Z"
-    },
-    {
-      "title": "State Department sacks employee who joined McEntee at events",
-      "url": "https://thehill.com/homenews/administration/6310777-state-department-fires-ali-motamedi/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T21:28:37Z"
-    },
-    {
-      "title": "Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate",
-      "url": "https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T21:27:34Z"
-    },
-    {
-      "title": "Trump names Zeldin acting UN ambassador in addition to EPA role",
-      "url": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T21:21:33Z"
-    },
-    {
-      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2026-12-31T21:13:59Z"
-    },
-    {
-      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T21:13:56Z"
-    },
-    {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-      "source": "THE GUARDIAN",
-      "published_at": "2026-12-31T20:27:00Z"
-    },
-    {
-      "title": "Senate Democrat questions Polymarket over ‘suspicious’ Cuba attack bets",
-      "url": "https://thehill.com/homenews/senate/6310622-blumenthal-polymarket-cuba-strikes/",
-      "source": "THE HILL",
-      "published_at": "2026-12-31T20:16:02Z"
-    },
-    {
-      "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T20:15:36Z"
-    },
-    {
-      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T20:10:27Z"
-    },
-    {
-      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T20:09:12Z"
-    },
-    {
-      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T20:06:10Z"
-    },
-    {
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2026-12-31T20:03:15Z"
     }
   ]
 }
