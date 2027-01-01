@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T12:32:41.136865Z",
+  "generated_at": "2027-01-01T20:22:18.722472Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -12,151 +12,216 @@
     "REUTERS VIA GOOGLE NEWS"
   ],
   "source_warnings": [],
-  "priority": [],
+  "priority": [
+    {
+      "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
+      "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T17:41:50Z",
+      "source_count": 3,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5"
+        },
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+        }
+      ],
+      "priority_score": 9,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T19:56:35Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "url": "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2027-01-01T17:26:11Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "PBS NEWSHOUR",
+          "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump predicts Castros will leave Cuba",
+      "url": "https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T14:24:47Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "BBC NEWS",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    }
+  ],
   "headlines": [
+    {
+      "title": "Where things stand as U.S.-Iran tensions rise again",
+      "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T20:15:39Z"
+    },
+    {
+      "title": "China threatens countermeasures after Trump signs car import ban",
+      "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T20:08:26Z"
+    },
+    {
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T19:56:35Z"
+    },
+    {
+      "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+      "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-01T19:55:31Z"
+    },
+    {
+      "title": "UK pulls embassy staff from Iran amid tensions",
+      "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T19:17:50Z"
+    },
+    {
+      "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor",
+      "url": "https://apnews.com/article/making-murderer-brendan-dassey-avery-f0c560131cbf2568693989d2b302995f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2027-01-01T18:59:05Z"
+    },
+    {
+      "title": "El-Sayed hails new Michigan governor in appearance at inauguration",
+      "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T18:36:45Z"
+    },
+    {
+      "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+      "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T18:18:36Z"
+    },
+    {
+      "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T18:15:52Z"
+    },
+    {
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2027-01-01T18:14:51Z"
+    },
+    {
+      "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T17:51:08Z"
+    },
+    {
+      "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
+      "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T17:41:50Z"
+    },
+    {
+      "title": "Live updates: Trump strikes bipartisan tone in New Year’s messages",
+      "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T17:35:00Z"
+    },
+    {
+      "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+      "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2027-01-01T17:33:59Z"
+    },
+    {
+      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "url": "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+      "published_at": "2027-01-01T17:26:11Z"
+    },
+    {
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T17:24:20Z"
+    },
     {
       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T12:22:53Z"
+      "published_at": "2027-01-01T16:48:01Z"
     },
     {
-      "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T11:16:24Z"
+      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-01T16:36:22Z"
     },
     {
-      "title": "How a Trump appointee is trying to keep power over DC projects",
-      "url": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T11:00:00Z"
-    },
-    {
-      "title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
-      "url": "https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T11:00:00Z"
-    },
-    {
-      "title": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
-      "url": "https://thehill.com/homenews/house/6310861-gen-z-is-skeptical-trumps-wars-cuba-maxwell-frost/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T11:00:00Z"
-    },
-    {
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2027-01-01T10:41:37Z"
-    },
-    {
-      "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T10:10:54Z"
-    },
-    {
-      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T08:42:31Z"
-    },
-    {
-      "title": "China vows countermeasures over US law banning Chinese cars - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T08:40:18Z"
-    },
-    {
-      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-      "source": "NPR",
-      "published_at": "2027-01-01T05:22:10Z"
-    },
-    {
-      "title": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T04:59:29Z"
-    },
-    {
-      "title": "Trump says ‘nothing imminent’ planned for Iran, but they’re ‘misbehaving’",
-      "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T03:48:24Z"
-    },
-    {
-      "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T03:05:02Z"
-    },
-    {
-      "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T02:53:15Z"
-    },
-    {
-      "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T02:45:08Z"
-    },
-    {
-      "title": "China court declares Evergrande's main property unit bankrupt - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T02:17:43Z"
-    },
-    {
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T02:16:00Z"
-    },
-    {
-      "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
-      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+      "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+      "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
       "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-01T01:48:42Z"
+      "published_at": "2027-01-01T16:31:27Z"
     },
     {
-      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-01T16:00:23Z"
+    },
+    {
+      "title": "I’ve seen how the ultra-rich avoid taxes. A wealth tax isn’t the answer.",
+      "url": "https://thehill.com/opinion/finance/6310037-taxing-wealthy-americans-fair-share/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T16:00:00Z"
+    },
+    {
+      "title": "Trump: ‘Records will be broken’ in 2027 if Democrats, GOP unify",
+      "url": "https://thehill.com/homenews/administration/6311544-trump-predicts-record-growth-2027/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T15:52:05Z"
+    },
+    {
+      "title": "Cuba says ‘responsible dialogue’ possible after Trump strikes",
+      "url": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T15:29:01Z"
+    },
+    {
+      "title": "Board advances four of Trump's controversial DC renovation projects",
       "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2027-01-01T01:46:16Z"
-    },
-    {
-      "title": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
-      "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T01:35:29Z"
-    },
-    {
-      "title": "Cuban drones could reach Mar-a-Lago, Trump says",
-      "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T01:09:13Z"
-    },
-    {
-      "title": "Trump directs officials to use anti-communist law against those ‘involved’ with Cuban regime",
-      "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T00:33:32Z"
-    },
-    {
-      "title": "DC planning commission advances Trump’s plans for East Potomac Park golf course, Lincoln Memorial",
-      "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T00:31:16Z"
-    },
-    {
-      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T00:15:14Z"
+      "published_at": "2027-01-01T15:02:17Z"
     }
   ]
 }
