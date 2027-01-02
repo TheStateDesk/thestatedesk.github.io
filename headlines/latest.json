@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T15:43:12.018930Z",
+  "generated_at": "2027-01-02T20:39:27.885994Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -14,19 +14,15 @@
   "source_warnings": [],
   "priority": [
     {
-      "title": "Watch Live: Trump holds press conference on Iran strikes",
-      "url": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T14:05:34Z",
-      "source_count": 3,
+      "title": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T19:54:01Z",
+      "source_count": 2,
       "other_sources": [
         {
-          "source": "NPR",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
-        },
-        {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran"
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/defense/6312984-trump-says-iran-supreme-leader-dead-after-us-israeli-strikes/"
         }
       ],
       "priority_score": 5,
@@ -36,27 +32,83 @@
       "title": "What we know about US and Israel's latest strikes on Iran",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2027-01-02T14:05:09Z",
-      "source_count": 4,
+      "published_at": "2027-01-02T19:24:44Z",
+      "source_count": 3,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DWFVkaWhPU1lUbmRqYzhsMWxVQVItVFpWTzVRbjUxcUZ0cUtYU0VOR3dScEFhbUszZmFPSVptMFhrblk3WHEzelBfOU56T3hKUU5HZ29WWHZ5MXFYRGNsTnpIRkNWdWM?oc=5"
         },
         {
-          "source": "PBS NEWSHOUR",
-          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
-        },
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/"
+          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
+          "url": "https://apnews.com/article/iran-khamenei-supreme-leader-war-7ba4faa78d6fde8d6901edbfe75db9ff?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
         }
       ],
       "priority_score": 5,
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "title": "Four takeaways from Trump's news conference on Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZURRTGxsZDhveWJ1d09ISzlTc1Q2ZUZWRzQwWFNDMTNEQVllYnBSMDdiWGFPc2lzeWlxTXNPVVV1OGVpcWVYWVNUaFlGUWlIZDIxazJ2QXhLZm5tWGZabjNJY1R6VmRJdU5aYVRBbHdyV2dFZ0xBV2JIUE1qeGFNNXRFZXlTUjdMZlR1X0w0OGFNdEpMTW5xcXVucw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T17:59:22Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/policy/defense/6312967-trump-defends-iran-war-press-conference-takeaways/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "What is the ‘Mother of All Bombs’ used in Iran?",
+      "url": "https://thehill.com/blogs/in-the-know/6312899-us-moab-strike-iranian-island/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T16:47:43Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "REUTERS VIA GOOGLE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-02T16:32:12Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "THE HILL",
+          "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Watch Live: Trump holds press conference on Iran strikes",
+      "url": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T14:05:34Z",
+      "source_count": 2,
+      "other_sources": [
+        {
+          "source": "NPR",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes"
+        }
+      ],
+      "priority_score": 5,
+      "note": "Potential major development; verify original reporting before publishing."
+    },
+    {
+      "title": "Trump cites threat of chemical weapons and assassination plots in justifying new Iran strikes",
       "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
       "source": "PBS NEWSHOUR",
       "published_at": "2027-01-02T13:39:22Z",
@@ -71,40 +123,10 @@
       "note": "Potential major development; verify original reporting before publishing."
     },
     {
-      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-      "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-02T13:15:23Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "THE HILL",
-          "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
-      "title": "US and Israel reignite war on Iran - Reuters - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd2VOMFRHZktteUZnV2FCODE3QmItcXZBRW5EUXItaXA4VjR3eXk2cmpvcG9HaUZqSjU0cTZKTFRiQ3hYSTlDSW1QclotNTA4MFNsQWw1Z2tZR1lia3FYZTY5bGtqY0ZHN282MUJ4b1lKU0c2LUJjMmlrTlBkWTJMei05LWlCWEFrdzRN?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T11:11:00Z",
-      "source_count": 2,
-      "other_sources": [
-        {
-          "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-          "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories"
-        }
-      ],
-      "priority_score": 5,
-      "note": "Potential major development; verify original reporting before publishing."
-    },
-    {
       "title": "US military drops 'mother of all bombs' on IRGC-held Iranian island - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKRnFER2lJb055YWFCZlhrNmZMck5VS0hhZ1E1UFhWSTB3VVRjbTcxWHpLYWVBb2ZTczlZSGU3RGhOSUhibWlkQmhud0dwamhHLTBEcmduaWstV3pn?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T07:13:07Z",
+      "published_at": "2027-01-02T10:20:56Z",
       "source_count": 2,
       "other_sources": [
         {
@@ -118,148 +140,148 @@
   ],
   "headlines": [
     {
-      "title": "Live updates: Trump defends strikes, blames Democrats for Iran’s ability to fight",
-      "url": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T15:30:00Z"
+      "title": "Janeese Lewis George takes over as mayor of D.C. and awaits a meeting with Trump",
+      "url": "https://www.pbs.org/newshour/politics/janeese-lewis-george-takes-over-as-mayor-of-d-c-and-awaits-a-meeting-with-trump",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-02T20:22:59Z"
     },
     {
-      "title": "Historic election gains put new faces in power as Congress convenes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+      "title": "Gallego pushes administration to not ‘go deeper into dumb wars’",
+      "url": "https://thehill.com/homenews/senate/6313129-gallego-trump-iran-strikes-dumb-war/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T20:21:25Z"
+    },
+    {
+      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T15:08:43Z"
+      "published_at": "2027-01-02T20:18:28Z"
     },
     {
-      "title": "Trump responds to Democrats’ calls for impeachment",
-      "url": "https://thehill.com/homenews/administration/6312781-trump-responds-impeachment-iran/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T15:00:57Z"
+      "title": "Newly elected Democrats face pressure to deliver in Congress — once they find apartments",
+      "url": "https://www.pbs.org/newshour/politics/newly-elected-democrats-face-pressure-to-deliver-in-congress-once-they-find-apartments",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-02T20:02:08Z"
     },
     {
-      "title": "Iranian president promises ‘crushing response’ to US strikes",
-      "url": "https://thehill.com/policy/defense/6312755-iran-promises-crushing-response/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T14:55:47Z"
+      "title": "New Mexico’s Deb Haaland sworn in as first Native American US governor",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/deb-haaland-new-mexico-first-native-american-us-governor",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-02T19:54:40Z"
     },
     {
-      "title": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T14:51:35Z"
-    },
-    {
-      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed - Reuters",
+      "title": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T14:44:54Z"
+      "published_at": "2027-01-02T19:54:01Z"
     },
     {
-      "title": "How many people have been killed in the renewed Iran war? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpFa3g2d0FXTGx5dlBfSFExcnZfdFgyU0VRTThxc21iZ1ltU2MxU2xCNUk4MENUbEpqMlU2eDk4cmFqWXlnVkR3VnZjcnVkU1R2ek44bkxETGI0U0RLeHM1c29MX1FlSENFdjY5WlN3bHdyNlUxUElBTVdsbFJtWTRZdmZ1VFc3ZFRHQzM2SHRjbW4zQ3daSTRQRWVNNUY3TG5ya1NB?oc=5",
+      "title": "'Now we negotiate with bombs,' says Hegseth, as aides defend escalation of Iran war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yVmlkZ05wcjhJa1dNeVR4UHZYT2xkOXpjUDN4Z2p2RS1KdFF1V0VBRmhHN2tSeHVWOE5kb1FyYlF1Ti05WkxwTjh5cGduMTJXWmNyTkpsMXl3R1k4Qm9pSEdWWUJPdVk?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T14:41:48Z"
+      "published_at": "2027-01-02T19:45:35Z"
     },
     {
-      "title": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5",
+      "title": "US says Iran working on chemical weapons, sources say opioid disbursal fails - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDZDMVlZc1JzMTFoN2M3TklQcG41ZjlSU0tZZS15UGFxX2RKdkU2Vk1WaVJUUFBGUEs0Z1gxX1Nwd3lrX284QjUyZURSdU9tWFBfdENuNms0Z2lyTzd2cnBZLXNlbE5zYzU3WkMyeWV4bjBxMkVSdkNGeTd6eGhNeEUtMGpkQjd3TWhUMFN3c3BYTTlaSFRxTWVPNXR6VEljVjMycEk3WGE2Y1RpTFh4MDNYcExmWU9zcVh2SHpYR3ljZ28t?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T14:14:16Z"
+      "published_at": "2027-01-02T19:45:13Z"
     },
     {
-      "title": "Watch Live: Trump holds press conference on Iran strikes",
-      "url": "https://thehill.com/homenews/administration/6312723-watch-live-trump-holds-press-conference-on-iran-strikes/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T14:05:34Z"
+      "title": "Hail, American Caesar! Trump goes full emperor in bid to sell renewed Iran war",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/hail-american-caesar-trump-goes-full-emperor",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-02T19:44:06Z"
     },
     {
       "title": "What we know about US and Israel's latest strikes on Iran",
       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "source": "BBC NEWS",
-      "published_at": "2027-01-02T14:05:09Z"
+      "published_at": "2027-01-02T19:24:44Z"
     },
     {
-      "title": "EU condemns ‘escalation’ after US strikes Iran: ‘A threat to peace and stability’",
-      "url": "https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T14:02:55Z"
-    },
-    {
-      "title": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "title": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T14:01:11Z"
+      "published_at": "2027-01-02T19:04:46Z"
     },
     {
-      "title": "What Democrats can do to fix US education under Trump in 2027",
-      "url": "https://www.theguardian.com/us-news/2027/jan/02/democrats-congress-department-of-education-trump",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-02T14:00:49Z"
-    },
-    {
-      "title": "Trump is undermining his own foreign policy legacy on Ukraine",
-      "url": "https://thehill.com/opinion/6292345-trump-first-administration-russia-ukraine/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T14:00:00Z"
-    },
-    {
-      "title": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5",
+      "title": "Azerbaijan says drones entered its airspace from Iran, five neutralised - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZERwem9mQ3dxZDBURmFOMVUxM3paWm85UGl2TmVfS3ozTkRzcWMtcTVXNVc2dGhRSmtEdmdDR2NhZXU0LVVONEJ0LXh2NmV1RGMzTElpOHp3ZUh5VDVicU9uWTl6eV83VWRxMDIxTXFiUVVCZTVpbnpRYk9hRWFBRmJ0c0NubkNmNzJVczctUl9rUFhsaU85LXFTWG5hYzJUR0ViUmlFS0xjZ0tiMGw5QjBHQmJjUVdkakxV?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T13:54:45Z"
+      "published_at": "2027-01-02T18:57:27Z"
     },
     {
-      "title": "Middle East ports order vessels to leave after Iran threats - Reuters",
+      "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T13:44:50Z"
+      "published_at": "2027-01-02T18:33:18Z"
     },
     {
-      "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as Khamenei's fate unclear - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T13:42:24Z"
-    },
-    {
-      "title": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities - Reuters",
+      "title": "Air travel chaos in Middle East after US-Israeli strikes on Iran - Reuters",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T13:41:42Z"
+      "published_at": "2027-01-02T18:29:06Z"
     },
     {
-      "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
-      "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-02T13:39:22Z"
-    },
-    {
-      "title": "Iran launches retaliatory attacks on US embassies in Iraq, Qatar, Saudi Arabia",
-      "url": "https://thehill.com/policy/defense/6312679-iran-attacks-us-embassies/",
-      "source": "THE HILL",
-      "published_at": "2027-01-02T13:20:43Z"
-    },
-    {
-      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-      "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-02T13:15:23Z"
-    },
-    {
-      "title": "A historic Quran and an Ojibwe Bible will set the tone for Senate oath-of-office ceremonies",
-      "url": "https://apnews.com/article/oath-office-bible-quran-senate-ojibwe-muslim-9f4fe6863574c31db3fae808c75a9a41?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2027-01-02T13:07:52Z"
-    },
-    {
-      "title": "Trump holds news conference on renewed attacks on Iran",
-      "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
-      "source": "NPR",
-      "published_at": "2027-01-02T13:06:16Z"
-    },
-    {
-      "title": "Ex-WilmerHale lawyer denies spying for China - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbElfV3kwaDZ1dVg1MktlUlNodkdLbVlKLVhISmg2UzJFU21kTy04R05BQy1xc1BvbURRbGpmaGVKc1RwR1RfT0JNQ1Uyd2xTZjRrdjhmRmV5WnY4ekZkTWt1am9BWmh3WmVSWjE3TWhOdUhGa1dLYUl2bEhWOVdfRGJyd183c3VfSXFJUmpJVG9uSk95ejJhVGs1U2k?oc=5",
+      "title": "EXCLUSIVE: Iran's security chiefs poised to steer war as US, Israel say Khamenei killed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-02T12:53:43Z"
+      "published_at": "2027-01-02T18:25:10Z"
+    },
+    {
+      "title": "Netanyahu: Israel ‘must not back down from overthrowing the Iranian regime’",
+      "url": "https://thehill.com/policy/international/6313051-netanyahu-supports-us-israel-iran-strikes/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T18:24:41Z"
+    },
+    {
+      "title": "Israel to open airspace to limited passenger flights on Monday - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWxEQnNGNW1QRTEzLVlrZ0pvMllfM0pPVTdMemV0a3JmdVlSYk04QXRLQ240UWkxUThCMW03ZFJrNDlDaHllVWVXTHJqdDJrVWdJT2l6TEFYdEM2c2VNbGtGckx1XzEwUlIwT0k2SmNySXRfVmZsM29xTl9XaUFJR05Lb3ltN29WZmJ3X3pnZTJ6Qnh5T2ZodER5bFRSWlJ4MHQ2clJkYUxndTA?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T18:22:09Z"
+    },
+    {
+      "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+      "url": "https://www.pbs.org/newshour/politics/gov-deb-haaland-takes-office-with-focus-on-affordability-after-historic-new-mexico-election",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-02T18:09:31Z"
+    },
+    {
+      "title": "Iran says it struck British base in Cyprus as aerial threats intercepted - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T18:06:55Z"
+    },
+    {
+      "title": "Israel's Eisenkot says Iran's Supreme Leader Khamenei killed in strike -PM's office - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlJpNVZQUGhMbjF1MEpDbXVFcUxibVhMM3RlcGZDcU80dFFmRzliRkpRU0R3M0VsUWptNUVXOFV0WnJjWldZRjNoUTRMSjFIN3RoSzFSWnBRQ0xaZ2xtS2ROVVRRdFU5cFkwM1VMTFRTQ1ZlMGQ0N0FSalNfR3FWYkRYbFBTR1hJdlRUQnRXUThicWw3djg0Y3d2U3VKaGJRaE1tTFhPWUp4NTBZZEdTdzVBd0Y2Vm1WdGlKei1GMmxZVThWMHczbkxB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T18:03:14Z"
+    },
+    {
+      "title": "Four takeaways from Trump's news conference on Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZURRTGxsZDhveWJ1d09ISzlTc1Q2ZUZWRzQwWFNDMTNEQVllYnBSMDdiWGFPc2lzeWlxTXNPVVV1OGVpcWVYWVNUaFlGUWlIZDIxazJ2QXhLZm5tWGZabjNJY1R6VmRJdU5aYVRBbHdyV2dFZ0xBV2JIUE1qeGFNNXRFZXlTUjdMZlR1X0w0OGFNdEpMTW5xcXVucw?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T17:59:22Z"
+    },
+    {
+      "title": "Zelensky talked with Trump on ‘third phase’ of Ukraine, Russia ceasefire",
+      "url": "https://thehill.com/policy/international/6312974-zelensky-trump-ukraine-ceasefire/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T17:55:10Z"
+    },
+    {
+      "title": "Jim Jordan prepares to lead a Republican House minority that's looking for a fighter",
+      "url": "https://www.pbs.org/newshour/politics/jim-jordan-prepares-to-lead-a-republican-house-minority-thats-looking-for-a-fighter",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-02T17:53:39Z"
+    },
+    {
+      "title": "Italy sends warship to Cyprus as US-Israeli war with Iran renews - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUhnMU10TUt1YnY1Tml1MnRBQ21DOGoxa2JQV3A5ZVBkVTNTclkxd1BzVFU0NENocEJNUTVUWlRoS0I2M1dpZmp1aVVrVXFKVlkzVDk2M2xUTjlHRHc4R3ZHSTFEWUY2U3NCRWl3UE5WQ25PbmVVUW9NWTdObUpTQ2xIaGRhdENwUm9YMHVzQWdIWXhsNGtlQko1aWhQbTNWazQ1Uy0yaS11dlNTNHRkSWVtbmtqVEwxQXVJZWdB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T17:47:43Z"
     }
   ]
 }
