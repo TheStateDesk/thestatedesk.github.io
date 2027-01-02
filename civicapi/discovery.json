@@ -1,6 +1,6 @@
 {
   "attemptedRaces": 505,
-  "checkedAt": "2027-01-01T21:26:43.785954Z",
+  "checkedAt": "2027-01-02T09:32:24.436885Z",
   "discovery": {
     "found": 505,
     "lookups": 1,
@@ -12,511 +12,511 @@
   "election": "2026-11-03",
   "eligibleRaces": 505,
   "errors": {
-    "AK-01": "fetch_HTTP_523",
-    "AK-GOVERNOR": "fetch_HTTP_523",
-    "AK-SENATE": "fetch_HTTP_523",
-    "AL-01": "fetch_HTTP_523",
-    "AL-02": "fetch_HTTP_523",
-    "AL-03": "fetch_HTTP_523",
-    "AL-04": "fetch_HTTP_523",
-    "AL-05": "fetch_HTTP_523",
-    "AL-06": "fetch_HTTP_523",
-    "AL-07": "fetch_HTTP_523",
-    "AL-GOVERNOR": "fetch_HTTP_523",
-    "AL-SENATE": "fetch_HTTP_523",
-    "AR-01": "fetch_HTTP_523",
-    "AR-02": "fetch_HTTP_523",
-    "AR-03": "fetch_HTTP_523",
-    "AR-04": "fetch_HTTP_523",
-    "AR-GOVERNOR": "fetch_HTTP_523",
-    "AR-SENATE": "fetch_HTTP_523",
-    "AZ-01": "fetch_HTTP_523",
-    "AZ-02": "fetch_HTTP_523",
-    "AZ-03": "fetch_HTTP_523",
-    "AZ-04": "fetch_HTTP_523",
-    "AZ-05": "fetch_HTTP_523",
-    "AZ-06": "fetch_HTTP_523",
-    "AZ-07": "fetch_HTTP_523",
-    "AZ-08": "fetch_HTTP_523",
-    "AZ-09": "fetch_HTTP_523",
-    "AZ-GOVERNOR": "fetch_HTTP_523",
-    "CA-01": "fetch_HTTP_523",
-    "CA-02": "fetch_HTTP_523",
-    "CA-03": "fetch_HTTP_523",
-    "CA-04": "fetch_HTTP_523",
-    "CA-05": "fetch_HTTP_523",
-    "CA-06": "fetch_HTTP_523",
-    "CA-07": "fetch_HTTP_523",
-    "CA-08": "fetch_HTTP_523",
-    "CA-09": "fetch_HTTP_523",
-    "CA-10": "fetch_HTTP_523",
-    "CA-11": "fetch_HTTP_523",
-    "CA-12": "fetch_HTTP_523",
-    "CA-13": "fetch_HTTP_523",
-    "CA-14": "fetch_HTTP_523",
-    "CA-15": "fetch_HTTP_523",
-    "CA-16": "fetch_HTTP_523",
-    "CA-17": "fetch_HTTP_523",
-    "CA-18": "fetch_HTTP_523",
-    "CA-19": "fetch_HTTP_523",
-    "CA-20": "fetch_HTTP_523",
-    "CA-21": "fetch_HTTP_523",
-    "CA-22": "fetch_HTTP_523",
-    "CA-23": "fetch_HTTP_523",
-    "CA-24": "fetch_HTTP_523",
-    "CA-25": "fetch_HTTP_523",
-    "CA-26": "fetch_HTTP_523",
-    "CA-27": "fetch_HTTP_523",
-    "CA-28": "fetch_HTTP_523",
-    "CA-29": "fetch_HTTP_523",
-    "CA-30": "fetch_HTTP_523",
-    "CA-31": "fetch_HTTP_523",
-    "CA-32": "fetch_HTTP_523",
-    "CA-33": "fetch_HTTP_523",
-    "CA-34": "fetch_HTTP_523",
-    "CA-35": "fetch_HTTP_523",
-    "CA-36": "fetch_HTTP_523",
-    "CA-37": "fetch_HTTP_523",
-    "CA-38": "fetch_HTTP_523",
-    "CA-39": "fetch_HTTP_523",
-    "CA-40": "fetch_HTTP_523",
-    "CA-41": "fetch_HTTP_523",
-    "CA-42": "fetch_HTTP_523",
-    "CA-43": "fetch_HTTP_523",
-    "CA-44": "fetch_HTTP_523",
-    "CA-45": "fetch_HTTP_523",
-    "CA-46": "fetch_HTTP_523",
-    "CA-47": "fetch_HTTP_523",
-    "CA-48": "fetch_HTTP_523",
-    "CA-49": "fetch_HTTP_523",
-    "CA-50": "fetch_HTTP_523",
-    "CA-51": "fetch_HTTP_523",
-    "CA-52": "fetch_HTTP_523",
-    "CA-GOVERNOR": "fetch_HTTP_523",
-    "CO-01": "fetch_HTTP_523",
-    "CO-02": "fetch_HTTP_523",
-    "CO-03": "fetch_HTTP_523",
-    "CO-04": "fetch_HTTP_523",
-    "CO-05": "fetch_HTTP_523",
-    "CO-06": "fetch_HTTP_523",
-    "CO-07": "fetch_HTTP_523",
-    "CO-08": "fetch_HTTP_523",
-    "CO-GOVERNOR": "fetch_HTTP_523",
-    "CO-SENATE": "fetch_HTTP_523",
-    "CT-01": "fetch_HTTP_523",
-    "CT-02": "fetch_HTTP_523",
-    "CT-03": "fetch_HTTP_523",
-    "CT-04": "fetch_HTTP_523",
-    "CT-05": "fetch_HTTP_523",
-    "CT-GOVERNOR": "fetch_HTTP_523",
-    "DE-01": "fetch_HTTP_523",
-    "DE-SENATE": "fetch_HTTP_523",
-    "FL-01": "fetch_HTTP_523",
-    "FL-02": "fetch_HTTP_523",
-    "FL-03": "fetch_HTTP_523",
-    "FL-04": "fetch_HTTP_523",
-    "FL-05": "fetch_HTTP_523",
-    "FL-06": "fetch_HTTP_523",
-    "FL-07": "fetch_HTTP_523",
-    "FL-08": "fetch_HTTP_523",
-    "FL-09": "fetch_HTTP_523",
-    "FL-10": "fetch_HTTP_523",
-    "FL-11": "fetch_HTTP_523",
-    "FL-12": "fetch_HTTP_523",
-    "FL-13": "fetch_HTTP_523",
-    "FL-14": "fetch_HTTP_523",
-    "FL-15": "fetch_HTTP_523",
-    "FL-16": "fetch_HTTP_523",
-    "FL-17": "fetch_HTTP_523",
-    "FL-18": "fetch_HTTP_523",
-    "FL-19": "fetch_HTTP_523",
-    "FL-20": "fetch_HTTP_523",
-    "FL-21": "fetch_HTTP_523",
-    "FL-22": "fetch_HTTP_523",
-    "FL-23": "fetch_TimeoutError",
-    "FL-24": "fetch_HTTP_523",
-    "FL-25": "fetch_HTTP_523",
-    "FL-26": "fetch_HTTP_523",
-    "FL-27": "fetch_HTTP_523",
-    "FL-28": "fetch_HTTP_523",
-    "FL-GOVERNOR": "fetch_HTTP_523",
-    "FL-SENATE": "fetch_HTTP_523",
-    "GA-01": "fetch_HTTP_523",
-    "GA-02": "fetch_HTTP_523",
-    "GA-03": "fetch_HTTP_523",
-    "GA-04": "fetch_HTTP_523",
-    "GA-05": "fetch_HTTP_523",
-    "GA-06": "fetch_HTTP_523",
-    "GA-07": "fetch_HTTP_523",
-    "GA-08": "fetch_HTTP_523",
-    "GA-09": "fetch_HTTP_523",
-    "GA-10": "fetch_HTTP_523",
-    "GA-11": "fetch_HTTP_523",
-    "GA-12": "fetch_HTTP_523",
-    "GA-13": "fetch_HTTP_523",
-    "GA-14": "fetch_HTTP_523",
-    "GA-GOVERNOR": "fetch_HTTP_523",
-    "GA-SENATE": "fetch_HTTP_523",
-    "HI-01": "fetch_HTTP_523",
-    "HI-02": "fetch_HTTP_523",
-    "HI-GOVERNOR": "fetch_HTTP_523",
-    "IA-01": "fetch_HTTP_523",
-    "IA-02": "fetch_HTTP_523",
-    "IA-03": "fetch_HTTP_523",
-    "IA-04": "fetch_HTTP_523",
-    "IA-GOVERNOR": "fetch_HTTP_523",
-    "IA-SENATE": "fetch_HTTP_523",
-    "ID-01": "fetch_HTTP_523",
-    "ID-02": "fetch_HTTP_523",
-    "ID-GOVERNOR": "fetch_HTTP_523",
-    "ID-SENATE": "fetch_HTTP_523",
-    "IL-01": "fetch_HTTP_523",
-    "IL-02": "fetch_HTTP_523",
-    "IL-03": "fetch_HTTP_523",
-    "IL-04": "fetch_HTTP_523",
-    "IL-05": "fetch_HTTP_523",
-    "IL-06": "fetch_HTTP_523",
-    "IL-07": "fetch_HTTP_523",
-    "IL-08": "fetch_HTTP_523",
-    "IL-09": "fetch_HTTP_523",
-    "IL-10": "fetch_HTTP_523",
-    "IL-11": "fetch_HTTP_523",
-    "IL-12": "fetch_HTTP_523",
-    "IL-13": "fetch_HTTP_523",
-    "IL-14": "fetch_HTTP_523",
-    "IL-15": "fetch_HTTP_523",
-    "IL-16": "fetch_HTTP_523",
-    "IL-17": "fetch_HTTP_523",
-    "IL-GOVERNOR": "fetch_HTTP_523",
-    "IL-SENATE": "fetch_HTTP_523",
-    "IN-01": "fetch_HTTP_523",
-    "IN-02": "fetch_HTTP_523",
-    "IN-03": "fetch_HTTP_523",
-    "IN-04": "fetch_HTTP_523",
-    "IN-05": "fetch_HTTP_523",
-    "IN-06": "fetch_TimeoutError",
-    "IN-07": "fetch_TimeoutError",
-    "IN-08": "fetch_HTTP_523",
-    "IN-09": "fetch_TimeoutError",
-    "KS-01": "fetch_TimeoutError",
-    "KS-02": "fetch_HTTP_523",
-    "KS-03": "fetch_HTTP_523",
-    "KS-04": "fetch_TimeoutError",
-    "KS-GOVERNOR": "fetch_HTTP_523",
-    "KS-SENATE": "fetch_HTTP_523",
-    "KY-01": "fetch_HTTP_523",
-    "KY-02": "fetch_HTTP_523",
-    "KY-03": "fetch_HTTP_523",
-    "KY-04": "fetch_HTTP_523",
-    "KY-05": "fetch_HTTP_523",
-    "KY-06": "fetch_HTTP_523",
-    "KY-SENATE": "fetch_HTTP_523",
-    "LA-01": "fetch_HTTP_523",
-    "LA-02": "fetch_HTTP_523",
-    "LA-03": "fetch_HTTP_523",
-    "LA-04": "fetch_HTTP_523",
-    "LA-05": "fetch_HTTP_523",
-    "LA-06": "fetch_HTTP_523",
-    "LA-SENATE": "fetch_HTTP_523",
-    "MA-01": "fetch_HTTP_523",
-    "MA-02": "fetch_HTTP_523",
-    "MA-03": "fetch_HTTP_523",
-    "MA-04": "fetch_HTTP_523",
-    "MA-05": "fetch_HTTP_523",
-    "MA-06": "fetch_HTTP_523",
-    "MA-07": "fetch_HTTP_523",
-    "MA-08": "fetch_HTTP_523",
-    "MA-09": "fetch_HTTP_523",
-    "MA-GOVERNOR": "fetch_HTTP_523",
-    "MA-SENATE": "fetch_HTTP_523",
-    "MD-01": "fetch_HTTP_523",
-    "MD-02": "fetch_HTTP_523",
-    "MD-03": "fetch_HTTP_523",
-    "MD-04": "fetch_HTTP_523",
-    "MD-05": "fetch_HTTP_523",
-    "MD-06": "fetch_HTTP_523",
-    "MD-07": "fetch_HTTP_523",
-    "MD-08": "fetch_HTTP_523",
-    "MD-GOVERNOR": "fetch_HTTP_523",
-    "ME-01": "fetch_HTTP_523",
-    "ME-02": "fetch_HTTP_523",
-    "ME-GOVERNOR": "fetch_HTTP_523",
-    "ME-SENATE": "fetch_HTTP_523",
-    "MI-01": "fetch_HTTP_523",
-    "MI-02": "fetch_HTTP_523",
-    "MI-03": "fetch_HTTP_523",
-    "MI-04": "fetch_HTTP_523",
-    "MI-05": "fetch_TimeoutError",
-    "MI-06": "fetch_TimeoutError",
-    "MI-07": "fetch_HTTP_523",
-    "MI-08": "fetch_HTTP_523",
-    "MI-09": "fetch_HTTP_523",
-    "MI-10": "fetch_HTTP_523",
-    "MI-11": "fetch_HTTP_523",
-    "MI-12": "fetch_HTTP_523",
-    "MI-13": "fetch_HTTP_523",
-    "MI-GOVERNOR": "fetch_HTTP_523",
-    "MI-SENATE": "fetch_HTTP_523",
-    "MN-01": "fetch_HTTP_523",
-    "MN-02": "fetch_TimeoutError",
-    "MN-03": "fetch_TimeoutError",
-    "MN-04": "fetch_TimeoutError",
-    "MN-05": "fetch_TimeoutError",
-    "MN-06": "fetch_TimeoutError",
-    "MN-07": "fetch_TimeoutError",
-    "MN-08": "fetch_TimeoutError",
-    "MN-GOVERNOR": "fetch_HTTP_523",
-    "MN-SENATE": "fetch_HTTP_523",
-    "MO-01": "fetch_HTTP_523",
-    "MO-02": "fetch_HTTP_523",
-    "MO-03": "fetch_HTTP_523",
-    "MO-04": "fetch_HTTP_523",
-    "MO-05": "fetch_HTTP_523",
-    "MO-06": "fetch_HTTP_523",
-    "MO-07": "fetch_HTTP_523",
-    "MO-08": "fetch_HTTP_523",
-    "MS-01": "fetch_HTTP_523",
-    "MS-02": "fetch_HTTP_523",
-    "MS-03": "fetch_HTTP_523",
-    "MS-04": "fetch_HTTP_523",
-    "MS-SENATE": "fetch_HTTP_523",
-    "MT-01": "fetch_HTTP_523",
-    "MT-02": "fetch_HTTP_523",
-    "MT-SENATE": "fetch_HTTP_523",
-    "NC-01": "fetch_HTTP_523",
-    "NC-02": "fetch_HTTP_523",
-    "NC-03": "fetch_HTTP_523",
-    "NC-04": "fetch_TimeoutError",
-    "NC-05": "fetch_HTTP_523",
-    "NC-06": "fetch_HTTP_523",
-    "NC-07": "fetch_HTTP_523",
-    "NC-08": "fetch_HTTP_523",
-    "NC-09": "fetch_HTTP_523",
-    "NC-10": "fetch_HTTP_523",
-    "NC-11": "fetch_HTTP_523",
-    "NC-12": "fetch_HTTP_523",
-    "NC-13": "fetch_HTTP_523",
-    "NC-14": "fetch_HTTP_523",
-    "NC-SENATE": "fetch_HTTP_523",
-    "ND-01": "fetch_HTTP_523",
-    "NE-01": "fetch_HTTP_523",
-    "NE-02": "fetch_HTTP_523",
-    "NE-03": "fetch_HTTP_523",
-    "NE-GOVERNOR": "fetch_HTTP_523",
-    "NE-SENATE": "fetch_HTTP_523",
-    "NH-01": "fetch_HTTP_523",
-    "NH-02": "fetch_HTTP_523",
-    "NH-GOVERNOR": "fetch_HTTP_523",
-    "NH-SENATE": "fetch_HTTP_523",
-    "NJ-01": "fetch_HTTP_523",
-    "NJ-02": "fetch_HTTP_523",
-    "NJ-03": "fetch_HTTP_523",
-    "NJ-04": "fetch_TimeoutError",
-    "NJ-05": "fetch_TimeoutError",
-    "NJ-06": "fetch_HTTP_523",
-    "NJ-07": "fetch_HTTP_523",
-    "NJ-08": "fetch_HTTP_523",
-    "NJ-09": "fetch_HTTP_523",
-    "NJ-10": "fetch_HTTP_523",
-    "NJ-11": "fetch_HTTP_523",
-    "NJ-12": "fetch_HTTP_523",
-    "NJ-SENATE": "fetch_HTTP_523",
-    "NM-01": "fetch_HTTP_523",
-    "NM-02": "fetch_TimeoutError",
-    "NM-03": "fetch_HTTP_523",
-    "NM-GOVERNOR": "fetch_HTTP_523",
-    "NM-SENATE": "fetch_HTTP_523",
-    "NV-01": "fetch_HTTP_523",
-    "NV-02": "fetch_TimeoutError",
-    "NV-03": "fetch_HTTP_523",
-    "NV-04": "fetch_HTTP_523",
-    "NV-GOVERNOR": "fetch_HTTP_523",
-    "NY-01": "fetch_HTTP_523",
-    "NY-02": "fetch_HTTP_523",
-    "NY-03": "fetch_HTTP_523",
-    "NY-04": "fetch_HTTP_523",
-    "NY-05": "fetch_HTTP_523",
-    "NY-06": "fetch_HTTP_523",
-    "NY-07": "fetch_HTTP_523",
-    "NY-08": "fetch_HTTP_523",
-    "NY-09": "fetch_HTTP_523",
-    "NY-10": "fetch_HTTP_523",
-    "NY-11": "fetch_HTTP_523",
-    "NY-12": "fetch_HTTP_523",
-    "NY-13": "fetch_HTTP_523",
-    "NY-14": "fetch_HTTP_523",
-    "NY-15": "fetch_HTTP_523",
-    "NY-16": "fetch_HTTP_523",
-    "NY-17": "fetch_HTTP_523",
-    "NY-18": "fetch_HTTP_523",
-    "NY-19": "fetch_HTTP_523",
-    "NY-20": "fetch_TimeoutError",
-    "NY-21": "fetch_HTTP_523",
-    "NY-22": "fetch_HTTP_523",
-    "NY-23": "fetch_HTTP_523",
-    "NY-24": "fetch_HTTP_523",
-    "NY-25": "fetch_HTTP_523",
-    "NY-26": "fetch_HTTP_523",
-    "NY-GOVERNOR": "fetch_HTTP_523",
-    "OH-01": "fetch_HTTP_523",
-    "OH-02": "fetch_HTTP_523",
-    "OH-03": "fetch_HTTP_523",
-    "OH-04": "fetch_HTTP_523",
-    "OH-05": "fetch_TimeoutError",
-    "OH-06": "fetch_HTTP_523",
-    "OH-07": "fetch_HTTP_523",
-    "OH-08": "fetch_HTTP_523",
-    "OH-09": "fetch_HTTP_523",
-    "OH-10": "fetch_HTTP_523",
-    "OH-11": "fetch_HTTP_523",
-    "OH-12": "fetch_HTTP_523",
-    "OH-13": "fetch_HTTP_523",
-    "OH-14": "fetch_TimeoutError",
-    "OH-15": "fetch_HTTP_523",
-    "OH-GOVERNOR": "fetch_HTTP_523",
-    "OH-SENATE": "fetch_HTTP_523",
-    "OK-01": "fetch_HTTP_523",
-    "OK-02": "fetch_HTTP_523",
-    "OK-03": "fetch_HTTP_523",
-    "OK-04": "fetch_HTTP_523",
-    "OK-05": "fetch_HTTP_523",
-    "OK-GOVERNOR": "fetch_HTTP_523",
-    "OK-SENATE": "fetch_HTTP_523",
-    "OR-01": "fetch_HTTP_523",
-    "OR-02": "fetch_HTTP_523",
-    "OR-03": "fetch_HTTP_523",
-    "OR-04": "fetch_HTTP_523",
-    "OR-05": "fetch_HTTP_523",
-    "OR-06": "fetch_HTTP_523",
-    "OR-GOVERNOR": "fetch_HTTP_523",
-    "OR-SENATE": "fetch_HTTP_523",
-    "PA-01": "fetch_HTTP_523",
-    "PA-02": "fetch_HTTP_523",
-    "PA-03": "fetch_HTTP_523",
-    "PA-04": "fetch_HTTP_523",
-    "PA-05": "fetch_HTTP_523",
-    "PA-06": "fetch_HTTP_523",
-    "PA-07": "fetch_HTTP_523",
-    "PA-08": "fetch_HTTP_523",
-    "PA-09": "fetch_HTTP_523",
-    "PA-10": "fetch_HTTP_523",
-    "PA-11": "fetch_HTTP_523",
-    "PA-12": "fetch_HTTP_523",
-    "PA-13": "fetch_HTTP_523",
-    "PA-14": "fetch_HTTP_523",
-    "PA-15": "fetch_HTTP_523",
-    "PA-16": "fetch_HTTP_523",
-    "PA-17": "fetch_HTTP_523",
-    "PA-GOVERNOR": "fetch_HTTP_523",
-    "RI-01": "fetch_HTTP_523",
-    "RI-02": "fetch_HTTP_523",
-    "RI-GOVERNOR": "fetch_HTTP_523",
-    "RI-SENATE": "fetch_HTTP_523",
-    "SC-01": "fetch_HTTP_523",
-    "SC-02": "fetch_HTTP_523",
-    "SC-03": "fetch_HTTP_523",
-    "SC-04": "fetch_TimeoutError",
-    "SC-05": "fetch_HTTP_523",
-    "SC-06": "fetch_HTTP_523",
-    "SC-07": "fetch_HTTP_523",
-    "SC-GOVERNOR": "fetch_HTTP_523",
-    "SC-SENATE": "fetch_HTTP_523",
-    "SD-01": "fetch_HTTP_523",
-    "SD-GOVERNOR": "fetch_HTTP_523",
-    "SD-SENATE": "fetch_HTTP_523",
-    "TN-01": "fetch_HTTP_523",
-    "TN-02": "fetch_HTTP_523",
-    "TN-03": "fetch_HTTP_523",
-    "TN-04": "fetch_HTTP_523",
-    "TN-05": "fetch_HTTP_523",
-    "TN-06": "fetch_HTTP_523",
-    "TN-07": "fetch_HTTP_523",
-    "TN-08": "fetch_HTTP_523",
-    "TN-09": "fetch_HTTP_523",
-    "TN-GOVERNOR": "fetch_HTTP_523",
-    "TN-SENATE": "fetch_HTTP_523",
-    "TX-01": "fetch_HTTP_523",
-    "TX-02": "fetch_HTTP_523",
-    "TX-03": "fetch_HTTP_523",
-    "TX-04": "fetch_HTTP_523",
-    "TX-05": "fetch_HTTP_523",
-    "TX-06": "fetch_HTTP_523",
-    "TX-07": "fetch_HTTP_523",
-    "TX-08": "fetch_HTTP_523",
-    "TX-09": "fetch_HTTP_523",
-    "TX-10": "fetch_HTTP_523",
-    "TX-11": "fetch_HTTP_523",
-    "TX-12": "fetch_HTTP_523",
-    "TX-13": "fetch_HTTP_523",
-    "TX-14": "fetch_HTTP_523",
-    "TX-15": "fetch_HTTP_523",
-    "TX-16": "fetch_HTTP_523",
-    "TX-17": "fetch_HTTP_523",
-    "TX-18": "fetch_HTTP_523",
-    "TX-19": "fetch_HTTP_523",
-    "TX-20": "fetch_HTTP_523",
-    "TX-21": "fetch_HTTP_523",
-    "TX-22": "fetch_HTTP_523",
-    "TX-23": "fetch_HTTP_523",
-    "TX-24": "fetch_HTTP_523",
-    "TX-25": "fetch_HTTP_523",
-    "TX-26": "fetch_HTTP_523",
-    "TX-27": "fetch_HTTP_523",
-    "TX-28": "fetch_HTTP_523",
-    "TX-29": "fetch_HTTP_523",
-    "TX-30": "fetch_HTTP_523",
-    "TX-31": "fetch_HTTP_523",
-    "TX-32": "fetch_HTTP_523",
-    "TX-33": "fetch_HTTP_523",
-    "TX-34": "fetch_HTTP_523",
-    "TX-35": "fetch_HTTP_523",
-    "TX-36": "fetch_HTTP_523",
-    "TX-37": "fetch_HTTP_523",
-    "TX-38": "fetch_HTTP_523",
-    "TX-GOVERNOR": "fetch_HTTP_523",
-    "TX-SENATE": "fetch_HTTP_523",
-    "UT-01": "fetch_HTTP_523",
-    "UT-02": "fetch_HTTP_523",
-    "UT-03": "fetch_HTTP_523",
-    "UT-04": "fetch_HTTP_523",
-    "VA-01": "fetch_HTTP_523",
-    "VA-02": "fetch_HTTP_523",
-    "VA-03": "fetch_HTTP_523",
-    "VA-04": "fetch_HTTP_523",
-    "VA-05": "fetch_HTTP_523",
-    "VA-06": "fetch_HTTP_523",
-    "VA-07": "fetch_HTTP_523",
-    "VA-08": "fetch_HTTP_523",
-    "VA-09": "fetch_HTTP_523",
-    "VA-10": "fetch_HTTP_523",
-    "VA-11": "fetch_HTTP_523",
-    "VA-SENATE": "fetch_HTTP_523",
-    "VT-GOVERNOR": "fetch_HTTP_523",
-    "WA-01": "fetch_HTTP_523",
-    "WA-02": "fetch_HTTP_523",
-    "WA-03": "fetch_HTTP_523",
-    "WA-04": "fetch_HTTP_523",
-    "WA-05": "fetch_HTTP_523",
-    "WA-06": "fetch_HTTP_523",
-    "WA-07": "fetch_HTTP_523",
-    "WA-08": "fetch_TimeoutError",
-    "WA-09": "fetch_HTTP_523",
-    "WA-10": "fetch_HTTP_523",
-    "WI-01": "fetch_HTTP_523",
-    "WI-02": "fetch_HTTP_523",
-    "WI-03": "fetch_TimeoutError",
-    "WI-04": "fetch_TimeoutError",
-    "WI-05": "fetch_HTTP_523",
-    "WI-06": "fetch_HTTP_523",
-    "WI-07": "fetch_HTTP_523",
-    "WI-08": "fetch_HTTP_523",
-    "WI-GOVERNOR": "fetch_HTTP_523",
-    "WV-01": "fetch_HTTP_523",
-    "WV-02": "fetch_HTTP_523",
-    "WV-SENATE": "fetch_HTTP_523",
-    "WY-01": "fetch_HTTP_523",
-    "WY-GOVERNOR": "fetch_HTTP_523",
-    "WY-SENATE": "fetch_HTTP_523"
+    "AK-01": "fetch_HTTP_503",
+    "AK-GOVERNOR": "fetch_HTTP_503",
+    "AK-SENATE": "fetch_HTTP_503",
+    "AL-01": "fetch_HTTP_503",
+    "AL-02": "fetch_HTTP_503",
+    "AL-03": "fetch_HTTP_503",
+    "AL-04": "fetch_HTTP_503",
+    "AL-05": "fetch_HTTP_503",
+    "AL-06": "fetch_HTTP_503",
+    "AL-07": "fetch_HTTP_503",
+    "AL-GOVERNOR": "fetch_HTTP_503",
+    "AL-SENATE": "fetch_HTTP_503",
+    "AR-01": "fetch_HTTP_503",
+    "AR-02": "fetch_HTTP_503",
+    "AR-03": "fetch_HTTP_503",
+    "AR-04": "fetch_HTTP_503",
+    "AR-GOVERNOR": "fetch_HTTP_503",
+    "AR-SENATE": "fetch_HTTP_503",
+    "AZ-01": "fetch_HTTP_503",
+    "AZ-02": "fetch_HTTP_503",
+    "AZ-03": "fetch_HTTP_503",
+    "AZ-04": "fetch_HTTP_503",
+    "AZ-05": "fetch_HTTP_503",
+    "AZ-06": "fetch_HTTP_503",
+    "AZ-07": "fetch_HTTP_503",
+    "AZ-08": "fetch_HTTP_503",
+    "AZ-09": "fetch_HTTP_503",
+    "AZ-GOVERNOR": "fetch_HTTP_503",
+    "CA-01": "fetch_HTTP_503",
+    "CA-02": "fetch_HTTP_503",
+    "CA-03": "fetch_HTTP_503",
+    "CA-04": "fetch_HTTP_503",
+    "CA-05": "fetch_HTTP_503",
+    "CA-06": "fetch_HTTP_503",
+    "CA-07": "fetch_HTTP_503",
+    "CA-08": "fetch_HTTP_503",
+    "CA-09": "fetch_HTTP_503",
+    "CA-10": "fetch_HTTP_503",
+    "CA-11": "fetch_HTTP_503",
+    "CA-12": "fetch_HTTP_503",
+    "CA-13": "fetch_HTTP_503",
+    "CA-14": "fetch_HTTP_503",
+    "CA-15": "fetch_HTTP_503",
+    "CA-16": "fetch_HTTP_503",
+    "CA-17": "fetch_HTTP_503",
+    "CA-18": "fetch_HTTP_503",
+    "CA-19": "fetch_HTTP_503",
+    "CA-20": "fetch_HTTP_503",
+    "CA-21": "fetch_HTTP_503",
+    "CA-22": "fetch_HTTP_503",
+    "CA-23": "fetch_HTTP_503",
+    "CA-24": "fetch_HTTP_503",
+    "CA-25": "fetch_HTTP_503",
+    "CA-26": "fetch_HTTP_503",
+    "CA-27": "fetch_HTTP_503",
+    "CA-28": "fetch_HTTP_503",
+    "CA-29": "fetch_HTTP_503",
+    "CA-30": "fetch_HTTP_503",
+    "CA-31": "fetch_HTTP_503",
+    "CA-32": "fetch_HTTP_503",
+    "CA-33": "fetch_HTTP_503",
+    "CA-34": "fetch_HTTP_503",
+    "CA-35": "fetch_HTTP_503",
+    "CA-36": "fetch_HTTP_503",
+    "CA-37": "fetch_HTTP_503",
+    "CA-38": "fetch_HTTP_503",
+    "CA-39": "fetch_HTTP_503",
+    "CA-40": "fetch_HTTP_503",
+    "CA-41": "fetch_HTTP_503",
+    "CA-42": "fetch_HTTP_503",
+    "CA-43": "fetch_HTTP_503",
+    "CA-44": "fetch_HTTP_503",
+    "CA-45": "fetch_HTTP_503",
+    "CA-46": "fetch_HTTP_503",
+    "CA-47": "fetch_HTTP_503",
+    "CA-48": "fetch_HTTP_503",
+    "CA-49": "fetch_HTTP_503",
+    "CA-50": "fetch_HTTP_503",
+    "CA-51": "fetch_HTTP_503",
+    "CA-52": "fetch_HTTP_503",
+    "CA-GOVERNOR": "fetch_HTTP_503",
+    "CO-01": "fetch_HTTP_503",
+    "CO-02": "fetch_HTTP_503",
+    "CO-03": "fetch_HTTP_503",
+    "CO-04": "fetch_HTTP_503",
+    "CO-05": "fetch_HTTP_503",
+    "CO-06": "fetch_HTTP_503",
+    "CO-07": "fetch_HTTP_503",
+    "CO-08": "fetch_HTTP_503",
+    "CO-GOVERNOR": "fetch_HTTP_503",
+    "CO-SENATE": "fetch_HTTP_503",
+    "CT-01": "fetch_HTTP_503",
+    "CT-02": "fetch_HTTP_503",
+    "CT-03": "fetch_HTTP_503",
+    "CT-04": "fetch_HTTP_503",
+    "CT-05": "fetch_HTTP_503",
+    "CT-GOVERNOR": "fetch_HTTP_503",
+    "DE-01": "fetch_HTTP_503",
+    "DE-SENATE": "fetch_HTTP_503",
+    "FL-01": "fetch_HTTP_503",
+    "FL-02": "fetch_HTTP_503",
+    "FL-03": "fetch_HTTP_503",
+    "FL-04": "fetch_HTTP_503",
+    "FL-05": "fetch_HTTP_503",
+    "FL-06": "fetch_HTTP_503",
+    "FL-07": "fetch_HTTP_503",
+    "FL-08": "fetch_HTTP_503",
+    "FL-09": "fetch_HTTP_503",
+    "FL-10": "fetch_HTTP_503",
+    "FL-11": "fetch_HTTP_503",
+    "FL-12": "fetch_HTTP_503",
+    "FL-13": "fetch_HTTP_503",
+    "FL-14": "fetch_HTTP_503",
+    "FL-15": "fetch_HTTP_503",
+    "FL-16": "fetch_HTTP_503",
+    "FL-17": "fetch_HTTP_503",
+    "FL-18": "fetch_HTTP_503",
+    "FL-19": "fetch_HTTP_503",
+    "FL-20": "fetch_HTTP_503",
+    "FL-21": "fetch_HTTP_503",
+    "FL-22": "fetch_HTTP_503",
+    "FL-23": "fetch_HTTP_503",
+    "FL-24": "fetch_HTTP_503",
+    "FL-25": "fetch_HTTP_503",
+    "FL-26": "fetch_HTTP_503",
+    "FL-27": "fetch_HTTP_503",
+    "FL-28": "fetch_HTTP_503",
+    "FL-GOVERNOR": "fetch_HTTP_503",
+    "FL-SENATE": "fetch_HTTP_503",
+    "GA-01": "fetch_HTTP_503",
+    "GA-02": "fetch_HTTP_503",
+    "GA-03": "fetch_HTTP_503",
+    "GA-04": "fetch_HTTP_503",
+    "GA-05": "fetch_HTTP_503",
+    "GA-06": "fetch_HTTP_503",
+    "GA-07": "fetch_HTTP_503",
+    "GA-08": "fetch_HTTP_503",
+    "GA-09": "fetch_HTTP_503",
+    "GA-10": "fetch_HTTP_503",
+    "GA-11": "fetch_HTTP_503",
+    "GA-12": "fetch_HTTP_503",
+    "GA-13": "fetch_HTTP_503",
+    "GA-14": "fetch_HTTP_503",
+    "GA-GOVERNOR": "fetch_HTTP_503",
+    "GA-SENATE": "fetch_HTTP_503",
+    "HI-01": "fetch_HTTP_503",
+    "HI-02": "fetch_HTTP_503",
+    "HI-GOVERNOR": "fetch_HTTP_503",
+    "IA-01": "fetch_HTTP_503",
+    "IA-02": "fetch_HTTP_503",
+    "IA-03": "fetch_HTTP_503",
+    "IA-04": "fetch_HTTP_503",
+    "IA-GOVERNOR": "fetch_HTTP_503",
+    "IA-SENATE": "fetch_HTTP_503",
+    "ID-01": "fetch_HTTP_503",
+    "ID-02": "fetch_HTTP_503",
+    "ID-GOVERNOR": "fetch_HTTP_503",
+    "ID-SENATE": "fetch_HTTP_503",
+    "IL-01": "fetch_HTTP_503",
+    "IL-02": "fetch_HTTP_503",
+    "IL-03": "fetch_HTTP_503",
+    "IL-04": "fetch_HTTP_503",
+    "IL-05": "fetch_HTTP_503",
+    "IL-06": "fetch_HTTP_503",
+    "IL-07": "fetch_HTTP_503",
+    "IL-08": "fetch_HTTP_503",
+    "IL-09": "fetch_HTTP_503",
+    "IL-10": "fetch_HTTP_503",
+    "IL-11": "fetch_HTTP_503",
+    "IL-12": "fetch_HTTP_503",
+    "IL-13": "fetch_HTTP_503",
+    "IL-14": "fetch_HTTP_503",
+    "IL-15": "fetch_HTTP_503",
+    "IL-16": "fetch_HTTP_503",
+    "IL-17": "fetch_HTTP_503",
+    "IL-GOVERNOR": "fetch_HTTP_503",
+    "IL-SENATE": "fetch_HTTP_503",
+    "IN-01": "fetch_HTTP_503",
+    "IN-02": "fetch_HTTP_503",
+    "IN-03": "fetch_HTTP_503",
+    "IN-04": "fetch_HTTP_503",
+    "IN-05": "fetch_HTTP_503",
+    "IN-06": "fetch_HTTP_503",
+    "IN-07": "fetch_HTTP_503",
+    "IN-08": "fetch_HTTP_503",
+    "IN-09": "fetch_HTTP_503",
+    "KS-01": "fetch_HTTP_503",
+    "KS-02": "fetch_HTTP_503",
+    "KS-03": "fetch_HTTP_503",
+    "KS-04": "fetch_HTTP_503",
+    "KS-GOVERNOR": "fetch_HTTP_503",
+    "KS-SENATE": "fetch_HTTP_503",
+    "KY-01": "fetch_HTTP_503",
+    "KY-02": "fetch_HTTP_503",
+    "KY-03": "fetch_HTTP_503",
+    "KY-04": "fetch_HTTP_503",
+    "KY-05": "fetch_HTTP_503",
+    "KY-06": "fetch_HTTP_503",
+    "KY-SENATE": "fetch_HTTP_503",
+    "LA-01": "fetch_HTTP_503",
+    "LA-02": "fetch_HTTP_503",
+    "LA-03": "fetch_HTTP_503",
+    "LA-04": "fetch_HTTP_503",
+    "LA-05": "fetch_HTTP_503",
+    "LA-06": "fetch_HTTP_503",
+    "LA-SENATE": "fetch_HTTP_503",
+    "MA-01": "fetch_HTTP_503",
+    "MA-02": "fetch_HTTP_503",
+    "MA-03": "fetch_HTTP_503",
+    "MA-04": "fetch_HTTP_503",
+    "MA-05": "fetch_HTTP_503",
+    "MA-06": "fetch_HTTP_503",
+    "MA-07": "fetch_HTTP_503",
+    "MA-08": "fetch_HTTP_503",
+    "MA-09": "fetch_HTTP_503",
+    "MA-GOVERNOR": "fetch_HTTP_503",
+    "MA-SENATE": "fetch_HTTP_503",
+    "MD-01": "fetch_HTTP_503",
+    "MD-02": "fetch_HTTP_503",
+    "MD-03": "fetch_HTTP_503",
+    "MD-04": "fetch_HTTP_503",
+    "MD-05": "fetch_HTTP_503",
+    "MD-06": "fetch_HTTP_503",
+    "MD-07": "fetch_HTTP_503",
+    "MD-08": "fetch_HTTP_503",
+    "MD-GOVERNOR": "fetch_HTTP_503",
+    "ME-01": "fetch_HTTP_503",
+    "ME-02": "fetch_HTTP_503",
+    "ME-GOVERNOR": "fetch_HTTP_503",
+    "ME-SENATE": "fetch_HTTP_503",
+    "MI-01": "fetch_HTTP_503",
+    "MI-02": "fetch_HTTP_503",
+    "MI-03": "fetch_HTTP_503",
+    "MI-04": "fetch_HTTP_503",
+    "MI-05": "fetch_HTTP_503",
+    "MI-06": "fetch_HTTP_503",
+    "MI-07": "fetch_HTTP_503",
+    "MI-08": "fetch_HTTP_503",
+    "MI-09": "fetch_HTTP_503",
+    "MI-10": "fetch_HTTP_503",
+    "MI-11": "fetch_HTTP_503",
+    "MI-12": "fetch_HTTP_503",
+    "MI-13": "fetch_HTTP_503",
+    "MI-GOVERNOR": "fetch_HTTP_503",
+    "MI-SENATE": "fetch_HTTP_503",
+    "MN-01": "fetch_HTTP_503",
+    "MN-02": "fetch_HTTP_503",
+    "MN-03": "fetch_HTTP_503",
+    "MN-04": "fetch_HTTP_503",
+    "MN-05": "fetch_HTTP_503",
+    "MN-06": "fetch_HTTP_503",
+    "MN-07": "fetch_HTTP_503",
+    "MN-08": "fetch_HTTP_503",
+    "MN-GOVERNOR": "fetch_HTTP_503",
+    "MN-SENATE": "fetch_HTTP_503",
+    "MO-01": "fetch_HTTP_503",
+    "MO-02": "fetch_HTTP_503",
+    "MO-03": "fetch_HTTP_503",
+    "MO-04": "fetch_HTTP_503",
+    "MO-05": "fetch_HTTP_503",
+    "MO-06": "fetch_HTTP_503",
+    "MO-07": "fetch_HTTP_503",
+    "MO-08": "fetch_HTTP_503",
+    "MS-01": "fetch_HTTP_503",
+    "MS-02": "fetch_HTTP_503",
+    "MS-03": "fetch_HTTP_503",
+    "MS-04": "fetch_HTTP_503",
+    "MS-SENATE": "fetch_HTTP_503",
+    "MT-01": "fetch_HTTP_503",
+    "MT-02": "fetch_HTTP_503",
+    "MT-SENATE": "fetch_HTTP_503",
+    "NC-01": "fetch_HTTP_503",
+    "NC-02": "fetch_HTTP_503",
+    "NC-03": "fetch_HTTP_503",
+    "NC-04": "fetch_HTTP_503",
+    "NC-05": "fetch_HTTP_503",
+    "NC-06": "fetch_HTTP_503",
+    "NC-07": "fetch_HTTP_503",
+    "NC-08": "fetch_HTTP_503",
+    "NC-09": "fetch_HTTP_503",
+    "NC-10": "fetch_HTTP_503",
+    "NC-11": "fetch_HTTP_503",
+    "NC-12": "fetch_HTTP_503",
+    "NC-13": "fetch_HTTP_503",
+    "NC-14": "fetch_HTTP_503",
+    "NC-SENATE": "fetch_HTTP_503",
+    "ND-01": "fetch_HTTP_503",
+    "NE-01": "fetch_HTTP_503",
+    "NE-02": "fetch_HTTP_503",
+    "NE-03": "fetch_HTTP_503",
+    "NE-GOVERNOR": "fetch_HTTP_503",
+    "NE-SENATE": "fetch_HTTP_503",
+    "NH-01": "fetch_HTTP_503",
+    "NH-02": "fetch_HTTP_503",
+    "NH-GOVERNOR": "fetch_HTTP_503",
+    "NH-SENATE": "fetch_HTTP_503",
+    "NJ-01": "fetch_HTTP_503",
+    "NJ-02": "fetch_HTTP_503",
+    "NJ-03": "fetch_HTTP_503",
+    "NJ-04": "fetch_HTTP_503",
+    "NJ-05": "fetch_HTTP_503",
+    "NJ-06": "fetch_HTTP_503",
+    "NJ-07": "fetch_HTTP_503",
+    "NJ-08": "fetch_HTTP_503",
+    "NJ-09": "fetch_HTTP_503",
+    "NJ-10": "fetch_HTTP_503",
+    "NJ-11": "fetch_HTTP_503",
+    "NJ-12": "fetch_HTTP_503",
+    "NJ-SENATE": "fetch_HTTP_503",
+    "NM-01": "fetch_HTTP_503",
+    "NM-02": "fetch_HTTP_503",
+    "NM-03": "fetch_HTTP_503",
+    "NM-GOVERNOR": "fetch_HTTP_503",
+    "NM-SENATE": "fetch_HTTP_503",
+    "NV-01": "fetch_HTTP_503",
+    "NV-02": "fetch_HTTP_503",
+    "NV-03": "fetch_HTTP_503",
+    "NV-04": "fetch_HTTP_503",
+    "NV-GOVERNOR": "fetch_HTTP_503",
+    "NY-01": "fetch_HTTP_503",
+    "NY-02": "fetch_HTTP_503",
+    "NY-03": "fetch_HTTP_503",
+    "NY-04": "fetch_HTTP_503",
+    "NY-05": "fetch_HTTP_503",
+    "NY-06": "fetch_HTTP_503",
+    "NY-07": "fetch_HTTP_503",
+    "NY-08": "fetch_HTTP_503",
+    "NY-09": "fetch_HTTP_503",
+    "NY-10": "fetch_HTTP_503",
+    "NY-11": "fetch_HTTP_503",
+    "NY-12": "fetch_HTTP_503",
+    "NY-13": "fetch_HTTP_503",
+    "NY-14": "fetch_HTTP_503",
+    "NY-15": "fetch_HTTP_503",
+    "NY-16": "fetch_HTTP_503",
+    "NY-17": "fetch_HTTP_503",
+    "NY-18": "fetch_HTTP_503",
+    "NY-19": "fetch_HTTP_503",
+    "NY-20": "fetch_HTTP_503",
+    "NY-21": "fetch_HTTP_503",
+    "NY-22": "fetch_HTTP_503",
+    "NY-23": "fetch_HTTP_503",
+    "NY-24": "fetch_HTTP_503",
+    "NY-25": "fetch_HTTP_503",
+    "NY-26": "fetch_HTTP_503",
+    "NY-GOVERNOR": "fetch_HTTP_503",
+    "OH-01": "fetch_HTTP_503",
+    "OH-02": "fetch_HTTP_503",
+    "OH-03": "fetch_HTTP_503",
+    "OH-04": "fetch_HTTP_503",
+    "OH-05": "fetch_HTTP_503",
+    "OH-06": "fetch_HTTP_503",
+    "OH-07": "fetch_HTTP_503",
+    "OH-08": "fetch_HTTP_503",
+    "OH-09": "fetch_HTTP_503",
+    "OH-10": "fetch_HTTP_503",
+    "OH-11": "fetch_HTTP_503",
+    "OH-12": "fetch_HTTP_503",
+    "OH-13": "fetch_HTTP_503",
+    "OH-14": "fetch_HTTP_503",
+    "OH-15": "fetch_HTTP_503",
+    "OH-GOVERNOR": "fetch_HTTP_503",
+    "OH-SENATE": "fetch_HTTP_503",
+    "OK-01": "fetch_HTTP_503",
+    "OK-02": "fetch_HTTP_503",
+    "OK-03": "fetch_HTTP_503",
+    "OK-04": "fetch_HTTP_503",
+    "OK-05": "fetch_HTTP_503",
+    "OK-GOVERNOR": "fetch_HTTP_503",
+    "OK-SENATE": "fetch_HTTP_503",
+    "OR-01": "fetch_HTTP_503",
+    "OR-02": "fetch_HTTP_503",
+    "OR-03": "fetch_HTTP_503",
+    "OR-04": "fetch_HTTP_503",
+    "OR-05": "fetch_HTTP_503",
+    "OR-06": "fetch_HTTP_503",
+    "OR-GOVERNOR": "fetch_HTTP_503",
+    "OR-SENATE": "fetch_HTTP_503",
+    "PA-01": "fetch_HTTP_503",
+    "PA-02": "fetch_HTTP_503",
+    "PA-03": "fetch_HTTP_503",
+    "PA-04": "fetch_HTTP_503",
+    "PA-05": "fetch_HTTP_503",
+    "PA-06": "fetch_HTTP_503",
+    "PA-07": "fetch_HTTP_503",
+    "PA-08": "fetch_HTTP_503",
+    "PA-09": "fetch_HTTP_503",
+    "PA-10": "fetch_HTTP_503",
+    "PA-11": "fetch_HTTP_503",
+    "PA-12": "fetch_HTTP_503",
+    "PA-13": "fetch_HTTP_503",
+    "PA-14": "fetch_HTTP_503",
+    "PA-15": "fetch_HTTP_503",
+    "PA-16": "fetch_HTTP_503",
+    "PA-17": "fetch_HTTP_503",
+    "PA-GOVERNOR": "fetch_HTTP_503",
+    "RI-01": "fetch_HTTP_503",
+    "RI-02": "fetch_HTTP_503",
+    "RI-GOVERNOR": "fetch_HTTP_503",
+    "RI-SENATE": "fetch_HTTP_503",
+    "SC-01": "fetch_HTTP_503",
+    "SC-02": "fetch_HTTP_503",
+    "SC-03": "fetch_HTTP_503",
+    "SC-04": "fetch_HTTP_503",
+    "SC-05": "fetch_HTTP_503",
+    "SC-06": "fetch_HTTP_503",
+    "SC-07": "fetch_HTTP_503",
+    "SC-GOVERNOR": "fetch_HTTP_503",
+    "SC-SENATE": "fetch_HTTP_503",
+    "SD-01": "fetch_HTTP_503",
+    "SD-GOVERNOR": "fetch_HTTP_503",
+    "SD-SENATE": "fetch_HTTP_503",
+    "TN-01": "fetch_HTTP_503",
+    "TN-02": "fetch_HTTP_503",
+    "TN-03": "fetch_HTTP_503",
+    "TN-04": "fetch_HTTP_503",
+    "TN-05": "fetch_HTTP_503",
+    "TN-06": "fetch_HTTP_503",
+    "TN-07": "fetch_HTTP_503",
+    "TN-08": "fetch_HTTP_503",
+    "TN-09": "fetch_HTTP_503",
+    "TN-GOVERNOR": "fetch_HTTP_503",
+    "TN-SENATE": "fetch_HTTP_503",
+    "TX-01": "fetch_HTTP_503",
+    "TX-02": "fetch_HTTP_503",
+    "TX-03": "fetch_HTTP_503",
+    "TX-04": "fetch_HTTP_503",
+    "TX-05": "fetch_HTTP_503",
+    "TX-06": "fetch_HTTP_503",
+    "TX-07": "fetch_HTTP_503",
+    "TX-08": "fetch_HTTP_503",
+    "TX-09": "fetch_HTTP_503",
+    "TX-10": "fetch_HTTP_503",
+    "TX-11": "fetch_HTTP_503",
+    "TX-12": "fetch_HTTP_503",
+    "TX-13": "fetch_HTTP_503",
+    "TX-14": "fetch_HTTP_503",
+    "TX-15": "fetch_HTTP_503",
+    "TX-16": "fetch_HTTP_503",
+    "TX-17": "fetch_HTTP_503",
+    "TX-18": "fetch_HTTP_503",
+    "TX-19": "fetch_HTTP_503",
+    "TX-20": "fetch_HTTP_503",
+    "TX-21": "fetch_HTTP_503",
+    "TX-22": "fetch_HTTP_503",
+    "TX-23": "fetch_HTTP_503",
+    "TX-24": "fetch_HTTP_503",
+    "TX-25": "fetch_HTTP_503",
+    "TX-26": "fetch_HTTP_503",
+    "TX-27": "fetch_HTTP_503",
+    "TX-28": "fetch_HTTP_503",
+    "TX-29": "fetch_HTTP_503",
+    "TX-30": "fetch_HTTP_503",
+    "TX-31": "fetch_HTTP_503",
+    "TX-32": "fetch_HTTP_503",
+    "TX-33": "fetch_HTTP_503",
+    "TX-34": "fetch_HTTP_503",
+    "TX-35": "fetch_HTTP_503",
+    "TX-36": "fetch_HTTP_503",
+    "TX-37": "fetch_HTTP_503",
+    "TX-38": "fetch_HTTP_503",
+    "TX-GOVERNOR": "fetch_HTTP_503",
+    "TX-SENATE": "fetch_HTTP_503",
+    "UT-01": "fetch_HTTP_503",
+    "UT-02": "fetch_HTTP_503",
+    "UT-03": "fetch_HTTP_503",
+    "UT-04": "fetch_HTTP_503",
+    "VA-01": "fetch_HTTP_503",
+    "VA-02": "fetch_HTTP_503",
+    "VA-03": "fetch_HTTP_503",
+    "VA-04": "fetch_HTTP_503",
+    "VA-05": "fetch_HTTP_503",
+    "VA-06": "fetch_HTTP_503",
+    "VA-07": "fetch_HTTP_503",
+    "VA-08": "fetch_HTTP_503",
+    "VA-09": "fetch_HTTP_503",
+    "VA-10": "fetch_HTTP_503",
+    "VA-11": "fetch_HTTP_503",
+    "VA-SENATE": "fetch_HTTP_503",
+    "VT-GOVERNOR": "fetch_HTTP_503",
+    "WA-01": "fetch_HTTP_503",
+    "WA-02": "fetch_HTTP_503",
+    "WA-03": "fetch_HTTP_503",
+    "WA-04": "fetch_HTTP_503",
+    "WA-05": "fetch_HTTP_503",
+    "WA-06": "fetch_HTTP_503",
+    "WA-07": "fetch_HTTP_503",
+    "WA-08": "fetch_HTTP_503",
+    "WA-09": "fetch_HTTP_503",
+    "WA-10": "fetch_HTTP_503",
+    "WI-01": "fetch_HTTP_503",
+    "WI-02": "fetch_HTTP_503",
+    "WI-03": "fetch_HTTP_503",
+    "WI-04": "fetch_HTTP_503",
+    "WI-05": "fetch_HTTP_503",
+    "WI-06": "fetch_HTTP_503",
+    "WI-07": "fetch_HTTP_503",
+    "WI-08": "fetch_HTTP_503",
+    "WI-GOVERNOR": "fetch_HTTP_503",
+    "WV-01": "fetch_HTTP_503",
+    "WV-02": "fetch_HTTP_503",
+    "WV-SENATE": "fetch_HTTP_503",
+    "WY-01": "fetch_HTTP_503",
+    "WY-GOVERNOR": "fetch_HTTP_503",
+    "WY-SENATE": "fetch_HTTP_503"
   },
   "fallback": "Open America and state clerks only if CivicAPI has no valid current report for the contest",
   "fetched": 0,
@@ -565,28 +565,28 @@
   "providerConnectivity": {
     "KY-06": {
       "connected": false,
-      "detail": "HTTP Error 523: <none>",
+      "detail": "HTTP Error 503: Service Unavailable",
       "failure": "HTTPError",
-      "responseMs": 335
+      "responseMs": 57
     },
     "MI-SENATE": {
       "connected": false,
-      "detail": "The read operation timed out",
-      "failure": "TimeoutError",
-      "responseMs": 15025
+      "detail": "HTTP Error 503: Service Unavailable",
+      "failure": "HTTPError",
+      "responseMs": 60
     },
     "networkReachable": false,
     "statusEndpoint": {
       "connected": false,
-      "detail": "The read operation timed out",
-      "failure": "TimeoutError",
-      "responseMs": 15015
+      "detail": "HTTP Error 503: Service Unavailable",
+      "failure": "HTTPError",
+      "responseMs": 61
     }
   },
   "publishedRaces": 499,
   "raceStatuses": {
     "AK-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:18.405000Z",
       "office": "house",
@@ -595,7 +595,7 @@
       "validatedVoteTotal": 286579
     },
     "AK-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:19.353000Z",
       "office": "governor",
@@ -604,7 +604,7 @@
       "validatedVoteTotal": 284077
     },
     "AK-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:18.946000Z",
       "office": "senate",
@@ -613,7 +613,7 @@
       "validatedVoteTotal": 287479
     },
     "AL-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:17.408000Z",
       "office": "house",
@@ -622,7 +622,7 @@
       "validatedVoteTotal": 233390
     },
     "AL-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:17.579000Z",
       "office": "house",
@@ -631,7 +631,7 @@
       "validatedVoteTotal": 232031
     },
     "AL-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:17.688000Z",
       "office": "house",
@@ -640,7 +640,7 @@
       "validatedVoteTotal": 222088
     },
     "AL-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:17.811000Z",
       "office": "house",
@@ -649,7 +649,7 @@
       "validatedVoteTotal": 213943
     },
     "AL-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:17.923000Z",
       "office": "house",
@@ -658,7 +658,7 @@
       "validatedVoteTotal": 267697
     },
     "AL-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:18.031000Z",
       "office": "house",
@@ -667,7 +667,7 @@
       "validatedVoteTotal": 261310
     },
     "AL-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T06:03:59.956308Z",
       "lastValidatedResultAt": "2026-11-04T06:04:39.995000Z",
       "office": "house",
@@ -676,7 +676,7 @@
       "validatedVoteTotal": 251908
     },
     "AL-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:18.445000Z",
       "office": "governor",
@@ -685,7 +685,7 @@
       "validatedVoteTotal": 1679778
     },
     "AL-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:18.242000Z",
       "office": "senate",
@@ -694,7 +694,7 @@
       "validatedVoteTotal": 1677225
     },
     "AR-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:44:09.001000Z",
       "office": "house",
@@ -703,7 +703,7 @@
       "validatedVoteTotal": 194546
     },
     "AR-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:44:09.117000Z",
       "office": "house",
@@ -712,7 +712,7 @@
       "validatedVoteTotal": 251216
     },
     "AR-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:10:15.442000Z",
       "office": "house",
@@ -721,7 +721,7 @@
       "validatedVoteTotal": 232515
     },
     "AR-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T22:19:11.788000Z",
       "office": "house",
@@ -730,7 +730,7 @@
       "validatedVoteTotal": 200889
     },
     "AR-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T22:19:10.138000Z",
       "office": "governor",
@@ -739,7 +739,7 @@
       "validatedVoteTotal": 888078
     },
     "AR-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T22:19:11.943000Z",
       "office": "senate",
@@ -748,7 +748,7 @@
       "validatedVoteTotal": 888142
     },
     "AZ-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T10:13:02.403182Z",
       "lastValidatedResultAt": "2026-11-12T10:07:48.694000Z",
       "office": "house",
@@ -757,7 +757,7 @@
       "validatedVoteTotal": 354903
     },
     "AZ-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:31:38.711000Z",
       "office": "house",
@@ -766,7 +766,7 @@
       "validatedVoteTotal": 329857
     },
     "AZ-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T10:13:02.403182Z",
       "lastValidatedResultAt": "2026-11-12T10:07:49.071000Z",
       "office": "house",
@@ -775,7 +775,7 @@
       "validatedVoteTotal": 150872
     },
     "AZ-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T10:13:02.403182Z",
       "lastValidatedResultAt": "2026-11-12T10:07:49.194000Z",
       "office": "house",
@@ -784,7 +784,7 @@
       "validatedVoteTotal": 255611
     },
     "AZ-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T10:13:02.403182Z",
       "lastValidatedResultAt": "2026-11-12T10:07:49.336000Z",
       "office": "house",
@@ -793,7 +793,7 @@
       "validatedVoteTotal": 325574
     },
     "AZ-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:06:56.025000Z",
       "office": "house",
@@ -802,7 +802,7 @@
       "validatedVoteTotal": 359224
     },
     "AZ-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:06:57.341000Z",
       "office": "house",
@@ -811,7 +811,7 @@
       "validatedVoteTotal": 206263
     },
     "AZ-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T10:13:02.403182Z",
       "lastValidatedResultAt": "2026-11-12T10:07:50.296000Z",
       "office": "house",
@@ -820,7 +820,7 @@
       "validatedVoteTotal": 287827
     },
     "AZ-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:54:49.864000Z",
       "office": "house",
@@ -829,7 +829,7 @@
       "validatedVoteTotal": 289987
     },
     "AZ-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:06:59.932000Z",
       "office": "governor",
@@ -838,7 +838,7 @@
       "validatedVoteTotal": 2579147
     },
     "CA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.632000Z",
       "office": "house",
@@ -847,7 +847,7 @@
       "validatedVoteTotal": 290327
     },
     "CA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.891000Z",
       "office": "house",
@@ -856,7 +856,7 @@
       "validatedVoteTotal": 321882
     },
     "CA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.093000Z",
       "office": "house",
@@ -865,7 +865,7 @@
       "validatedVoteTotal": 309087
     },
     "CA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.237000Z",
       "office": "house",
@@ -874,7 +874,7 @@
       "validatedVoteTotal": 259719
     },
     "CA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.559000Z",
       "office": "house",
@@ -883,7 +883,7 @@
       "validatedVoteTotal": 296505
     },
     "CA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.679000Z",
       "office": "house",
@@ -892,7 +892,7 @@
       "validatedVoteTotal": 278643
     },
     "CA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.790000Z",
       "office": "house",
@@ -901,7 +901,7 @@
       "validatedVoteTotal": 256153
     },
     "CA-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.910000Z",
       "office": "house",
@@ -910,7 +910,7 @@
       "validatedVoteTotal": 261670
     },
     "CA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:46.016000Z",
       "office": "house",
@@ -919,7 +919,7 @@
       "validatedVoteTotal": 216081
     },
     "CA-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:40.289000Z",
       "office": "house",
@@ -928,7 +928,7 @@
       "validatedVoteTotal": 314997
     },
     "CA-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:40.724000Z",
       "office": "house",
@@ -937,7 +937,7 @@
       "validatedVoteTotal": 302174
     },
     "CA-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:40.464000Z",
       "office": "house",
@@ -946,7 +946,7 @@
       "validatedVoteTotal": 257852
     },
     "CA-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:40.559000Z",
       "office": "house",
@@ -955,7 +955,7 @@
       "validatedVoteTotal": 175219
     },
     "CA-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:40.669000Z",
       "office": "house",
@@ -964,7 +964,7 @@
       "validatedVoteTotal": 212719
     },
     "CA-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:41.086000Z",
       "office": "house",
@@ -973,7 +973,7 @@
       "validatedVoteTotal": 246590
     },
     "CA-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:40.910000Z",
       "office": "house",
@@ -982,7 +982,7 @@
       "validatedVoteTotal": 281907
     },
     "CA-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.010000Z",
       "office": "house",
@@ -991,7 +991,7 @@
       "validatedVoteTotal": 212552
     },
     "CA-18": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.414000Z",
       "office": "house",
@@ -1000,7 +1000,7 @@
       "validatedVoteTotal": 200179
     },
     "CA-19": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.519000Z",
       "office": "house",
@@ -1009,7 +1009,7 @@
       "validatedVoteTotal": 312592
     },
     "CA-20": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.737000Z",
       "office": "house",
@@ -1018,7 +1018,7 @@
       "validatedVoteTotal": 253005
     },
     "CA-21": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:41.846000Z",
       "office": "house",
@@ -1027,7 +1027,7 @@
       "validatedVoteTotal": 168991
     },
     "CA-22": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.006000Z",
       "office": "house",
@@ -1036,7 +1036,7 @@
       "validatedVoteTotal": 152060
     },
     "CA-23": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.113000Z",
       "office": "house",
@@ -1045,7 +1045,7 @@
       "validatedVoteTotal": 217571
     },
     "CA-24": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.233000Z",
       "office": "house",
@@ -1054,7 +1054,7 @@
       "validatedVoteTotal": 296815
     },
     "CA-25": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.342000Z",
       "office": "house",
@@ -1063,7 +1063,7 @@
       "validatedVoteTotal": 223448
     },
     "CA-26": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.458000Z",
       "office": "house",
@@ -1072,7 +1072,7 @@
       "validatedVoteTotal": 281788
     },
     "CA-27": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.571000Z",
       "office": "house",
@@ -1081,7 +1081,7 @@
       "validatedVoteTotal": 232448
     },
     "CA-28": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.671000Z",
       "office": "house",
@@ -1090,7 +1090,7 @@
       "validatedVoteTotal": 261248
     },
     "CA-29": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:42.777000Z",
       "office": "house",
@@ -1099,7 +1099,7 @@
       "validatedVoteTotal": 175124
     },
     "CA-30": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.002000Z",
       "office": "house",
@@ -1108,7 +1108,7 @@
       "validatedVoteTotal": 260130
     },
     "CA-31": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.102000Z",
       "office": "house",
@@ -1117,7 +1117,7 @@
       "validatedVoteTotal": 238943
     },
     "CA-32": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.219000Z",
       "office": "house",
@@ -1126,7 +1126,7 @@
       "validatedVoteTotal": 276348
     },
     "CA-33": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.329000Z",
       "office": "house",
@@ -1135,7 +1135,7 @@
       "validatedVoteTotal": 205167
     },
     "CA-34": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.441000Z",
       "office": "house",
@@ -1144,7 +1144,7 @@
       "validatedVoteTotal": 174939
     },
     "CA-35": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.547000Z",
       "office": "house",
@@ -1153,7 +1153,7 @@
       "validatedVoteTotal": 212487
     },
     "CA-36": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.654000Z",
       "office": "house",
@@ -1162,7 +1162,7 @@
       "validatedVoteTotal": 307093
     },
     "CA-37": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.760000Z",
       "office": "house",
@@ -1171,7 +1171,7 @@
       "validatedVoteTotal": 183844
     },
     "CA-38": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.870000Z",
       "office": "house",
@@ -1180,7 +1180,7 @@
       "validatedVoteTotal": 215810
     },
     "CA-39": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:43.977000Z",
       "office": "house",
@@ -1189,7 +1189,7 @@
       "validatedVoteTotal": 198958
     },
     "CA-40": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.208000Z",
       "office": "house",
@@ -1198,7 +1198,7 @@
       "validatedVoteTotal": 252616
     },
     "CA-41": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.305000Z",
       "office": "house",
@@ -1207,7 +1207,7 @@
       "validatedVoteTotal": 253551
     },
     "CA-42": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.408000Z",
       "office": "house",
@@ -1216,7 +1216,7 @@
       "validatedVoteTotal": 283378
     },
     "CA-43": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.510000Z",
       "office": "house",
@@ -1225,7 +1225,7 @@
       "validatedVoteTotal": 188412
     },
     "CA-44": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.607000Z",
       "office": "house",
@@ -1234,7 +1234,7 @@
       "validatedVoteTotal": 182249
     },
     "CA-45": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.723000Z",
       "office": "house",
@@ -1243,7 +1243,7 @@
       "validatedVoteTotal": 249128
     },
     "CA-46": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.827000Z",
       "office": "house",
@@ -1252,7 +1252,7 @@
       "validatedVoteTotal": 195418
     },
     "CA-47": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:44.930000Z",
       "office": "house",
@@ -1261,7 +1261,7 @@
       "validatedVoteTotal": 285407
     },
     "CA-48": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.031000Z",
       "office": "house",
@@ -1270,7 +1270,7 @@
       "validatedVoteTotal": 281827
     },
     "CA-49": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:45.138000Z",
       "office": "house",
@@ -1279,7 +1279,7 @@
       "validatedVoteTotal": 324323
     },
     "CA-50": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:40:53.976000Z",
       "office": "house",
@@ -1288,7 +1288,7 @@
       "validatedVoteTotal": 311053
     },
     "CA-51": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:40:54.049000Z",
       "office": "house",
@@ -1297,7 +1297,7 @@
       "validatedVoteTotal": 291686
     },
     "CA-52": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:40:54.118000Z",
       "office": "house",
@@ -1306,7 +1306,7 @@
       "validatedVoteTotal": 221665
     },
     "CA-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:39.382000Z",
       "office": "governor",
@@ -1315,7 +1315,7 @@
       "validatedVoteTotal": 13311967
     },
     "CO-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:07:55.214000Z",
       "office": "house",
@@ -1324,7 +1324,7 @@
       "validatedVoteTotal": 305110
     },
     "CO-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:27.779000Z",
       "office": "house",
@@ -1333,7 +1333,7 @@
       "validatedVoteTotal": 372997
     },
     "CO-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:21.213000Z",
       "office": "house",
@@ -1342,7 +1342,7 @@
       "validatedVoteTotal": 336067
     },
     "CO-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:28.197000Z",
       "office": "house",
@@ -1351,7 +1351,7 @@
       "validatedVoteTotal": 384720
     },
     "CO-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:26:11.741000Z",
       "office": "house",
@@ -1360,7 +1360,7 @@
       "validatedVoteTotal": 311274
     },
     "CO-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:07:59.937000Z",
       "office": "house",
@@ -1369,7 +1369,7 @@
       "validatedVoteTotal": 296725
     },
     "CO-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:42:28.480000Z",
       "office": "house",
@@ -1378,7 +1378,7 @@
       "validatedVoteTotal": 378915
     },
     "CO-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T10:42:54.345431Z",
       "lastValidatedResultAt": "2026-11-19T10:08:32.715000Z",
       "office": "house",
@@ -1387,7 +1387,7 @@
       "validatedVoteTotal": 289932
     },
     "CO-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:21.877000Z",
       "office": "governor",
@@ -1396,7 +1396,7 @@
       "validatedVoteTotal": 2681427
     },
     "CO-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:23.082000Z",
       "office": "senate",
@@ -1405,7 +1405,7 @@
       "validatedVoteTotal": 2693694
     },
     "CT-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:31:25.734000Z",
       "office": "house",
@@ -1414,7 +1414,7 @@
       "validatedVoteTotal": 253396
     },
     "CT-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:07:16.741000Z",
       "office": "house",
@@ -1423,7 +1423,7 @@
       "validatedVoteTotal": 292064
     },
     "CT-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T18:51:52.410769Z",
       "lastValidatedResultAt": "2026-11-09T18:28:34.372000Z",
       "office": "house",
@@ -1432,7 +1432,7 @@
       "validatedVoteTotal": 247131
     },
     "CT-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:02:28.925000Z",
       "office": "house",
@@ -1441,7 +1441,7 @@
       "validatedVoteTotal": 240138
     },
     "CT-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-28T10:48:40.788324Z",
       "lastValidatedResultAt": "2026-11-28T07:02:21.742000Z",
       "office": "house",
@@ -1450,7 +1450,7 @@
       "validatedVoteTotal": 253100
     },
     "CT-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:07:16.507000Z",
       "office": "governor",
@@ -1459,7 +1459,7 @@
       "validatedVoteTotal": 1298230
     },
     "DE-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T20:59:29.666575Z",
       "lastValidatedResultAt": "2026-11-10T20:54:29.151000Z",
       "office": "house",
@@ -1468,7 +1468,7 @@
       "validatedVoteTotal": 378703
     },
     "DE-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T20:59:29.666575Z",
       "lastValidatedResultAt": "2026-11-10T20:54:29.332000Z",
       "office": "senate",
@@ -1477,7 +1477,7 @@
       "validatedVoteTotal": 378424
     },
     "FL-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:18.647000Z",
       "office": "house",
@@ -1486,7 +1486,7 @@
       "validatedVoteTotal": 291041
     },
     "FL-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:39:49.602000Z",
       "office": "house",
@@ -1495,7 +1495,7 @@
       "validatedVoteTotal": 309507
     },
     "FL-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:19.275000Z",
       "office": "house",
@@ -1504,7 +1504,7 @@
       "validatedVoteTotal": 300461
     },
     "FL-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:19.603000Z",
       "office": "house",
@@ -1513,7 +1513,7 @@
       "validatedVoteTotal": 301173
     },
     "FL-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:19.882000Z",
       "office": "house",
@@ -1522,7 +1522,7 @@
       "validatedVoteTotal": 334118
     },
     "FL-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:23:36.304000Z",
       "office": "house",
@@ -1531,7 +1531,7 @@
       "validatedVoteTotal": 331821
     },
     "FL-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:25:48.011000Z",
       "office": "house",
@@ -1540,7 +1540,7 @@
       "validatedVoteTotal": 324469
     },
     "FL-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T23:54:33.475340Z",
       "lastValidatedResultAt": "2026-11-07T23:35:00.595000Z",
       "office": "house",
@@ -1549,7 +1549,7 @@
       "validatedVoteTotal": 319595
     },
     "FL-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:20.934000Z",
       "office": "house",
@@ -1558,12 +1558,12 @@
       "validatedVoteTotal": 285139
     },
     "FL-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "house",
       "status": "source_error"
     },
     "FL-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:21.157000Z",
       "office": "house",
@@ -1572,7 +1572,7 @@
       "validatedVoteTotal": 365778
     },
     "FL-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:54:56.732000Z",
       "office": "house",
@@ -1581,7 +1581,7 @@
       "validatedVoteTotal": 286137
     },
     "FL-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:39:51.381000Z",
       "office": "house",
@@ -1590,7 +1590,7 @@
       "validatedVoteTotal": 313670
     },
     "FL-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:54:57.146000Z",
       "office": "house",
@@ -1599,7 +1599,7 @@
       "validatedVoteTotal": 300617
     },
     "FL-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:54:57.591000Z",
       "office": "house",
@@ -1608,7 +1608,7 @@
       "validatedVoteTotal": 301391
     },
     "FL-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:22.267000Z",
       "office": "house",
@@ -1617,7 +1617,7 @@
       "validatedVoteTotal": 343074
     },
     "FL-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:22.433000Z",
       "office": "house",
@@ -1626,7 +1626,7 @@
       "validatedVoteTotal": 357914
     },
     "FL-18": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:54:58.407000Z",
       "office": "house",
@@ -1635,7 +1635,7 @@
       "validatedVoteTotal": 273618
     },
     "FL-19": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:22.865000Z",
       "office": "house",
@@ -1644,7 +1644,7 @@
       "validatedVoteTotal": 325257
     },
     "FL-20": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T23:54:33.475340Z",
       "lastValidatedResultAt": "2026-11-07T23:35:05.623000Z",
       "office": "house",
@@ -1653,7 +1653,7 @@
       "validatedVoteTotal": 245706
     },
     "FL-21": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:23.112000Z",
       "office": "house",
@@ -1662,7 +1662,7 @@
       "validatedVoteTotal": 342217
     },
     "FL-22": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:23.226000Z",
       "office": "house",
@@ -1671,7 +1671,7 @@
       "validatedVoteTotal": 295126
     },
     "FL-23": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T23:54:33.475340Z",
       "lastValidatedResultAt": "2026-11-07T23:35:07.084000Z",
       "office": "house",
@@ -1680,7 +1680,7 @@
       "validatedVoteTotal": 258967
     },
     "FL-24": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:23.486000Z",
       "office": "house",
@@ -1689,7 +1689,7 @@
       "validatedVoteTotal": 204862
     },
     "FL-25": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:23.725000Z",
       "office": "house",
@@ -1698,7 +1698,7 @@
       "validatedVoteTotal": 280907
     },
     "FL-26": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:52.166000Z",
       "office": "house",
@@ -1707,7 +1707,7 @@
       "validatedVoteTotal": 231857
     },
     "FL-27": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T23:54:33.475340Z",
       "lastValidatedResultAt": "2026-11-07T23:35:08.131000Z",
       "office": "house",
@@ -1716,7 +1716,7 @@
       "validatedVoteTotal": 247966
     },
     "FL-28": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:56:13.360000Z",
       "office": "house",
@@ -1725,7 +1725,7 @@
       "validatedVoteTotal": 236399
     },
     "FL-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:23:50.072000Z",
       "office": "governor",
@@ -1734,7 +1734,7 @@
       "validatedVoteTotal": 8279579
     },
     "FL-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:23:43.544000Z",
       "office": "senate",
@@ -1743,7 +1743,7 @@
       "validatedVoteTotal": 8281030
     },
     "GA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T10:24:58.592175Z",
       "lastValidatedResultAt": "2026-11-20T10:06:16.699000Z",
       "office": "house",
@@ -1752,7 +1752,7 @@
       "validatedVoteTotal": 272877
     },
     "GA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T22:59:06.711000Z",
       "office": "house",
@@ -1761,7 +1761,7 @@
       "validatedVoteTotal": 244060
     },
     "GA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:02.806000Z",
       "office": "house",
@@ -1770,7 +1770,7 @@
       "validatedVoteTotal": 321867
     },
     "GA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:03.317000Z",
       "office": "house",
@@ -1779,7 +1779,7 @@
       "validatedVoteTotal": 262984
     },
     "GA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:03.508000Z",
       "office": "house",
@@ -1788,7 +1788,7 @@
       "validatedVoteTotal": 304784
     },
     "GA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:03.753000Z",
       "office": "house",
@@ -1797,7 +1797,7 @@
       "validatedVoteTotal": 326403
     },
     "GA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:12:58.293000Z",
       "office": "house",
@@ -1806,7 +1806,7 @@
       "validatedVoteTotal": 341082
     },
     "GA-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T10:24:58.592175Z",
       "lastValidatedResultAt": "2026-11-20T10:06:20.393000Z",
       "office": "house",
@@ -1815,7 +1815,7 @@
       "validatedVoteTotal": 265179
     },
     "GA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T02:12:23.250797Z",
       "lastValidatedResultAt": "2026-11-10T02:09:04.332000Z",
       "office": "house",
@@ -1824,7 +1824,7 @@
       "validatedVoteTotal": 308639
     },
     "GA-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:53:33.070000Z",
       "office": "house",
@@ -1833,7 +1833,7 @@
       "validatedVoteTotal": 325970
     },
     "GA-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:05.359000Z",
       "office": "house",
@@ -1842,7 +1842,7 @@
       "validatedVoteTotal": 329197
     },
     "GA-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:53:33.291000Z",
       "office": "house",
@@ -1851,7 +1851,7 @@
       "validatedVoteTotal": 270542
     },
     "GA-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:53:39.474000Z",
       "office": "house",
@@ -1860,7 +1860,7 @@
       "validatedVoteTotal": 310774
     },
     "GA-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:02:06.055000Z",
       "office": "house",
@@ -1869,7 +1869,7 @@
       "validatedVoteTotal": 287276
     },
     "GA-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T10:24:58.592175Z",
       "lastValidatedResultAt": "2026-11-20T10:06:23.401000Z",
       "office": "governor",
@@ -1878,7 +1878,7 @@
       "validatedVoteTotal": 4184844
     },
     "GA-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T10:24:58.592175Z",
       "lastValidatedResultAt": "2026-11-20T10:06:22.869000Z",
       "office": "senate",
@@ -1887,7 +1887,7 @@
       "validatedVoteTotal": 4182732
     },
     "HI-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T15:18:50.436919Z",
       "lastValidatedResultAt": "2026-11-11T15:13:03.365000Z",
       "office": "house",
@@ -1896,7 +1896,7 @@
       "validatedVoteTotal": 176004
     },
     "HI-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T15:18:50.436919Z",
       "lastValidatedResultAt": "2026-11-11T15:13:03.504000Z",
       "office": "house",
@@ -1905,7 +1905,7 @@
       "validatedVoteTotal": 195372
     },
     "HI-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T15:18:50.436919Z",
       "lastValidatedResultAt": "2026-11-11T15:13:03.624000Z",
       "office": "governor",
@@ -1914,7 +1914,7 @@
       "validatedVoteTotal": 384703
     },
     "IA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:46:48.896000Z",
       "office": "house",
@@ -1923,7 +1923,7 @@
       "validatedVoteTotal": 347394
     },
     "IA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:35:44.601000Z",
       "office": "house",
@@ -1932,7 +1932,7 @@
       "validatedVoteTotal": 346560
     },
     "IA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:35:44.764000Z",
       "office": "house",
@@ -1941,7 +1941,7 @@
       "validatedVoteTotal": 353991
     },
     "IA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:56:01.786000Z",
       "office": "house",
@@ -1950,7 +1950,7 @@
       "validatedVoteTotal": 303490
     },
     "IA-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:56:03.251000Z",
       "office": "governor",
@@ -1959,7 +1959,7 @@
       "validatedVoteTotal": 1369351
     },
     "IA-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:56:02.226000Z",
       "office": "senate",
@@ -1968,7 +1968,7 @@
       "validatedVoteTotal": 1363371
     },
     "ID-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:48.461000Z",
       "office": "house",
@@ -1977,7 +1977,7 @@
       "validatedVoteTotal": 381356
     },
     "ID-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:48.866000Z",
       "office": "house",
@@ -1986,7 +1986,7 @@
       "validatedVoteTotal": 330667
     },
     "ID-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T22:13:58.924000Z",
       "office": "governor",
@@ -1995,7 +1995,7 @@
       "validatedVoteTotal": 717758
     },
     "ID-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:48.233000Z",
       "office": "senate",
@@ -2004,7 +2004,7 @@
       "validatedVoteTotal": 713281
     },
     "IL-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:13.442000Z",
       "office": "house",
@@ -2013,7 +2013,7 @@
       "validatedVoteTotal": 243816
     },
     "IL-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:14.786000Z",
       "office": "house",
@@ -2022,7 +2022,7 @@
       "validatedVoteTotal": 218446
     },
     "IL-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:51.564000Z",
       "office": "house",
@@ -2031,7 +2031,7 @@
       "validatedVoteTotal": 204917
     },
     "IL-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:51.671000Z",
       "office": "house",
@@ -2040,7 +2040,7 @@
       "validatedVoteTotal": 164261
     },
     "IL-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:51.765000Z",
       "office": "house",
@@ -2049,7 +2049,7 @@
       "validatedVoteTotal": 280535
     },
     "IL-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:51.858000Z",
       "office": "house",
@@ -2058,7 +2058,7 @@
       "validatedVoteTotal": 268992
     },
     "IL-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:51.960000Z",
       "office": "house",
@@ -2067,7 +2067,7 @@
       "validatedVoteTotal": 210224
     },
     "IL-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:52.049000Z",
       "office": "house",
@@ -2076,7 +2076,7 @@
       "validatedVoteTotal": 217406
     },
     "IL-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:52.147000Z",
       "office": "house",
@@ -2085,7 +2085,7 @@
       "validatedVoteTotal": 265706
     },
     "IL-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:02:52.245000Z",
       "office": "house",
@@ -2094,7 +2094,7 @@
       "validatedVoteTotal": 243213
     },
     "IL-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:28:49.898000Z",
       "office": "house",
@@ -2103,7 +2103,7 @@
       "validatedVoteTotal": 270404
     },
     "IL-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:19.528000Z",
       "office": "house",
@@ -2112,7 +2112,7 @@
       "validatedVoteTotal": 282197
     },
     "IL-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:19.629000Z",
       "office": "house",
@@ -2121,7 +2121,7 @@
       "validatedVoteTotal": 252548
     },
     "IL-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:43:14.434000Z",
       "office": "house",
@@ -2130,7 +2130,7 @@
       "validatedVoteTotal": 249656
     },
     "IL-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:19.825000Z",
       "office": "house",
@@ -2139,7 +2139,7 @@
       "validatedVoteTotal": 288572
     },
     "IL-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:19.926000Z",
       "office": "house",
@@ -2148,7 +2148,7 @@
       "validatedVoteTotal": 296312
     },
     "IL-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T20:02:20.007000Z",
       "office": "house",
@@ -2157,7 +2157,7 @@
       "validatedVoteTotal": 236354
     },
     "IL-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:43:15.485000Z",
       "office": "governor",
@@ -2166,7 +2166,7 @@
       "validatedVoteTotal": 4228381
     },
     "IL-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:43:15.039000Z",
       "office": "senate",
@@ -2175,7 +2175,7 @@
       "validatedVoteTotal": 4215758
     },
     "IN-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:07.446000Z",
       "office": "house",
@@ -2184,7 +2184,7 @@
       "validatedVoteTotal": 225805
     },
     "IN-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:48:33.644000Z",
       "office": "house",
@@ -2193,7 +2193,7 @@
       "validatedVoteTotal": 193239
     },
     "IN-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:07.676000Z",
       "office": "house",
@@ -2202,7 +2202,7 @@
       "validatedVoteTotal": 200059
     },
     "IN-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:07.797000Z",
       "office": "house",
@@ -2211,7 +2211,7 @@
       "validatedVoteTotal": 212568
     },
     "IN-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:07.912000Z",
       "office": "house",
@@ -2220,7 +2220,7 @@
       "validatedVoteTotal": 260395
     },
     "IN-06": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T19:55:40.638364Z",
       "lastValidatedResultAt": "2026-11-15T19:55:01.070000Z",
       "office": "house",
@@ -2229,7 +2229,7 @@
       "validatedVoteTotal": 201851
     },
     "IN-07": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:48:34.529000Z",
       "office": "house",
@@ -2238,7 +2238,7 @@
       "validatedVoteTotal": 207053
     },
     "IN-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:08.706000Z",
       "office": "house",
@@ -2247,7 +2247,7 @@
       "validatedVoteTotal": 213093
     },
     "IN-09": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:03:08.803000Z",
       "office": "house",
@@ -2256,7 +2256,7 @@
       "validatedVoteTotal": 226036
     },
     "KS-01": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:57:29.663280Z",
       "lastValidatedResultAt": "2026-11-07T00:54:50.263000Z",
       "office": "house",
@@ -2265,7 +2265,7 @@
       "validatedVoteTotal": 253318
     },
     "KS-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:57:29.663280Z",
       "lastValidatedResultAt": "2026-11-07T00:54:50.535000Z",
       "office": "house",
@@ -2274,7 +2274,7 @@
       "validatedVoteTotal": 245721
     },
     "KS-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-06T23:52:51.932000Z",
       "office": "house",
@@ -2283,7 +2283,7 @@
       "validatedVoteTotal": 337509
     },
     "KS-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:57:29.663280Z",
       "lastValidatedResultAt": "2026-11-07T00:54:50.718000Z",
       "office": "house",
@@ -2292,7 +2292,7 @@
       "validatedVoteTotal": 259910
     },
     "KS-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:57:29.663280Z",
       "lastValidatedResultAt": "2026-11-07T00:54:51.158000Z",
       "office": "governor",
@@ -2301,7 +2301,7 @@
       "validatedVoteTotal": 1094842
     },
     "KS-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:57:29.663280Z",
       "lastValidatedResultAt": "2026-11-07T00:54:50.938000Z",
       "office": "senate",
@@ -2310,7 +2310,7 @@
       "validatedVoteTotal": 1099896
     },
     "KY-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:29.188000Z",
       "office": "house",
@@ -2319,7 +2319,7 @@
       "validatedVoteTotal": 227902
     },
     "KY-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:30:29.043000Z",
       "office": "house",
@@ -2328,7 +2328,7 @@
       "validatedVoteTotal": 231057
     },
     "KY-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:29.626000Z",
       "office": "house",
@@ -2337,7 +2337,7 @@
       "validatedVoteTotal": 248492
     },
     "KY-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:30:29.376000Z",
       "office": "house",
@@ -2346,7 +2346,7 @@
       "validatedVoteTotal": 253820
     },
     "KY-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:30.081000Z",
       "office": "house",
@@ -2355,7 +2355,7 @@
       "validatedVoteTotal": 196506
     },
     "KY-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:30.349000Z",
       "office": "house",
@@ -2364,7 +2364,7 @@
       "validatedVoteTotal": 263353
     },
     "KY-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:30:30.167000Z",
       "office": "senate",
@@ -2373,7 +2373,7 @@
       "validatedVoteTotal": 1425885
     },
     "LA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:48:31.090000Z",
       "office": "house",
@@ -2382,7 +2382,7 @@
       "validatedVoteTotal": 263391
     },
     "LA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:48:31.231000Z",
       "office": "house",
@@ -2391,7 +2391,7 @@
       "validatedVoteTotal": 240616
     },
     "LA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-07T00:10:58.149000Z",
       "office": "house",
@@ -2400,7 +2400,7 @@
       "validatedVoteTotal": 234995
     },
     "LA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:48:31.433000Z",
       "office": "house",
@@ -2409,7 +2409,7 @@
       "validatedVoteTotal": 230359
     },
     "LA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:48:31.541000Z",
       "office": "house",
@@ -2418,7 +2418,7 @@
       "validatedVoteTotal": 227923
     },
     "LA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:32:59.433000Z",
       "office": "house",
@@ -2427,7 +2427,7 @@
       "validatedVoteTotal": 262712
     },
     "LA-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-15T00:11:12.090359Z",
       "lastValidatedResultAt": "2026-11-14T23:32:59.580000Z",
       "office": "senate",
@@ -2436,7 +2436,7 @@
       "validatedVoteTotal": 1466982
     },
     "MA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:39.165000Z",
       "office": "house",
@@ -2445,12 +2445,12 @@
       "validatedVoteTotal": 275396
     },
     "MA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "house",
       "status": "source_error"
     },
     "MA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:39.538000Z",
       "office": "house",
@@ -2459,7 +2459,7 @@
       "validatedVoteTotal": 267601
     },
     "MA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:39.637000Z",
       "office": "house",
@@ -2468,12 +2468,12 @@
       "validatedVoteTotal": 301973
     },
     "MA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "house",
       "status": "source_error"
     },
     "MA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:39.839000Z",
       "office": "house",
@@ -2482,12 +2482,12 @@
       "validatedVoteTotal": 333166
     },
     "MA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "house",
       "status": "source_error"
     },
     "MA-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:40.028000Z",
       "office": "house",
@@ -2496,7 +2496,7 @@
       "validatedVoteTotal": 292720
     },
     "MA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:40.195000Z",
       "office": "house",
@@ -2505,7 +2505,7 @@
       "validatedVoteTotal": 357871
     },
     "MA-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:40.880000Z",
       "office": "governor",
@@ -2514,7 +2514,7 @@
       "validatedVoteTotal": 2711615
     },
     "MA-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T10:02:40.543000Z",
       "office": "senate",
@@ -2523,7 +2523,7 @@
       "validatedVoteTotal": 2694427
     },
     "MD-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:47:42.261000Z",
       "office": "house",
@@ -2532,7 +2532,7 @@
       "validatedVoteTotal": 317083
     },
     "MD-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:19:58.240000Z",
       "office": "house",
@@ -2541,7 +2541,7 @@
       "validatedVoteTotal": 291920
     },
     "MD-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:47:42.473000Z",
       "office": "house",
@@ -2550,7 +2550,7 @@
       "validatedVoteTotal": 313067
     },
     "MD-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:44:14.807000Z",
       "office": "house",
@@ -2559,7 +2559,7 @@
       "validatedVoteTotal": 204679
     },
     "MD-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:44:15.479000Z",
       "office": "house",
@@ -2568,7 +2568,7 @@
       "validatedVoteTotal": 323700
     },
     "MD-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:12:30.891000Z",
       "office": "house",
@@ -2577,7 +2577,7 @@
       "validatedVoteTotal": 278186
     },
     "MD-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:19:58.659000Z",
       "office": "house",
@@ -2586,7 +2586,7 @@
       "validatedVoteTotal": 219664
     },
     "MD-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:12:31.045000Z",
       "office": "house",
@@ -2595,7 +2595,7 @@
       "validatedVoteTotal": 294568
     },
     "MD-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:44:18.093000Z",
       "office": "governor",
@@ -2604,7 +2604,7 @@
       "validatedVoteTotal": 2254987
     },
     "ME-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T21:07:55.454000Z",
       "office": "house",
@@ -2613,7 +2613,7 @@
       "validatedVoteTotal": 375045
     },
     "ME-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:11:12.944000Z",
       "office": "house",
@@ -2622,7 +2622,7 @@
       "validatedVoteTotal": 335380
     },
     "ME-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T21:07:57.208000Z",
       "office": "governor",
@@ -2631,7 +2631,7 @@
       "validatedVoteTotal": 711565
     },
     "ME-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:58:06.946000Z",
       "office": "senate",
@@ -2640,7 +2640,7 @@
       "validatedVoteTotal": 709758
     },
     "MI-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:59:59.142000Z",
       "office": "house",
@@ -2649,7 +2649,7 @@
       "validatedVoteTotal": 404950
     },
     "MI-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:59:59.383000Z",
       "office": "house",
@@ -2658,7 +2658,7 @@
       "validatedVoteTotal": 358742
     },
     "MI-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:59:59.525000Z",
       "office": "house",
@@ -2667,7 +2667,7 @@
       "validatedVoteTotal": 372428
     },
     "MI-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:55:38.150000Z",
       "office": "house",
@@ -2676,7 +2676,7 @@
       "validatedVoteTotal": 371758
     },
     "MI-05": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:43:27.872000Z",
       "office": "house",
@@ -2685,7 +2685,7 @@
       "validatedVoteTotal": 337595
     },
     "MI-06": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T20:59:29.666575Z",
       "lastValidatedResultAt": "2026-11-10T20:51:51.178000Z",
       "office": "house",
@@ -2694,7 +2694,7 @@
       "validatedVoteTotal": 390218
     },
     "MI-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:36:15.202000Z",
       "office": "house",
@@ -2703,7 +2703,7 @@
       "validatedVoteTotal": 397486
     },
     "MI-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:43:28.699000Z",
       "office": "house",
@@ -2712,7 +2712,7 @@
       "validatedVoteTotal": 352924
     },
     "MI-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T22:16:00.492000Z",
       "office": "house",
@@ -2721,7 +2721,7 @@
       "validatedVoteTotal": 395847
     },
     "MI-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:36:15.615000Z",
       "office": "house",
@@ -2730,7 +2730,7 @@
       "validatedVoteTotal": 359286
     },
     "MI-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:55:45.068000Z",
       "office": "house",
@@ -2739,7 +2739,7 @@
       "validatedVoteTotal": 392301
     },
     "MI-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:53:26.911000Z",
       "office": "house",
@@ -2748,7 +2748,7 @@
       "validatedVoteTotal": 325927
     },
     "MI-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:46:22.292000Z",
       "office": "house",
@@ -2757,7 +2757,7 @@
       "validatedVoteTotal": 275192
     },
     "MI-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:36:19.908000Z",
       "office": "governor",
@@ -2766,7 +2766,7 @@
       "validatedVoteTotal": 4775758
     },
     "MI-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:36:18.001000Z",
       "office": "senate",
@@ -2775,7 +2775,7 @@
       "validatedVoteTotal": 4782821
     },
     "MN-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:28.288000Z",
       "office": "house",
@@ -2784,7 +2784,7 @@
       "validatedVoteTotal": 326197
     },
     "MN-02": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-06T23:54:01.531000Z",
       "office": "house",
@@ -2793,7 +2793,7 @@
       "validatedVoteTotal": 375248
     },
     "MN-03": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:29.095000Z",
       "office": "house",
@@ -2802,7 +2802,7 @@
       "validatedVoteTotal": 378010
     },
     "MN-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:29.872000Z",
       "office": "house",
@@ -2811,7 +2811,7 @@
       "validatedVoteTotal": 336244
     },
     "MN-05": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:29.967000Z",
       "office": "house",
@@ -2820,7 +2820,7 @@
       "validatedVoteTotal": 344522
     },
     "MN-06": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:30.067000Z",
       "office": "house",
@@ -2829,7 +2829,7 @@
       "validatedVoteTotal": 367358
     },
     "MN-07": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:30.189000Z",
       "office": "house",
@@ -2838,7 +2838,7 @@
       "validatedVoteTotal": 330882
     },
     "MN-08": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:30.300000Z",
       "office": "house",
@@ -2847,7 +2847,7 @@
       "validatedVoteTotal": 359463
     },
     "MN-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:30.709000Z",
       "office": "governor",
@@ -2856,7 +2856,7 @@
       "validatedVoteTotal": 2831267
     },
     "MN-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:57:30.498000Z",
       "office": "senate",
@@ -2865,7 +2865,7 @@
       "validatedVoteTotal": 2832868
     },
     "MO-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.217000Z",
       "office": "house",
@@ -2874,7 +2874,7 @@
       "validatedVoteTotal": 232150
     },
     "MO-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:46:41.562000Z",
       "office": "house",
@@ -2883,7 +2883,7 @@
       "validatedVoteTotal": 331478
     },
     "MO-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:46:41.649000Z",
       "office": "house",
@@ -2892,7 +2892,7 @@
       "validatedVoteTotal": 282513
     },
     "MO-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:23:52.980000Z",
       "office": "house",
@@ -2901,7 +2901,7 @@
       "validatedVoteTotal": 250742
     },
     "MO-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T04:20:41.412508Z",
       "lastValidatedResultAt": "2026-11-04T04:22:45.608000Z",
       "office": "house",
@@ -2910,7 +2910,7 @@
       "validatedVoteTotal": 257956
     },
     "MO-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:23:53.184000Z",
       "office": "house",
@@ -2919,7 +2919,7 @@
       "validatedVoteTotal": 257865
     },
     "MO-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:23:53.292000Z",
       "office": "house",
@@ -2928,7 +2928,7 @@
       "validatedVoteTotal": 254740
     },
     "MO-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T23:32:54.962934Z",
       "lastValidatedResultAt": "2026-11-09T23:23:53.404000Z",
       "office": "house",
@@ -2937,7 +2937,7 @@
       "validatedVoteTotal": 225436
     },
     "MS-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:16:25.249000Z",
       "office": "house",
@@ -2946,7 +2946,7 @@
       "validatedVoteTotal": 243938
     },
     "MS-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:43:36.468000Z",
       "office": "house",
@@ -2955,7 +2955,7 @@
       "validatedVoteTotal": 248993
     },
     "MS-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:43:36.554000Z",
       "office": "house",
@@ -2964,7 +2964,7 @@
       "validatedVoteTotal": 257170
     },
     "MS-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:16:26.590000Z",
       "office": "house",
@@ -2973,7 +2973,7 @@
       "validatedVoteTotal": 219707
     },
     "MS-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:43:36.796000Z",
       "office": "senate",
@@ -2982,7 +2982,7 @@
       "validatedVoteTotal": 972744
     },
     "MT-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T00:47:17.643000Z",
       "office": "house",
@@ -2991,7 +2991,7 @@
       "validatedVoteTotal": 267711
     },
     "MT-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:06:45.578000Z",
       "office": "house",
@@ -3000,7 +3000,7 @@
       "validatedVoteTotal": 220611
     },
     "MT-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T00:47:17.914000Z",
       "office": "senate",
@@ -3009,7 +3009,7 @@
       "validatedVoteTotal": 489273
     },
     "NC-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:33:09.579000Z",
       "office": "house",
@@ -3018,7 +3018,7 @@
       "validatedVoteTotal": 314158
     },
     "NC-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:55.075000Z",
       "office": "house",
@@ -3027,7 +3027,7 @@
       "validatedVoteTotal": 328289
     },
     "NC-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:55.742000Z",
       "office": "house",
@@ -3036,7 +3036,7 @@
       "validatedVoteTotal": 239690
     },
     "NC-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:56.518000Z",
       "office": "house",
@@ -3045,7 +3045,7 @@
       "validatedVoteTotal": 359659
     },
     "NC-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T15:18:50.436919Z",
       "lastValidatedResultAt": "2026-11-11T15:16:30.307000Z",
       "office": "house",
@@ -3054,7 +3054,7 @@
       "validatedVoteTotal": 286820
     },
     "NC-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:56.755000Z",
       "office": "house",
@@ -3063,7 +3063,7 @@
       "validatedVoteTotal": 274835
     },
     "NC-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:50:25.823000Z",
       "office": "house",
@@ -3072,7 +3072,7 @@
       "validatedVoteTotal": 322315
     },
     "NC-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:33:56.962000Z",
       "office": "house",
@@ -3081,7 +3081,7 @@
       "validatedVoteTotal": 293268
     },
     "NC-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:26:11.947000Z",
       "office": "house",
@@ -3090,7 +3090,7 @@
       "validatedVoteTotal": 272682
     },
     "NC-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:22:18.259000Z",
       "office": "house",
@@ -3099,7 +3099,7 @@
       "validatedVoteTotal": 295414
     },
     "NC-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T15:18:50.436919Z",
       "lastValidatedResultAt": "2026-11-11T15:16:30.803000Z",
       "office": "house",
@@ -3108,7 +3108,7 @@
       "validatedVoteTotal": 343555
     },
     "NC-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:22:18.536000Z",
       "office": "house",
@@ -3117,7 +3117,7 @@
       "validatedVoteTotal": 271812
     },
     "NC-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:50:26.312000Z",
       "office": "house",
@@ -3126,7 +3126,7 @@
       "validatedVoteTotal": 318261
     },
     "NC-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:22:18.942000Z",
       "office": "house",
@@ -3135,7 +3135,7 @@
       "validatedVoteTotal": 289297
     },
     "NC-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:50:26.571000Z",
       "office": "senate",
@@ -3144,7 +3144,7 @@
       "validatedVoteTotal": 4222829
     },
     "ND-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:50:00.989000Z",
       "office": "house",
@@ -3153,7 +3153,7 @@
       "validatedVoteTotal": 234970
     },
     "NE-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:45:19.004000Z",
       "office": "house",
@@ -3162,7 +3162,7 @@
       "validatedVoteTotal": 259637
     },
     "NE-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:28:06.447000Z",
       "office": "house",
@@ -3171,7 +3171,7 @@
       "validatedVoteTotal": 259934
     },
     "NE-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:29:57.800000Z",
       "office": "house",
@@ -3180,7 +3180,7 @@
       "validatedVoteTotal": 245833
     },
     "NE-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:45:15.647000Z",
       "office": "governor",
@@ -3189,7 +3189,7 @@
       "validatedVoteTotal": 768267
     },
     "NE-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:45:19.403000Z",
       "office": "senate",
@@ -3198,7 +3198,7 @@
       "validatedVoteTotal": 767202
     },
     "NH-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:51:00.870000Z",
       "office": "house",
@@ -3207,7 +3207,7 @@
       "validatedVoteTotal": 317232
     },
     "NH-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:51:01.802000Z",
       "office": "house",
@@ -3216,7 +3216,7 @@
       "validatedVoteTotal": 318014
     },
     "NH-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:51:04.957000Z",
       "office": "governor",
@@ -3225,7 +3225,7 @@
       "validatedVoteTotal": 631981
     },
     "NH-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:51:02.817000Z",
       "office": "senate",
@@ -3234,7 +3234,7 @@
       "validatedVoteTotal": 637768
     },
     "NJ-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T20:38:45.496345Z",
       "lastValidatedResultAt": "2026-11-21T18:40:57.513000Z",
       "office": "house",
@@ -3243,7 +3243,7 @@
       "validatedVoteTotal": 262902
     },
     "NJ-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:48.051000Z",
       "office": "house",
@@ -3252,7 +3252,7 @@
       "validatedVoteTotal": 276190
     },
     "NJ-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:26:21.295000Z",
       "office": "house",
@@ -3261,7 +3261,7 @@
       "validatedVoteTotal": 270985
     },
     "NJ-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:50.774000Z",
       "office": "house",
@@ -3270,7 +3270,7 @@
       "validatedVoteTotal": 269038
     },
     "NJ-05": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:50.885000Z",
       "office": "house",
@@ -3279,7 +3279,7 @@
       "validatedVoteTotal": 276144
     },
     "NJ-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:51.489000Z",
       "office": "house",
@@ -3288,7 +3288,7 @@
       "validatedVoteTotal": 219307
     },
     "NJ-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:51.638000Z",
       "office": "house",
@@ -3297,7 +3297,7 @@
       "validatedVoteTotal": 337674
     },
     "NJ-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:51.804000Z",
       "office": "house",
@@ -3306,7 +3306,7 @@
       "validatedVoteTotal": 127755
     },
     "NJ-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:51.912000Z",
       "office": "house",
@@ -3315,7 +3315,7 @@
       "validatedVoteTotal": 190313
     },
     "NJ-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:52.066000Z",
       "office": "house",
@@ -3324,7 +3324,7 @@
       "validatedVoteTotal": 185068
     },
     "NJ-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:52.308000Z",
       "office": "house",
@@ -3333,7 +3333,7 @@
       "validatedVoteTotal": 288991
     },
     "NJ-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:52.454000Z",
       "office": "house",
@@ -3342,12 +3342,12 @@
       "validatedVoteTotal": 243162
     },
     "NJ-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "senate",
       "status": "source_error"
     },
     "NM-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:13.161000Z",
       "office": "house",
@@ -3356,7 +3356,7 @@
       "validatedVoteTotal": 282668
     },
     "NM-02": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:09:02.893000Z",
       "office": "house",
@@ -3365,7 +3365,7 @@
       "validatedVoteTotal": 210629
     },
     "NM-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:14.421000Z",
       "office": "house",
@@ -3374,7 +3374,7 @@
       "validatedVoteTotal": 229481
     },
     "NM-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:14.727000Z",
       "office": "governor",
@@ -3383,7 +3383,7 @@
       "validatedVoteTotal": 726002
     },
     "NM-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:14.603000Z",
       "office": "senate",
@@ -3392,7 +3392,7 @@
       "validatedVoteTotal": 725576
     },
     "NV-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-08T02:32:05.455137Z",
       "lastValidatedResultAt": "2026-11-08T02:05:52.557000Z",
       "office": "house",
@@ -3401,7 +3401,7 @@
       "validatedVoteTotal": 238045
     },
     "NV-02": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:54:47.966000Z",
       "office": "house",
@@ -3410,7 +3410,7 @@
       "validatedVoteTotal": 342621
     },
     "NV-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-08T02:32:05.455137Z",
       "lastValidatedResultAt": "2026-11-08T02:05:52.911000Z",
       "office": "house",
@@ -3419,7 +3419,7 @@
       "validatedVoteTotal": 270960
     },
     "NV-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:35:31.860000Z",
       "office": "house",
@@ -3428,7 +3428,7 @@
       "validatedVoteTotal": 252202
     },
     "NV-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:51:02.491000Z",
       "office": "governor",
@@ -3437,7 +3437,7 @@
       "validatedVoteTotal": 1091581
     },
     "NY-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:12.853000Z",
       "office": "house",
@@ -3446,7 +3446,7 @@
       "validatedVoteTotal": 895755
     },
     "NY-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:13.151000Z",
       "office": "house",
@@ -3455,7 +3455,7 @@
       "validatedVoteTotal": 729456
     },
     "NY-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:13.348000Z",
       "office": "house",
@@ -3464,7 +3464,7 @@
       "validatedVoteTotal": 773688
     },
     "NY-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:14.454000Z",
       "office": "house",
@@ -3473,7 +3473,7 @@
       "validatedVoteTotal": 778512
     },
     "NY-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:15.766000Z",
       "office": "house",
@@ -3482,7 +3482,7 @@
       "validatedVoteTotal": 484254
     },
     "NY-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:15.883000Z",
       "office": "house",
@@ -3491,7 +3491,7 @@
       "validatedVoteTotal": 404247
     },
     "NY-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:16.496000Z",
       "office": "house",
@@ -3500,7 +3500,7 @@
       "validatedVoteTotal": 486654
     },
     "NY-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:16.632000Z",
       "office": "house",
@@ -3509,7 +3509,7 @@
       "validatedVoteTotal": 487212
     },
     "NY-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:16.769000Z",
       "office": "house",
@@ -3518,7 +3518,7 @@
       "validatedVoteTotal": 535395
     },
     "NY-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:17.550000Z",
       "office": "house",
@@ -3527,7 +3527,7 @@
       "validatedVoteTotal": 603360
     },
     "NY-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:19.576000Z",
       "office": "house",
@@ -3536,7 +3536,7 @@
       "validatedVoteTotal": 543948
     },
     "NY-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:19.728000Z",
       "office": "house",
@@ -3545,7 +3545,7 @@
       "validatedVoteTotal": 752343
     },
     "NY-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:20.448000Z",
       "office": "house",
@@ -3554,7 +3554,7 @@
       "validatedVoteTotal": 483351
     },
     "NY-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:20.591000Z",
       "office": "house",
@@ -3563,7 +3563,7 @@
       "validatedVoteTotal": 410868
     },
     "NY-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:20.735000Z",
       "office": "house",
@@ -3572,7 +3572,7 @@
       "validatedVoteTotal": 366507
     },
     "NY-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T06:15:31.682072Z",
       "lastValidatedResultAt": "2026-11-04T06:14:45.106000Z",
       "office": "house",
@@ -3581,7 +3581,7 @@
       "validatedVoteTotal": 282817
     },
     "NY-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T06:15:31.682072Z",
       "lastValidatedResultAt": "2026-11-04T06:14:45.326000Z",
       "office": "house",
@@ -3590,7 +3590,7 @@
       "validatedVoteTotal": 740931
     },
     "NY-18": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:21.728000Z",
       "office": "house",
@@ -3599,7 +3599,7 @@
       "validatedVoteTotal": 805686
     },
     "NY-19": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:39.765000Z",
       "office": "house",
@@ -3608,7 +3608,7 @@
       "validatedVoteTotal": 862260
     },
     "NY-20": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:56:59.231000Z",
       "office": "house",
@@ -3617,7 +3617,7 @@
       "validatedVoteTotal": 838607
     },
     "NY-21": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:22.179000Z",
       "office": "house",
@@ -3626,7 +3626,7 @@
       "validatedVoteTotal": 822246
     },
     "NY-22": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T06:01:11.919445Z",
       "lastValidatedResultAt": "2026-11-04T06:01:25.068000Z",
       "office": "house",
@@ -3635,7 +3635,7 @@
       "validatedVoteTotal": 807502
     },
     "NY-23": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:22.502000Z",
       "office": "house",
@@ -3644,7 +3644,7 @@
       "validatedVoteTotal": 905121
     },
     "NY-24": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:22.657000Z",
       "office": "house",
@@ -3653,7 +3653,7 @@
       "validatedVoteTotal": 851589
     },
     "NY-25": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:22.780000Z",
       "office": "house",
@@ -3662,7 +3662,7 @@
       "validatedVoteTotal": 841491
     },
     "NY-26": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:22.915000Z",
       "office": "house",
@@ -3671,7 +3671,7 @@
       "validatedVoteTotal": 727839
     },
     "NY-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:44.704000Z",
       "office": "governor",
@@ -3680,7 +3680,7 @@
       "validatedVoteTotal": 17449009
     },
     "OH-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.020000Z",
       "office": "house",
@@ -3689,7 +3689,7 @@
       "validatedVoteTotal": 324471
     },
     "OH-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.381000Z",
       "office": "house",
@@ -3698,7 +3698,7 @@
       "validatedVoteTotal": 273049
     },
     "OH-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.540000Z",
       "office": "house",
@@ -3707,7 +3707,7 @@
       "validatedVoteTotal": 300332
     },
     "OH-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.678000Z",
       "office": "house",
@@ -3716,7 +3716,7 @@
       "validatedVoteTotal": 305586
     },
     "OH-05": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:53.845000Z",
       "office": "house",
@@ -3725,7 +3725,7 @@
       "validatedVoteTotal": 301101
     },
     "OH-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:54.050000Z",
       "office": "house",
@@ -3734,7 +3734,7 @@
       "validatedVoteTotal": 270985
     },
     "OH-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:26.688000Z",
       "office": "house",
@@ -3743,7 +3743,7 @@
       "validatedVoteTotal": 329033
     },
     "OH-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:54.364000Z",
       "office": "house",
@@ -3752,7 +3752,7 @@
       "validatedVoteTotal": 323517
     },
     "OH-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:26.985000Z",
       "office": "house",
@@ -3761,7 +3761,7 @@
       "validatedVoteTotal": 302311
     },
     "OH-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:54.667000Z",
       "office": "house",
@@ -3770,7 +3770,7 @@
       "validatedVoteTotal": 302016
     },
     "OH-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:09.657000Z",
       "office": "house",
@@ -3779,7 +3779,7 @@
       "validatedVoteTotal": 263344
     },
     "OH-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:55.193000Z",
       "office": "house",
@@ -3788,7 +3788,7 @@
       "validatedVoteTotal": 323137
     },
     "OH-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:55.328000Z",
       "office": "house",
@@ -3797,7 +3797,7 @@
       "validatedVoteTotal": 317775
     },
     "OH-14": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:55.480000Z",
       "office": "house",
@@ -3806,7 +3806,7 @@
       "validatedVoteTotal": 326118
     },
     "OH-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:27.825000Z",
       "office": "house",
@@ -3815,7 +3815,7 @@
       "validatedVoteTotal": 287756
     },
     "OH-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:28.095000Z",
       "office": "governor",
@@ -3824,7 +3824,7 @@
       "validatedVoteTotal": 4597270
     },
     "OH-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:28.919000Z",
       "office": "senate",
@@ -3833,7 +3833,7 @@
       "validatedVoteTotal": 4601925
     },
     "OK-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:18.788000Z",
       "office": "house",
@@ -3842,7 +3842,7 @@
       "validatedVoteTotal": 232104
     },
     "OK-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:19.555000Z",
       "office": "house",
@@ -3851,7 +3851,7 @@
       "validatedVoteTotal": 211983
     },
     "OK-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:20.392000Z",
       "office": "house",
@@ -3860,7 +3860,7 @@
       "validatedVoteTotal": 191013
     },
     "OK-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:20.575000Z",
       "office": "house",
@@ -3869,7 +3869,7 @@
       "validatedVoteTotal": 218128
     },
     "OK-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:21.020000Z",
       "office": "house",
@@ -3878,7 +3878,7 @@
       "validatedVoteTotal": 264784
     },
     "OK-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:22.086000Z",
       "office": "governor",
@@ -3887,7 +3887,7 @@
       "validatedVoteTotal": 1120930
     },
     "OK-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T21:30:37.003037Z",
       "lastValidatedResultAt": "2026-11-11T21:02:21.327000Z",
       "office": "senate",
@@ -3896,7 +3896,7 @@
       "validatedVoteTotal": 1118730
     },
     "OR-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:45:05.700000Z",
       "office": "house",
@@ -3905,7 +3905,7 @@
       "validatedVoteTotal": 326253
     },
     "OR-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T10:42:54.345431Z",
       "lastValidatedResultAt": "2026-11-19T10:11:42.668000Z",
       "office": "house",
@@ -3914,7 +3914,7 @@
       "validatedVoteTotal": 309279
     },
     "OR-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T09:58:40.896000Z",
       "office": "house",
@@ -3923,7 +3923,7 @@
       "validatedVoteTotal": 305908
     },
     "OR-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:28:40.989000Z",
       "office": "house",
@@ -3932,7 +3932,7 @@
       "validatedVoteTotal": 341425
     },
     "OR-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:28:41.079000Z",
       "office": "house",
@@ -3941,7 +3941,7 @@
       "validatedVoteTotal": 363860
     },
     "OR-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:45:06.542000Z",
       "office": "house",
@@ -3950,7 +3950,7 @@
       "validatedVoteTotal": 306637
     },
     "OR-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:45:06.911000Z",
       "office": "governor",
@@ -3959,7 +3959,7 @@
       "validatedVoteTotal": 1981854
     },
     "OR-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:45:06.691000Z",
       "office": "senate",
@@ -3968,7 +3968,7 @@
       "validatedVoteTotal": 1969212
     },
     "PA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:00:35.123000Z",
       "office": "house",
@@ -3977,7 +3977,7 @@
       "validatedVoteTotal": 359181
     },
     "PA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:00.622000Z",
       "office": "house",
@@ -3986,7 +3986,7 @@
       "validatedVoteTotal": 186447
     },
     "PA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:00.702000Z",
       "office": "house",
@@ -3995,7 +3995,7 @@
       "validatedVoteTotal": 276065
     },
     "PA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:45:33.699000Z",
       "office": "house",
@@ -4004,7 +4004,7 @@
       "validatedVoteTotal": 348283
     },
     "PA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:00.841000Z",
       "office": "house",
@@ -4013,7 +4013,7 @@
       "validatedVoteTotal": 299060
     },
     "PA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:39:06.789000Z",
       "office": "house",
@@ -4022,7 +4022,7 @@
       "validatedVoteTotal": 312087
     },
     "PA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:00.980000Z",
       "office": "house",
@@ -4031,7 +4031,7 @@
       "validatedVoteTotal": 296102
     },
     "PA-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:20:56.829000Z",
       "office": "house",
@@ -4040,7 +4040,7 @@
       "validatedVoteTotal": 282799
     },
     "PA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:00:35.849000Z",
       "office": "house",
@@ -4049,7 +4049,7 @@
       "validatedVoteTotal": 269779
     },
     "PA-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T11:00:35.927000Z",
       "office": "house",
@@ -4058,7 +4058,7 @@
       "validatedVoteTotal": 317428
     },
     "PA-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:38:22.676000Z",
       "office": "house",
@@ -4067,7 +4067,7 @@
       "validatedVoteTotal": 303119
     },
     "PA-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:01.810000Z",
       "office": "house",
@@ -4076,7 +4076,7 @@
       "validatedVoteTotal": 300095
     },
     "PA-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T20:58:34.811000Z",
       "office": "house",
@@ -4085,7 +4085,7 @@
       "validatedVoteTotal": 281646
     },
     "PA-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:19:42.150000Z",
       "office": "house",
@@ -4094,7 +4094,7 @@
       "validatedVoteTotal": 277670
     },
     "PA-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T22:16:38.059636Z",
       "lastValidatedResultAt": "2026-11-18T21:19:42.242000Z",
       "office": "house",
@@ -4103,7 +4103,7 @@
       "validatedVoteTotal": 268550
     },
     "PA-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:38:23.114000Z",
       "office": "house",
@@ -4112,7 +4112,7 @@
       "validatedVoteTotal": 287383
     },
     "PA-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:34:02.996000Z",
       "office": "house",
@@ -4121,7 +4121,7 @@
       "validatedVoteTotal": 333258
     },
     "PA-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:45:36.263000Z",
       "office": "governor",
@@ -4130,7 +4130,7 @@
       "validatedVoteTotal": 5019125
     },
     "RI-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:00:01.604000Z",
       "office": "house",
@@ -4139,7 +4139,7 @@
       "validatedVoteTotal": 163455
     },
     "RI-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:00:01.790000Z",
       "office": "house",
@@ -4148,7 +4148,7 @@
       "validatedVoteTotal": 195447
     },
     "RI-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:00:02.085000Z",
       "office": "governor",
@@ -4157,7 +4157,7 @@
       "validatedVoteTotal": 359709
     },
     "RI-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-18T10:38:53.287004Z",
       "lastValidatedResultAt": "2026-11-18T10:00:01.936000Z",
       "office": "senate",
@@ -4166,7 +4166,7 @@
       "validatedVoteTotal": 360424
     },
     "SC-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-06T23:56:01.320000Z",
       "office": "house",
@@ -4175,7 +4175,7 @@
       "validatedVoteTotal": 326423
     },
     "SC-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-06T23:56:01.652000Z",
       "office": "house",
@@ -4184,7 +4184,7 @@
       "validatedVoteTotal": 296664
     },
     "SC-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:12:41.553000Z",
       "office": "house",
@@ -4193,7 +4193,7 @@
       "validatedVoteTotal": 273192
     },
     "SC-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:12:42.120000Z",
       "office": "house",
@@ -4202,7 +4202,7 @@
       "validatedVoteTotal": 284193
     },
     "SC-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:12:42.327000Z",
       "office": "house",
@@ -4211,7 +4211,7 @@
       "validatedVoteTotal": 287000
     },
     "SC-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:17:40.424000Z",
       "office": "house",
@@ -4220,7 +4220,7 @@
       "validatedVoteTotal": 261334
     },
     "SC-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:12:42.788000Z",
       "office": "house",
@@ -4229,7 +4229,7 @@
       "validatedVoteTotal": 304088
     },
     "SC-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:17:41.913000Z",
       "office": "governor",
@@ -4238,7 +4238,7 @@
       "validatedVoteTotal": 2038395
     },
     "SC-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:17:41.283000Z",
       "office": "senate",
@@ -4247,7 +4247,7 @@
       "validatedVoteTotal": 2041665
     },
     "SD-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:17:36.373000Z",
       "office": "house",
@@ -4256,7 +4256,7 @@
       "validatedVoteTotal": 305586
     },
     "SD-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T20:32:11.837016Z",
       "lastValidatedResultAt": "2026-11-06T20:07:12Z",
       "office": "governor",
@@ -4265,7 +4265,7 @@
       "validatedVoteTotal": 304638
     },
     "SD-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:17:36.557000Z",
       "office": "senate",
@@ -4274,7 +4274,7 @@
       "validatedVoteTotal": 305103
     },
     "TN-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:36.403000Z",
       "office": "house",
@@ -4283,7 +4283,7 @@
       "validatedVoteTotal": 209355
     },
     "TN-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:38.700000Z",
       "office": "house",
@@ -4292,7 +4292,7 @@
       "validatedVoteTotal": 250980
     },
     "TN-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:37.025000Z",
       "office": "house",
@@ -4301,7 +4301,7 @@
       "validatedVoteTotal": 236358
     },
     "TN-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:04.239000Z",
       "office": "house",
@@ -4310,7 +4310,7 @@
       "validatedVoteTotal": 195777
     },
     "TN-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:39.222000Z",
       "office": "house",
@@ -4319,7 +4319,7 @@
       "validatedVoteTotal": 213705
     },
     "TN-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:38.368000Z",
       "office": "house",
@@ -4328,7 +4328,7 @@
       "validatedVoteTotal": 238224
     },
     "TN-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:31:40.747000Z",
       "office": "house",
@@ -4337,7 +4337,7 @@
       "validatedVoteTotal": 240886
     },
     "TN-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:31:25.430470Z",
       "lastValidatedResultAt": "2026-11-04T05:32:39.095000Z",
       "office": "house",
@@ -4346,7 +4346,7 @@
       "validatedVoteTotal": 220906
     },
     "TN-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:12.177000Z",
       "office": "house",
@@ -4355,7 +4355,7 @@
       "validatedVoteTotal": 225614
     },
     "TN-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-05T21:12:12.333250Z",
       "lastValidatedResultAt": "2026-11-05T20:56:13.972000Z",
       "office": "governor",
@@ -4364,7 +4364,7 @@
       "validatedVoteTotal": 2101263
     },
     "TN-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-06T06:54:44.901475Z",
       "lastValidatedResultAt": "2026-11-06T06:53:15.977000Z",
       "office": "senate",
@@ -4373,7 +4373,7 @@
       "validatedVoteTotal": 2066890
     },
     "TX-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:29.041000Z",
       "office": "house",
@@ -4382,7 +4382,7 @@
       "validatedVoteTotal": 263585
     },
     "TX-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:49.460000Z",
       "office": "house",
@@ -4391,7 +4391,7 @@
       "validatedVoteTotal": 284265
     },
     "TX-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T20:59:29.666575Z",
       "lastValidatedResultAt": "2026-11-10T20:53:22.612000Z",
       "office": "house",
@@ -4400,7 +4400,7 @@
       "validatedVoteTotal": 320965
     },
     "TX-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:07:41.948000Z",
       "office": "house",
@@ -4409,7 +4409,7 @@
       "validatedVoteTotal": 306465
     },
     "TX-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T22:04:15.677000Z",
       "office": "house",
@@ -4418,7 +4418,7 @@
       "validatedVoteTotal": 253436
     },
     "TX-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:40:23.583000Z",
       "office": "house",
@@ -4427,7 +4427,7 @@
       "validatedVoteTotal": 268677
     },
     "TX-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:50.440000Z",
       "office": "house",
@@ -4436,7 +4436,7 @@
       "validatedVoteTotal": 227388
     },
     "TX-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:36.369000Z",
       "office": "house",
@@ -4445,7 +4445,7 @@
       "validatedVoteTotal": 266714
     },
     "TX-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:50.525000Z",
       "office": "house",
@@ -4454,7 +4454,7 @@
       "validatedVoteTotal": 170714
     },
     "TX-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:22.609000Z",
       "office": "house",
@@ -4463,7 +4463,7 @@
       "validatedVoteTotal": 300257
     },
     "TX-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:35.700000Z",
       "office": "house",
@@ -4472,7 +4472,7 @@
       "validatedVoteTotal": 233310
     },
     "TX-12": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:40:24.985000Z",
       "office": "house",
@@ -4481,7 +4481,7 @@
       "validatedVoteTotal": 272542
     },
     "TX-13": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:07:59.056000Z",
       "office": "house",
@@ -4490,7 +4490,7 @@
       "validatedVoteTotal": 242591
     },
     "TX-14": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:51.090000Z",
       "office": "house",
@@ -4499,7 +4499,7 @@
       "validatedVoteTotal": 282945
     },
     "TX-15": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:52.086000Z",
       "office": "house",
@@ -4508,7 +4508,7 @@
       "validatedVoteTotal": 202770
     },
     "TX-16": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:26.539000Z",
       "office": "house",
@@ -4517,7 +4517,7 @@
       "validatedVoteTotal": 197664
     },
     "TX-17": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:53:49.737000Z",
       "office": "house",
@@ -4526,7 +4526,7 @@
       "validatedVoteTotal": 268027
     },
     "TX-18": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:52.404000Z",
       "office": "house",
@@ -4535,7 +4535,7 @@
       "validatedVoteTotal": 225206
     },
     "TX-19": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:40.944000Z",
       "office": "house",
@@ -4544,7 +4544,7 @@
       "validatedVoteTotal": 221753
     },
     "TX-20": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:21.211000Z",
       "office": "house",
@@ -4553,7 +4553,7 @@
       "validatedVoteTotal": 194620
     },
     "TX-21": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T21:50:50.010000Z",
       "office": "house",
@@ -4562,7 +4562,7 @@
       "validatedVoteTotal": 357952
     },
     "TX-22": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:36.842000Z",
       "office": "house",
@@ -4571,7 +4571,7 @@
       "validatedVoteTotal": 290635
     },
     "TX-23": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-21T10:08:14.083550Z",
       "lastValidatedResultAt": "2026-11-21T09:26:26.964000Z",
       "office": "house",
@@ -4580,7 +4580,7 @@
       "validatedVoteTotal": 274417
     },
     "TX-24": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:40:25.893000Z",
       "office": "house",
@@ -4589,7 +4589,7 @@
       "validatedVoteTotal": 322136
     },
     "TX-25": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:40:26.649000Z",
       "office": "house",
@@ -4598,7 +4598,7 @@
       "validatedVoteTotal": 265906
     },
     "TX-26": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:07:43.370000Z",
       "office": "house",
@@ -4607,7 +4607,7 @@
       "validatedVoteTotal": 336134
     },
     "TX-27": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:53:37.207000Z",
       "office": "house",
@@ -4616,7 +4616,7 @@
       "validatedVoteTotal": 282810
     },
     "TX-28": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:37.186000Z",
       "office": "house",
@@ -4625,7 +4625,7 @@
       "validatedVoteTotal": 172498
     },
     "TX-29": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:53.152000Z",
       "office": "house",
@@ -4634,7 +4634,7 @@
       "validatedVoteTotal": 167975
     },
     "TX-30": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:40:26.815000Z",
       "office": "house",
@@ -4643,7 +4643,7 @@
       "validatedVoteTotal": 226425
     },
     "TX-31": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-11T06:34:57.780697Z",
       "lastValidatedResultAt": "2026-11-11T06:07:44.088000Z",
       "office": "house",
@@ -4652,7 +4652,7 @@
       "validatedVoteTotal": 305360
     },
     "TX-32": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:22:18.136000Z",
       "office": "house",
@@ -4661,7 +4661,7 @@
       "validatedVoteTotal": 277922
     },
     "TX-33": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:22:18.219000Z",
       "office": "house",
@@ -4670,7 +4670,7 @@
       "validatedVoteTotal": 192691
     },
     "TX-34": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:56:45.477000Z",
       "office": "house",
@@ -4679,7 +4679,7 @@
       "validatedVoteTotal": 202645
     },
     "TX-35": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T04:56:22.106000Z",
       "office": "house",
@@ -4688,7 +4688,7 @@
       "validatedVoteTotal": 254085
     },
     "TX-36": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:37.867000Z",
       "office": "house",
@@ -4697,7 +4697,7 @@
       "validatedVoteTotal": 257969
     },
     "TX-37": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:52.665000Z",
       "office": "house",
@@ -4706,7 +4706,7 @@
       "validatedVoteTotal": 304426
     },
     "TX-38": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:29:53.931000Z",
       "office": "house",
@@ -4715,7 +4715,7 @@
       "validatedVoteTotal": 305878
     },
     "TX-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:21.493000Z",
       "office": "governor",
@@ -4724,7 +4724,7 @@
       "validatedVoteTotal": 9931170
     },
     "TX-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:53.701000Z",
       "office": "senate",
@@ -4733,7 +4733,7 @@
       "validatedVoteTotal": 10014882
     },
     "UT-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:54:11.141000Z",
       "office": "house",
@@ -4742,7 +4742,7 @@
       "validatedVoteTotal": 257364
     },
     "UT-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T22:36:47.018595Z",
       "lastValidatedResultAt": "2026-11-17T21:54:11.496000Z",
       "office": "house",
@@ -4751,7 +4751,7 @@
       "validatedVoteTotal": 257814
     },
     "UT-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-19T22:25:05.557904Z",
       "lastValidatedResultAt": "2026-11-19T22:16:00.516000Z",
       "office": "house",
@@ -4760,7 +4760,7 @@
       "validatedVoteTotal": 260528
     },
     "UT-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-17T11:03:45.862163Z",
       "lastValidatedResultAt": "2026-11-17T10:48:41.585000Z",
       "office": "house",
@@ -4769,7 +4769,7 @@
       "validatedVoteTotal": 271236
     },
     "VA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T15:56:04.997819Z",
       "lastValidatedResultAt": "2026-11-04T15:49:50.035000Z",
       "office": "house",
@@ -4778,7 +4778,7 @@
       "validatedVoteTotal": 423120
     },
     "VA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:17.684000Z",
       "office": "house",
@@ -4787,7 +4787,7 @@
       "validatedVoteTotal": 343528
     },
     "VA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:15:14.567000Z",
       "office": "house",
@@ -4796,7 +4796,7 @@
       "validatedVoteTotal": 255456
     },
     "VA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:15:14.712000Z",
       "office": "house",
@@ -4805,7 +4805,7 @@
       "validatedVoteTotal": 317454
     },
     "VA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-14T09:20:46.183415Z",
       "lastValidatedResultAt": "2026-11-14T05:15:14.835000Z",
       "office": "house",
@@ -4814,7 +4814,7 @@
       "validatedVoteTotal": 369286
     },
     "VA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:39:31.128000Z",
       "office": "house",
@@ -4823,7 +4823,7 @@
       "validatedVoteTotal": 322000
     },
     "VA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:23:32.220000Z",
       "office": "house",
@@ -4832,7 +4832,7 @@
       "validatedVoteTotal": 326824
     },
     "VA-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:31:38.548000Z",
       "office": "house",
@@ -4841,7 +4841,7 @@
       "validatedVoteTotal": 326173
     },
     "VA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:53:39.891000Z",
       "office": "house",
@@ -4850,7 +4850,7 @@
       "validatedVoteTotal": 299245
     },
     "VA-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T09:55:18.692274Z",
       "lastValidatedResultAt": "2026-11-13T09:31:39.227000Z",
       "office": "house",
@@ -4859,7 +4859,7 @@
       "validatedVoteTotal": 336114
     },
     "VA-11": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-13T20:57:55.268324Z",
       "lastValidatedResultAt": "2026-11-13T20:39:33.978000Z",
       "office": "house",
@@ -4868,7 +4868,7 @@
       "validatedVoteTotal": 345145
     },
     "VA-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-20T21:56:28.915922Z",
       "lastValidatedResultAt": "2026-11-20T21:53:40.356000Z",
       "office": "senate",
@@ -4881,7 +4881,7 @@
       "status": "unmapped"
     },
     "VT-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-09T18:51:52.410769Z",
       "lastValidatedResultAt": "2026-11-09T18:41:54.580000Z",
       "office": "governor",
@@ -4890,7 +4890,7 @@
       "validatedVoteTotal": 309071
     },
     "WA-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:26.817000Z",
       "office": "house",
@@ -4899,7 +4899,7 @@
       "validatedVoteTotal": 295912
     },
     "WA-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:26.952000Z",
       "office": "house",
@@ -4908,7 +4908,7 @@
       "validatedVoteTotal": 348861
     },
     "WA-03": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:27.032000Z",
       "office": "house",
@@ -4917,7 +4917,7 @@
       "validatedVoteTotal": 355109
     },
     "WA-04": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:27.119000Z",
       "office": "house",
@@ -4926,7 +4926,7 @@
       "validatedVoteTotal": 244501
     },
     "WA-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:27.971000Z",
       "office": "house",
@@ -4935,7 +4935,7 @@
       "validatedVoteTotal": 330612
     },
     "WA-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:28.071000Z",
       "office": "house",
@@ -4944,7 +4944,7 @@
       "validatedVoteTotal": 360319
     },
     "WA-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:28.156000Z",
       "office": "house",
@@ -4953,7 +4953,7 @@
       "validatedVoteTotal": 374571
     },
     "WA-08": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:28.244000Z",
       "office": "house",
@@ -4962,7 +4962,7 @@
       "validatedVoteTotal": 341779
     },
     "WA-09": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:28.320000Z",
       "office": "house",
@@ -4971,7 +4971,7 @@
       "validatedVoteTotal": 253517
     },
     "WA-10": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-24T23:36:49.596950Z",
       "lastValidatedResultAt": "2026-11-24T17:46:28.404000Z",
       "office": "house",
@@ -4980,7 +4980,7 @@
       "validatedVoteTotal": 278868
     },
     "WI-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:57:13.505000Z",
       "office": "house",
@@ -4989,12 +4989,12 @@
       "validatedVoteTotal": 305724
     },
     "WI-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "office": "house",
       "status": "source_error"
     },
     "WI-03": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-07T00:16:47.045965Z",
       "lastValidatedResultAt": "2026-11-06T23:56:32.591000Z",
       "office": "house",
@@ -5003,7 +5003,7 @@
       "validatedVoteTotal": 329464
     },
     "WI-04": {
-      "collectionIssue": "fetch_TimeoutError",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:57:16.474000Z",
       "office": "house",
@@ -5012,7 +5012,7 @@
       "validatedVoteTotal": 264932
     },
     "WI-05": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:46.150000Z",
       "office": "house",
@@ -5021,7 +5021,7 @@
       "validatedVoteTotal": 383267
     },
     "WI-06": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:57:16.897000Z",
       "office": "house",
@@ -5030,7 +5030,7 @@
       "validatedVoteTotal": 326159
     },
     "WI-07": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T20:59:29.666575Z",
       "lastValidatedResultAt": "2026-11-10T20:55:30.691000Z",
       "office": "house",
@@ -5039,7 +5039,7 @@
       "validatedVoteTotal": 340804
     },
     "WI-08": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T05:58:38.654090Z",
       "lastValidatedResultAt": "2026-11-04T05:58:47.088000Z",
       "office": "house",
@@ -5048,7 +5048,7 @@
       "validatedVoteTotal": 328729
     },
     "WI-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-12T21:34:07.955390Z",
       "lastValidatedResultAt": "2026-11-12T21:25:11.127000Z",
       "office": "governor",
@@ -5057,7 +5057,7 @@
       "validatedVoteTotal": 2668814
     },
     "WV-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:50:46.083000Z",
       "office": "house",
@@ -5066,7 +5066,7 @@
       "validatedVoteTotal": 208713
     },
     "WV-02": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:50:46.377000Z",
       "office": "house",
@@ -5075,7 +5075,7 @@
       "validatedVoteTotal": 242724
     },
     "WV-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T17:54:28.774326Z",
       "lastValidatedResultAt": "2026-11-10T17:50:46.808000Z",
       "office": "senate",
@@ -5084,7 +5084,7 @@
       "validatedVoteTotal": 457611
     },
     "WY-01": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-04T07:57:47.169542Z",
       "lastValidatedResultAt": "2026-11-04T07:56:41.293000Z",
       "office": "house",
@@ -5093,7 +5093,7 @@
       "validatedVoteTotal": 183303
     },
     "WY-GOVERNOR": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:00:50.072000Z",
       "office": "governor",
@@ -5102,7 +5102,7 @@
       "validatedVoteTotal": 187412
     },
     "WY-SENATE": {
-      "collectionIssue": "fetch_HTTP_523",
+      "collectionIssue": "fetch_HTTP_503",
       "lastSuccessfulRetrievalAt": "2026-11-10T23:27:22.306134Z",
       "lastValidatedResultAt": "2026-11-10T23:00:49.951000Z",
       "office": "senate",
