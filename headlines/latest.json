@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:22:18.722472Z",
+  "generated_at": "2027-01-02T01:30:59.854286Z",
   "sources_checked": 8,
   "sources_reporting": [
     "NPR",
@@ -18,15 +18,11 @@
       "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
       "source": "THE HILL",
       "published_at": "2027-01-01T17:41:50Z",
-      "source_count": 3,
+      "source_count": 2,
       "other_sources": [
         {
           "source": "REUTERS VIA GOOGLE NEWS",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5"
-        },
-        {
-          "source": "NPR",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
         }
       ],
       "priority_score": 9,
@@ -80,148 +76,148 @@
   ],
   "headlines": [
     {
-      "title": "Where things stand as U.S.-Iran tensions rise again",
-      "url": "https://www.pbs.org/newshour/world/where-things-stand-as-u-s-iran-tensions-rise-again",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-01T20:15:39Z"
-    },
-    {
-      "title": "China threatens countermeasures after Trump signs car import ban",
-      "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T20:08:26Z"
-    },
-    {
-      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-      "url": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-01T19:56:35Z"
-    },
-    {
-      "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
-      "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-01T19:55:31Z"
-    },
-    {
-      "title": "UK pulls embassy staff from Iran amid tensions",
-      "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T19:17:50Z"
-    },
-    {
-      "title": "'Making a Murderer' subject gets life prison sentence commuted by lame-duck Wisconsin governor",
-      "url": "https://apnews.com/article/making-murderer-brendan-dassey-avery-f0c560131cbf2568693989d2b302995f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2027-01-01T18:59:05Z"
-    },
-    {
-      "title": "El-Sayed hails new Michigan governor in appearance at inauguration",
-      "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T18:36:45Z"
-    },
-    {
-      "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-      "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-01T18:18:36Z"
-    },
-    {
-      "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T18:15:52Z"
-    },
-    {
-      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-      "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2027-01-01T18:14:51Z"
-    },
-    {
-      "title": "Cuba says drones built at bombed military site were strictly for defense - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-      "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T17:51:08Z"
-    },
-    {
-      "title": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
-      "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T17:41:50Z"
-    },
-    {
-      "title": "Live updates: Trump strikes bipartisan tone in New Year’s messages",
+      "title": "Live updates: Trump announces US-Israeli strikes against Iran; Democrats vow quick action against war",
       "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
       "source": "THE HILL",
-      "published_at": "2027-01-01T17:35:00Z"
+      "published_at": "2027-01-02T01:11:29Z"
     },
     {
-      "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-      "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
-      "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2027-01-01T17:33:59Z"
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T01:03:43Z"
     },
     {
-      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "url": "https://apnews.com/article/united-states-cuba-trump-b122dbcad8d8a49c6a1238245b3a7799?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
+      "title": "Jeffries, Schumer vow to end ‘reckless’ war after renewed Iran strikes",
+      "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/",
+      "source": "THE HILL",
+      "published_at": "2027-01-02T00:41:18Z"
+    },
+    {
+      "title": "Ex-WilmerHale lawyer denies spying for China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbElfV3kwaDZ1dVg1MktlUlNodkdLbVlKLVhISmg2UzJFU21kTy04R05BQy1xc1BvbURRbGpmaGVKc1RwR1RfT0JNQ1Uyd2xTZjRrdjhmRmV5WnY4ekZkTWt1am9BWmh3WmVSWjE3TWhOdUhGa1dLYUl2bEhWOVdfRGJyd183c3VfSXFJUmpJVG9uSk95ejJhVGs1U2k?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-02T00:31:43Z"
+    },
+    {
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "source": "THE GUARDIAN",
+      "published_at": "2027-01-02T00:30:16Z"
+    },
+    {
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T23:51:43Z"
+    },
+    {
+      "title": "Congress gets generational makeover as new members take office",
+      "url": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T23:40:29Z"
+    },
+    {
+      "title": "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran",
+      "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-u-s-strikes-on-cuba-and-new-attacks-on-iran",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T23:35:02Z"
+    },
+    {
+      "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T23:31:43Z"
+    },
+    {
+      "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+      "url": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover",
+      "source": "PBS NEWSHOUR",
+      "published_at": "2027-01-01T23:30:12Z"
+    },
+    {
+      "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+      "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a?utm_source=flipboard&utm_content=AssociatedPress%2Fmagazine%2FTop+Stories",
       "source": "AP VIA FLIPBOARD (UNOFFICIAL)",
-      "published_at": "2027-01-01T17:26:11Z"
+      "published_at": "2027-01-01T23:27:50Z"
+    },
+    {
+      "title": "US resumes major attacks against Iran",
+      "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
+      "source": "THE HILL",
+      "published_at": "2027-01-01T23:26:13Z"
+    },
+    {
+      "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T23:19:46Z"
+    },
+    {
+      "title": "At least 31 members of Colombian armed group killed in bombing, president says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T23:12:08Z"
+    },
+    {
+      "title": "Smoke rises after deadly military strike on Colombian armed group - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CR1hjRk1Gc1R2RzZsX1pWb1B2eXJTd1JTQUZVeG5Kbl9TbWVOdDVNZ1BsZGFQYzhKeXdJQVc2LWhWRlQ3VFpnbTcxeHJfNThjZC03UU01anh3WC1RVDJsdkkzeExVTk0?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T23:10:43Z"
+    },
+    {
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T22:48:41Z"
+    },
+    {
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T22:45:17Z"
+    },
+    {
+      "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T22:42:59Z"
+    },
+    {
+      "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+      "source": "NPR",
+      "published_at": "2027-01-01T22:42:56Z"
+    },
+    {
+      "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T22:15:02Z"
     },
     {
       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T17:24:20Z"
+      "published_at": "2027-01-01T22:12:26Z"
     },
     {
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "title": "Supporters of former Israeli PM Netanyahu rally against the new government led by Gadi Eisenkot, in Tel Aviv - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXpOQi1TeG1FVFk5MVhfTjVjOGo1SnRZSmRGeDBhN3NJOE1CQ1J6aXoxVXVlVE81OXBzejBqNkNuN1ZKQ2xjcGdFMnZtVUYyWEdSSGxIbEJzOVVMUXpEZ2JTcGwxMk9IQnpjVzBJQ1NjY19ycUp4emY2VFBnNWNQTFUyeFVIZzl3Qk1PTnEtanlweHVQV2JlcFllTQ?oc=5",
       "source": "REUTERS VIA GOOGLE NEWS",
-      "published_at": "2027-01-01T16:48:01Z"
+      "published_at": "2027-01-01T22:09:15Z"
     },
     {
-      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-01T16:36:22Z"
+      "title": "Reactions in Havana after US President Trump said that the US struck military facilities and destroyed offensive drones in Cuba's capital - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVc0MEFRM0VXX2VNclFsRzhPN2xFQzZKVDZsZlJGV2tDMXRkMTFtZmVOaFpwd0VEOFZvTkl6Y1pfWnlkRkdKNUZwS0tHVjJRb05RelZWNUpnVFBCTE1DRTJadUYxNnlYS2lkckJpa3hiUmpFN1c0ZWIxcFU3Nko2SVZ0RmwtcFRUUWl3QlpXZWpJVHdvS3R6aU9xVQ?oc=5",
+      "source": "REUTERS VIA GOOGLE NEWS",
+      "published_at": "2027-01-01T21:49:35Z"
     },
     {
-      "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-      "url": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
-      "source": "PBS NEWSHOUR",
-      "published_at": "2027-01-01T16:31:27Z"
-    },
-    {
-      "title": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
-      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
-      "source": "THE GUARDIAN",
-      "published_at": "2027-01-01T16:00:23Z"
-    },
-    {
-      "title": "I’ve seen how the ultra-rich avoid taxes. A wealth tax isn’t the answer.",
-      "url": "https://thehill.com/opinion/finance/6310037-taxing-wealthy-americans-fair-share/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T16:00:00Z"
-    },
-    {
-      "title": "Trump: ‘Records will be broken’ in 2027 if Democrats, GOP unify",
-      "url": "https://thehill.com/homenews/administration/6311544-trump-predicts-record-growth-2027/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T15:52:05Z"
-    },
-    {
-      "title": "Cuba says ‘responsible dialogue’ possible after Trump strikes",
-      "url": "https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes/",
-      "source": "THE HILL",
-      "published_at": "2027-01-01T15:29:01Z"
-    },
-    {
-      "title": "Board advances four of Trump's controversial DC renovation projects",
-      "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC NEWS",
-      "published_at": "2027-01-01T15:02:17Z"
+      "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+      "source": "NPR",
+      "published_at": "2027-01-01T21:33:54Z"
     }
   ]
 }
